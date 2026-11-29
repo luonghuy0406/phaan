@@ -206,21 +206,29 @@
     {
       "id": "gac-den-hon-dau",
       "no": 8,
-      "status": "coming-soon",
+      "status": "available",
       "kind": "fiction",
       "title": "Gác đèn Hòn Dáu",
-      "tagline": "Bão số 5 ập vào vịnh Bắc Bộ, ngọn hải đăng vụt tắt 17 phút — đúng khoảng thời gian một sinh mạng rơi xuống chân vách đá.",
+      "tagline": "Bão số 5 ập vào vịnh Bắc Bộ, ngọn hải đăng vụt tắt 17 phút. Sáng hôm sau, người gác đèn ba mươi năm nằm dưới chân vách đá.",
       "difficulty": 4,
       "players": "2–6",
-      "duration": "130–150 phút",
-      "setting": "Trạm hải đăng Hòn Dáu, Hải Phòng (hư cấu)",
+      "duration": "100–130 phút",
+      "setting": "Trạm hải đăng Hòn Dáu, Đồ Sơn, Hải Phòng (nhân vật và sự việc hư cấu)",
       "tags": [
         "Án mạng",
-        "Cô lập đảo bão",
-        "Phá hoại lưới điện",
-        "Hải đăng"
+        "Đảo bão",
+        "Hải đăng",
+        "Có đồng phạm"
       ],
-      "cover": "images/cover.webp"
+      "cover": "images/cover.webp",
+      "art": "images/art.webp",
+      "artPos": "70% 50%",
+      "features": [
+        "ai",
+        "exam",
+        "voice",
+        "accomplice"
+      ]
     },
     {
       "id": "vang-bong-cho-lon",

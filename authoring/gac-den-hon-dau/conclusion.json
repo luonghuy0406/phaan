@@ -1,0 +1,100 @@
+{
+  "_ghi_chu": "Đáp án báo cáo kết luận trước kiểm sát viên (AI). CHỨA LỜI GIẢI. keywords không dấu.",
+  "q12": {
+    "examiner": "Kiểm sát viên Trần Thu Hằng",
+    "persona": "Kiểm sát viên Viện Kiểm sát nhân dân thành phố Hải Phòng, ngoài bốn mươi, giọng Hải Phòng, nói ngắn, hỏi vặn từng mốc giờ.",
+    "intro": "Tôi là kiểm sát viên phụ trách vụ trạm hải đăng Hòn Dáu. Đồng chí trình bày kết luận, ngắn gọn, có căn cứ.",
+    "closing": "Báo cáo đủ căn cứ ở mọi điểm. Tôi đồng ý với kết luận điều tra.",
+    "points": [
+      {
+        "id": "ai",
+        "ask": "Thứ nhất: ai giết ông Quyết, ai là đồng phạm?",
+        "facts": [
+          {
+            "id": "thang",
+            "text": "Vũ Văn Thắng, phó trạm, trực tiếp ra tay.",
+            "keywords": ["thang", "pho tram"],
+            "probe": "Ai trực tiếp ra tay?"
+          },
+          {
+            "id": "nghia",
+            "text": "Hoàng Đức Nghĩa, điện đài, đồng phạm: làm giả giờ trong sổ đài, đốt trang sổ.",
+            "keywords": ["nghia", "dien dai"],
+            "probe": "Ai giúp che giấu?"
+          }
+        ],
+        "hint": "Gợi ý: giám định tay quay, và dòng viết chen trong sổ đài."
+      },
+      {
+        "id": "luc-nao",
+        "ask": "Thứ hai: ông Quyết ra hiên sau lúc nào, và vì sao không phải lúc mất điện?",
+        "facts": [
+          {
+            "id": "2315",
+            "text": "23:15 Thắng báo tủ điện hiên sau bị nước tạt, ông Quyết ra cùng Thắng (vết hằn trang 61); tủ điện thực ra khô ráo.",
+            "keywords": ["23:15", "23h15", "vet han", "trang 60", "trang 61", "nuoc tat", "tu dien", "cung t"],
+            "probe": "Trang sổ phục hồi ghi gì?"
+          },
+          {
+            "id": "den-pin",
+            "text": "Đèn pin duy nhất của ông Quyết vẫn treo sau cửa; mất điện thì hiên sau tối hẳn, nên ông ra khi đèn pha còn sáng.",
+            "keywords": ["den pin", "treo", "sau cua", "den pha", "con sang", "toi han"],
+            "probe": "Vật gì cho thấy ông không ra ngoài trong bóng tối?"
+          }
+        ],
+        "hint": "Gợi ý: biên bản phòng trạm trưởng, biên bản hiên sau, trang 61."
+      },
+      {
+        "id": "cach",
+        "ask": "Thứ ba: ông Quyết chết thế nào, căn cứ nào chỉ ra Thắng?",
+        "facts": [
+          {
+            "id": "tay-quay",
+            "text": "Bị đánh vào sau đầu bằng tay quay khởi động máy phụ (đầu tròn 2,5 cm, máu nhóm O trong khe khớp) rồi bị đẩy qua lan can.",
+            "keywords": ["tay quay", "nhom o", "2,5", "dau tron", "vet lom", "cham", "lan can"],
+            "probe": "Hung khí là gì?"
+          },
+          {
+            "id": "ung",
+            "text": "Ủng của Thắng dính đất đỏ lẫn tro mới rắc chiều 23/9 của luống rau hiên sau; Thắng nói dối là xới đất tuần trước.",
+            "keywords": ["ung", "dat do", "tro", "luong rau", "23/9", "tuan truoc"],
+            "probe": "Gì đặt Thắng ở hiên sau đêm ấy?"
+          }
+        ],
+        "hint": "Gợi ý: biên bản khám xét phòng máy và kết luận giám định."
+      },
+      {
+        "id": "dan-dung",
+        "ask": "Thứ tư: 17 phút tối đèn và giờ 23:47 được dựng lên thế nào?",
+        "facts": [
+          {
+            "id": "day-chi",
+            "text": "23:43 Thắng cắt dây chì cầu chì tổng bằng kìm cán đỏ (vết ép, không có giọt chảy), rồi bịa chuyện máy phụ lọt khí để đèn tắt 17 phút.",
+            "keywords": ["day chi", "cau chi", "kim", "cat", "giot chay", "xa e", "lot khi", "may phu", "17 phut"],
+            "probe": "Cầu chì đứt vì sao? Máy phụ có hỏng không?"
+          },
+          {
+            "id": "so-dai",
+            "text": "Nghĩa viết chen dòng 23:47 vào sổ đài bằng bút bi mực đen của mình, báo đất liền lúc 0:05, và đốt trang 60 trong bếp.",
+            "keywords": ["23:47", "viet chen", "muc den", "but bi", "so dai", "dot", "bep", "giay chay", "trang 60"],
+            "probe": "Lấy gì chứng minh dòng 23:47 là giả?"
+          }
+        ],
+        "hint": "Gợi ý: giám định sự cố điện, khám xét bếp tập thể và giám định mực."
+      },
+      {
+        "id": "dong-co",
+        "ask": "Cuối cùng: vì sao hai người ra tay đúng đêm bão?",
+        "facts": [
+          {
+            "id": "dau",
+            "text": "Thắng rút 3.200 lít dầu bán cho tàu HP-9127, Nghĩa hẹn giờ tàu và lấy phần tiền; tối 24/9 ông Quyết soát sổ đài, định 6 giờ sáng điện bổ sung cho xí nghiệp.",
+            "keywords": ["dau", "3.200", "3200", "hp-9127", "9127", "hen gio", "so dai", "dien bo sung", "6 gio", "xi nghiep", "hai"],
+            "probe": "Ông Quyết đã phát hiện ra điều gì tối hôm ấy?"
+          }
+        ],
+        "hint": "Gợi ý: điện văn của xí nghiệp, trang 61 và sổ tay chủ tàu."
+      }
+    ]
+  }
+}

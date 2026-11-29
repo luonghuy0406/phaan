@@ -1,406 +1,1753 @@
 {
   "id": "gac-den-hon-dau",
   "no": 8,
-  "status": "coming-soon",
+  "status": "available",
   "title": "Gác đèn Hòn Dáu",
-  "tagline": "Bão số 5 ập vào vịnh Bắc Bộ, ngọn hải đăng vụt tắt 17 phút — đúng khoảng thời gian một sinh mạng rơi xuống chân vách đá.",
+  "subtitle": "Một đêm bão, mười bảy phút tối đèn và một dòng chữ viết chen trong sổ",
+  "tagline": "Bão số 5 ập vào vịnh Bắc Bộ, ngọn hải đăng vụt tắt 17 phút. Sáng hôm sau, người gác đèn ba mươi năm nằm dưới chân vách đá.",
   "difficulty": 4,
   "players": "2–6",
-  "duration": "130–150 phút",
-  "setting": "Trạm hải đăng Hòn Dáu, Hải Phòng (hư cấu)",
+  "duration": "100–130 phút",
+  "setting": "Trạm hải đăng Hòn Dáu, Đồ Sơn, Hải Phòng (nhân vật và sự việc hư cấu)",
+  "era": "Tháng 9/1998",
   "tags": [
     "Án mạng",
-    "Cô lập đảo bão",
-    "Phá hoại lưới điện",
-    "Hải đăng"
+    "Đảo bão",
+    "Hải đăng",
+    "Có đồng phạm"
   ],
   "cover": "images/cover.webp",
-  "synopsis": "Đêm 24/09/1998, cơn bão số 5 đổ bộ vào vịnh Bắc Bộ với sức gió giật cấp 11. Đảo Hòn Dáu hoàn toàn bị cô lập giữa biển khơi gầm thét. Đúng 23h43, máy phát điện chính nổ cầu chì tổng, ngọn hải đăng vụt tắt trong 17 phút sinh tử trước khi nguồn phụ được đóng. Sáng hôm sau khi bão tan, thi thể Trạm trưởng Đỗ Đình Quyết được tìm thấy dưới chân vách đá sau tháp đèn với vết thương chí mạng trên lưng.",
+  "contentWarning": "Hồ sơ có mô tả một vụ án mạng. Trạm hải đăng Hòn Dáu là địa danh thật; mọi nhân vật và sự việc đều hư cấu.",
+  "synopsis": [
+    "Đêm 24/9/1998, bão số 5 quét qua vùng biển Hải Phòng. Lúc 23:43, ngọn hải đăng Hòn Dáu tắt phụt và chỉ sáng lại sau 17 phút.",
+    "Sáng hôm sau, trạm trưởng Đỗ Đình Quyết được tìm thấy dưới chân vách đá sau trạm. Anh em trên đảo nói ông ra kiểm tra tủ điện lúc mất điện rồi trượt chân."
+  ],
   "intro": {
     "title": "Gác đèn Hòn Dáu",
     "paragraphs": [
-      "Bạn cùng đoàn công tác Công an thành phố Hải Phòng theo tàu cứu hộ vượt sóng ra đảo Hòn Dáu. Bốn con người túc trực trên đảo trong đêm cuồng phong, nhưng một người đã vĩnh viễn nằm lại dưới rạn đá ngầm.",
-      "Kẻ thủ ác đã dùng kỹ thuật ngắn mạch trễ tinh vi để tạo bằng chứng ngoại phạm hoàn hảo trong phòng máy nổ. Bạn có đủ bản lĩnh để giải mã sự thật?",
-      "Bạn là điều tra viên thụ lý hồ sơ. Hãy đọc kỹ các tài liệu trên bàn, đối chiếu lời khai và trả lời từng trọng điểm để mở niêm phong phần hồ sơ tiếp theo."
+      "Đêm 24/9/1998, gió giật cấp 11 quất vào đảo Hòn Dáu. Trên đảo có bốn người của trạm hải đăng, dưới vụng Tây có hai tàu cá neo tránh bão.",
+      "Lúc 23:43, ngọn đèn tắt phụt. Mười bảy phút sau nó sáng lại. Sáng hôm sau, trạm trưởng Đỗ Đình Quyết nằm trên ghềnh đá dưới chân hiên sau, cách mặt hiên hai mươi hai mét.",
+      "Bạn là điều tra viên Phòng Cảnh sát hình sự Công an thành phố Hải Phòng, ra đảo theo chuyến tàu đầu tiên sau bão. Mọi người đều nói ông ngã trong bóng tối. Hãy bắt đầu từ câu hỏi: ông ra hiên sau lúc nào?"
     ],
-    "objective": "Làm rõ nạn nhân chết thế nào và vì sao ngọn hải đăng tắt, kiểm chứng bằng chứng ngoại phạm của những người trên đảo, rồi chỉ ra kẻ thủ ác."
+    "objective": "Tìm ra ai đã giết ông Quyết, ai đã giúp che giấu, bằng cách nào và vì sao."
+  },
+  "victim": {
+    "id": "quyet",
+    "name": "Đỗ Đình Quyết",
+    "age": 56,
+    "role": "Trạm trưởng trạm hải đăng Hòn Dáu",
+    "image": "images/id-quyet.webp",
+    "note": "Tìm thấy dưới chân vách đá sau trạm sáng 25/9/1998. Ba mươi năm gác đèn trên các đảo vịnh Bắc Bộ."
+  },
+  "suspects": [
+    {
+      "id": "thang",
+      "name": "Vũ Văn Thắng",
+      "age": 42,
+      "role": "Phó trạm trưởng, phụ trách máy và điện",
+      "image": "images/id-thang.webp",
+      "suspicion": "Một mình trong phòng máy lúc cầu chì tổng đứt; ký các phiếu xuất dầu bị nghi hao hụt."
+    },
+    {
+      "id": "nghia",
+      "name": "Hoàng Đức Nghĩa",
+      "age": 38,
+      "role": "Nhân viên điện đài vô tuyến",
+      "image": "images/id-nghia.webp",
+      "suspicion": "Cãi nhau với trạm trưởng ở bữa tối vì không được nghỉ phép về với vợ sắp sinh."
+    },
+    {
+      "id": "tung",
+      "name": "Bùi Xuân Tùng",
+      "age": 25,
+      "role": "Công nhân trực đèn",
+      "image": "images/id-tung.webp",
+      "suspicion": "Bị trạm trưởng đề nghị chấm dứt hợp đồng vì ngủ gật trong ca trực."
+    },
+    {
+      "id": "hai",
+      "name": "Phạm Văn Hải",
+      "age": 47,
+      "role": "Chủ tàu cá HP-9127",
+      "image": "images/id-hai.webp",
+      "suspicion": "Lên trạm lúc 22:45 đêm bão; tàu của ông bị nghi mua dầu của trạm."
+    }
+  ],
+  "aiInterrogation": true,
+  "audio": {
+    "intro": "audio/intro.mp3",
+    "finale": "audio/finale.mp3"
   },
   "documents": [
+    {
+      "id": "d00",
+      "stage": 1,
+      "type": "people",
+      "title": "Nạn nhân và những người trên đảo đêm bão",
+      "paragraphs": [
+        "Đêm 24/9/1998, trên đảo Hòn Dáu có bốn cán bộ, công nhân trạm hải đăng và hai tàu cá neo tránh bão ở vụng Tây. Dưới đây là những người được đưa vào diện xác minh chiều 25/9."
+      ]
+    },
     {
       "id": "d01",
       "stage": 1,
       "type": "newspaper",
-      "title": "Báo Hải Phòng - Tang thương trên đảo tiền tiêu Hòn Dáu sau bão số 5",
-      "date": "26/09/1998",
-      "content": "**TRẠM TRƯỞNG HẢI ĐĂNG TỬ NẠN TRONG ĐÊM BÃO DỮ DỘI**\n\nCơn bão số 5 vừa quét qua vịnh Bắc Bộ đã gây thiệt hại nghiêm trọng. Tại trạm hải đăng cổ Hòn Dáu (Đồ Sơn), Trạm trưởng Đỗ Đình Quyết (56 tuổi) đã tử nạn trong khi làm nhiệm vụ chỉ huy bão đêm 24/09.\n\nĐáng chú ý, hệ thống đèn biển đã bị mất tín hiệu trong 17 phút lúc nửa đêm do sự cố nổ cầu chì máy nổ. Do đảo bị cắt đứt liên lạc đường thủy trong bão, đến chiều 25/09 tàu cứu nạn mới tiếp cận được hiện trường. Công an thành phố đang phối hợp điều tra nguyên nhân vụ việc đau lòng này.",
+      "title": "Báo Tin Đất Cảng: Hải đăng Hòn Dáu tắt 17 phút giữa bão",
+      "masthead": "Tin Đất Cảng",
+      "issue": "Số 1.412",
+      "date": "Thứ Bảy, 26/9/1998",
+      "headline": "Hải đăng Hòn Dáu tắt 17 phút giữa bão, trạm trưởng tử nạn",
+      "deck": "Người gác đèn ba mươi năm được tìm thấy dưới chân vách đá sau trạm.",
       "image": "images/d01-bao-chi.webp",
-      "imageCaption": "Ảnh tư liệu Báo Hải Phòng: Tháp hải đăng cổ Hòn Dáu trong giông bão"
+      "imageCaption": "Đảo Hòn Dáu sáng 25/9, chụp từ tàu cứu hộ.",
+      "paragraphs": [
+        "Đêm 24/9, cơn bão số 5 quét qua vùng biển Hải Phòng với gió giật cấp 11. Từ 23 giờ 43 đến 0 giờ ngày 25/9, ngọn hải đăng Hòn Dáu bị tắt do sự cố máy phát điện. Tàu hàng Hồng Hà 05 đang tránh bão ngoài phao số 0 đã báo về đất liền việc mất đèn.",
+        "Sáng 25/9, thi thể ông Đỗ Đình Quyết (56 tuổi), trạm trưởng, được phát hiện dưới chân vách đá phía sau khu nhà trạm. Theo anh em trên đảo, lúc mất điện ông ra hiên sau kiểm tra tủ điện rồi không trở về.",
+        "Ông Quyết có ba mươi năm gác đèn trên các đảo vịnh Bắc Bộ. Công an thành phố đã ra đảo làm rõ vụ việc."
+      ]
     },
     {
       "id": "d02",
       "stage": 1,
-      "type": "report",
-      "title": "Biên bản hiện trường chân vách đá bãi đá ngầm",
-      "date": "16h00 ngày 25/09/1998",
-      "content": "**BIÊN BẢN KHÁM NGHIỆM HIỆN TRƯỜNG**\n\n- **Địa điểm**: Bãi đá ngầm chân vách đá dựng đứng phía sau ngọn hải đăng Hòn Dáu, độ cao từ lan can tầng 2 xuống mặt đá ngầm khoảng 25 mét.\n- **Tình trạng nạn nhân**: Nằm úp trên phiến đá hộc lởm chởm, thi thể bị sóng biển dập dềnh va đập. Mặc áo len cổ lọ màu tro, quần vải kaki xanh công nhân đèn biển.\n- **Vết tích trên lan can tầng 2**: Một đoạn lan can sắt hoa thời Pháp có vết trầy xước sơn mới toanh và một chiếc nút áo nhựa rơi cạnh chân cột sắt.",
-      "image": "images/d02-ban-do-dao.webp",
-      "imageCaption": "Sơ đồ cao độ và các công trình trên đảo Hòn Dáu"
+      "type": "evidence",
+      "title": "Biên bản khám nghiệm hiện trường hiên sau và chân vách đá",
+      "code": "211/KNHT",
+      "fields": [
+        {
+          "label": "Địa điểm",
+          "value": "Hiên sau khu nhà ở trạm hải đăng Hòn Dáu và chân vách đá phía dưới"
+        },
+        {
+          "label": "Người chết",
+          "value": "Đỗ Đình Quyết, 56 tuổi, trạm trưởng"
+        }
+      ],
+      "image": "images/d02-hien-sau.webp",
+      "imageCaption": "Hiên sau khu nhà trạm chiều 25/9: lan can sát mép vách đá, tủ điện ngoài trời và luống rau đất đỏ.",
+      "paragraphs": [
+        "**1. Hiên sau.** Hiên sau nối với hành lang khu nhà ở, mái tôn che rộng 2 m. Phía ngoài là lan can sắt cao 1 m chạy sát mép vách đá. Lan can không gãy, không cong.",
+        "Dưới mái hiên gắn **hai đèn pha 500 W** chạy chung nguồn máy phát chính. Khi trạm mất điện, cả hiên tối hẳn.",
+        "Tủ điện ngoài trời gắn tường dưới mái che: khoá móc nguyên, **bên trong khô ráo**, các áp-tô-mát ở vị trí đóng, không có dấu hiệu chập cháy.",
+        "**2. Luống rau.** Sát chân lan can có một luống rau dài 4 m, đất đỏ chở từ đất liền. Mặt luống phủ một lớp tro bếp còn mới (anh Bùi Xuân Tùng cho biết trạm trưởng rắc chiều 23/9).",
+        "Đoạn mép luống sát lan can bị giẫm nát. Mưa đã xoá hết dấu giày.",
+        "Toàn bộ sân trạm, lối đi và hành lang có mái che từ khu nhà ở sang chân tháp đều **lát xi măng**. Trên đảo, đất đỏ chỉ có ở luống rau này.",
+        "**3. Chân vách đá.** Tử thi mắc trên ghềnh đá sát mép nước, thẳng dưới đoạn lan can cạnh luống rau, cách mặt hiên khoảng 22 m.",
+        "Nạn nhân mặc áo len, quần dài, đi dép nhựa. **Không mặc áo mưa. Không tìm thấy đèn pin** trên người, trên ghềnh đá hay dọc lan can."
+      ]
     },
     {
       "id": "d03",
       "stage": 1,
       "type": "report",
-      "title": "Kết quả giám định pháp y tử thi Trạm trưởng Quyết",
-      "date": "18h30 ngày 25/09/1998",
-      "content": "**KẾT QUẢ KHÁM NGHIỆM TỬ THI**\n\n1. **Chấn thương vỡ hộp sọ**: Nạn nhân bị đa chấn thương do rơi từ độ cao 25 mét đập vào đá ngầm.\n2. **Vết thương tiên phát (nguyên nhân tử vong chính)**: Tại vùng lưng bên phải kề xương bả vai có một vết thương thấu ngực sâu 12cm đâm xuyên màng phổi và tiểu thùy phổi. Vết thương có đặc điểm bờ mép sắc gọn, lưỡi dao dày có rãnh thoát máu (đặc trưng của dao găm thợ lặn quân sự).\n3. **Kết luận pháp y**: Vết đâm xảy ra khi tim còn đập mạnh, có phản ứng viêm và xuất huyết cấp tính trước khi cơ thể rơi xuống chân vách đá. Nạn nhân đã bị sát hại trước khi rơi xuống vực lúc khoảng 23h20 đến 23h35 đêm 24/09/1998.",
-      "image": "images/d03-giai-phau.webp",
-      "imageCaption": "Bản vẽ giám định pháp y: Vết thương thấu ngực do dao găm và đa chấn thương rơi ngã"
+      "title": "Kết quả giám định pháp y tử thi ông Đỗ Đình Quyết",
+      "header": [
+        "Trung tâm Pháp y",
+        "Sở Y tế Hải Phòng"
+      ],
+      "heading": "Kết quả giám định pháp y",
+      "code": "96/PY",
+      "date": "Ngày 26 tháng 9 năm 1998",
+      "sections": [
+        {
+          "heading": "1. Thương tích vùng chẩm",
+          "paragraphs": [
+            "Một vết lõm vỡ xương hình cung, đường kính khoảng 2,5 cm, bờ gọn, do **vật tày bằng kim loại có đầu tròn** tác động mạnh từ phía sau.",
+            "Thương tích này không phù hợp với va đập vào ghềnh đá: đá ghềnh sắc cạnh để lại vết rách bờ nham nhở, như các vết ở vai và hông."
+          ]
+        },
+        {
+          "heading": "2. Thương tích do rơi",
+          "paragraphs": [
+            "Gãy xương đùi, xương sườn và nhiều vết rách da. Các thương tích này có phản ứng sống rất yếu: **khi rơi, nạn nhân đã bất tỉnh sâu hoặc đã chết**."
+          ]
+        },
+        {
+          "heading": "3. Thời gian chết",
+          "paragraphs": [
+            "Căn cứ thức ăn trong dạ dày (bữa tối khoảng 19 giờ), thời gian chết ước tính từ 22 giờ 30 ngày 24/9 đến 0 giờ 30 ngày 25/9."
+          ]
+        }
+      ],
+      "signature": "Giám định viên: BS. Lê Thị Hồng"
     },
     {
       "id": "d04",
       "stage": 1,
-      "type": "report",
-      "title": "Sơ đồ mặt bằng trạm hải đăng Hòn Dáu",
-      "date": "19h00 ngày 25/09/1998",
-      "content": "**SƠ ĐỒ THÁP HẢI ĐĂNG VÀ KHU VỰC LIÊN QUAN**\n\n- **Tầng hầm**: Phòng máy phát điện diesel (gồm máy chính Yanmar 50kVA và máy phụ 15kVA), tủ cầu dao phân phối điện và kho chứa dầu diesel.\n- **Tầng 1**: Phòng sinh hoạt chung, bếp, tủ sấy quần áo bảo hộ.\n- **Tầng 2**: Phòng làm việc và phòng ngủ của Trạm trưởng Quyết, có cửa mở ra ban công đá phía sau nhìn thẳng xuống vách biển sâu.\n- **Tầng 3 (Đài quan sát)**: Phòng thông tin vô tuyến điện đài của nhân viên Nghĩa.\n- **Tầng đỉnh tháp (Đài quang)**: Tháp thấu kính Fresnel và bóng đèn cao áp hải đăng, nơi trực của công nhân Tùng.\n\nGhi trên bản vẽ: tháp cao 25 m, xây dựng năm 1892. Từ trên xuống: đài quang (thấu kính Fresnel), phòng điện đài vô tuyến, phòng Trạm trưởng có lan can đá, phòng sinh hoạt, phòng máy phát Yanmar 50kVA ở chân tháp.",
-      "image": "images/d04-so-do-thap-den.webp",
-      "imageCaption": "Sơ đồ mặt cắt kỹ thuật tháp hải đăng Hòn Dáu và vị trí các tầng"
+      "type": "scan",
+      "title": "Sơ đồ trạm hải đăng Hòn Dáu",
+      "image": "images/d04-so-do-tram.webp",
+      "caption": "Sơ đồ lập khi khám nghiệm: tháp đèn, phòng máy, khu nhà ở, hiên sau, vụng Tây và cầu cảng Nam."
     },
     {
       "id": "d05",
       "stage": 1,
-      "type": "note",
-      "title": "Nhật ký vận hành kỹ thuật đèn biển Hòn Dáu",
-      "date": "24/09/1998",
-      "content": "**TRÍCH SỔ TRỰC KỸ THUẬT VẬN HÀNH**\n\n- 18h00: Khởi động máy phát điện chính Yanmar 50kVA. Bật đèn hải đăng phục vụ dẫn luồng tàu tránh bão số 5.\n- 22h00: Máy nổ chính vận hành bình thường.\n- 23h25: Tuần tra, không phát hiện bất thường.\n- 23h43: Cầu chì tổng tủ điện chính phát nổ chập cháy dữ dội. Toàn bộ trạm mất điện, hải đăng tắt hoàn toàn tín hiệu luồng.\n- 00h00 (25/09): Đóng điện thành công từ máy phát phụ 15kVA. Ngọn hải đăng hoạt động trở lại sau đúng 17 phút gián đoạn.\n\n(Mỗi dòng nhật ký có chữ ký của người trực ca ở cột cuối.)",
-      "image": "images/d05-nhat-ky-hai-dang.webp",
-      "imageCaption": "Trích sổ nhật ký ca trực kỹ thuật: Đèn biển tắt ngắt quãng 17 phút từ 23h43 đến 00h00"
+      "type": "report",
+      "title": "Sổ trực đèn đêm 24/9 (trích)",
+      "header": [
+        "Xí nghiệp Bảo đảm hàng hải Hải Phòng",
+        "Trạm hải đăng Hòn Dáu"
+      ],
+      "heading": "Sổ trực đèn",
+      "date": "Ca đêm 24/9/1998",
+      "fields": [
+        {
+          "label": "Người trực",
+          "value": "Bùi Xuân Tùng, công nhân vận hành đèn"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "22:00",
+          "paragraphs": [
+            "Nhận ca. Đèn quay đều, chớp đúng chu kỳ. Gió cấp 8, mưa to. (Tùng)"
+          ]
+        },
+        {
+          "heading": "23:00",
+          "paragraphs": [
+            "Trạm trưởng lên kiểm tra đèn. Đèn tốt. (Chữ ký: Đỗ Đình Quyết)"
+          ]
+        },
+        {
+          "heading": "23:30",
+          "paragraphs": [
+            "Đèn quay bình thường. Gió cấp 9. (Tùng)"
+          ]
+        },
+        {
+          "heading": "23:43",
+          "paragraphs": [
+            "Mất điện. Đèn tắt, mô-tơ quay dừng. Xuống phòng máy. (Tùng)"
+          ]
+        },
+        {
+          "heading": "00:00",
+          "paragraphs": [
+            "Phó trạm đóng máy phụ, đèn sáng lại. Tổng thời gian tắt: 17 phút. (Tùng)"
+          ]
+        }
+      ],
+      "signature": "Người trực: Bùi Xuân Tùng"
     },
     {
       "id": "d06",
-      "stage": 2,
+      "stage": 1,
       "type": "testimony",
       "title": "Lời khai của Phó trạm trưởng Vũ Văn Thắng",
-      "date": "20h00 ngày 25/09/1998",
+      "header": [
+        "Công an thành phố Hải Phòng",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "16 giờ 00 ngày 25/9/1998",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Vũ Văn Thắng, 42 tuổi, phó trạm trưởng, phụ trách máy và điện"
+        }
+      ],
       "lines": [
         {
           "n": 1,
-          "text": "Tôi phụ trách kỹ thuật điện và máy nổ của trạm hải đăng."
+          "speaker": "Điều tra viên",
+          "text": "Tối 24/9 anh ở đâu?"
         },
         {
           "n": 2,
-          "text": "Đêm bão biển gầm rú dữ dội, máy nổ phải chạy hết công suất để vừa cấp điện đèn biển vừa chạy bơm nước chống ngập."
+          "speaker": "Vũ Văn Thắng",
+          "text": "Từ 22 giờ 30 tôi xuống phòng máy dưới chân tháp, trực máy chính vì bão. Tôi không ra khỏi phòng máy đến sáng."
         },
         {
           "n": 3,
-          "text": "Từ lúc 23h00 đêm qua tôi túc trực liên tục dưới tầng hầm máy nổ theo dõi áp suất dầu bôi trơn, không hề bước chân lên các tầng trên nửa bước cho tới tận sáng."
+          "speaker": "Điều tra viên",
+          "text": "Lần cuối anh gặp trạm trưởng là lúc nào?"
         },
         {
           "n": 4,
-          "text": "Đúng 23h43 cầu chì tổng bỗng nổ tung tóe lửa, trạm tối om."
+          "speaker": "Vũ Văn Thắng",
+          "text": "Lúc 22 giờ 30, anh Quyết xuống phòng máy dặn tôi trực máy cả đêm. Sau đó tôi không gặp anh ấy nữa."
         },
         {
           "n": 5,
-          "text": "Vừa lúc đó cậu Tùng từ trên tháp đèn hớt hải chạy xuống tầng hầm tìm tôi."
+          "speaker": "Điều tra viên",
+          "text": "Anh kể lại lúc 23 giờ 43."
         },
         {
           "n": 6,
-          "text": "Cậu Tùng và tôi cùng nhau tháo cầu chì cháy và giật nổ máy phát phụ đến đúng 00h00 mới cấp lại điện cho tháp đèn."
+          "speaker": "Vũ Văn Thắng",
+          "text": "Cầu chì tổng nổ đánh \"bụp\" một cái, máy chính mất tải, cả trạm tối om. Tôi chuyển sang máy phụ."
         },
         {
           "n": 7,
-          "text": "Cậu Tùng chứng kiến tôi ở dưới hầm máy suốt thời gian đó, tôi làm sao giết anh Quyết được!"
+          "speaker": "Điều tra viên",
+          "text": "Vì sao 17 phút sau đèn mới sáng?"
+        },
+        {
+          "n": 8,
+          "speaker": "Vũ Văn Thắng",
+          "text": "Máy phụ không nổ. Đường dầu lọt khí, tôi phải xả e từng đoạn ống, mất mười mấy phút. Đúng 0 giờ máy phụ mới nổ."
+        },
+        {
+          "n": 9,
+          "speaker": "Điều tra viên",
+          "text": "Có ai xuống phòng máy với anh không?"
+        },
+        {
+          "n": 10,
+          "speaker": "Vũ Văn Thắng",
+          "text": "Tùng chạy xuống lúc 23 giờ 46, đứng cầm đèn pin soi cho tôi làm."
         }
-      ]
+      ],
+      "signature": "Người khai: Vũ Văn Thắng"
     },
     {
       "id": "d07",
-      "stage": 2,
+      "stage": 1,
       "type": "testimony",
-      "title": "Lời khai của công nhân vận hành tháp đèn Bùi Xuân Tùng",
-      "date": "20h45 ngày 25/09/1998",
+      "title": "Lời khai của nhân viên điện đài Hoàng Đức Nghĩa",
+      "header": [
+        "Công an thành phố Hải Phòng",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "17 giờ 00 ngày 25/9/1998",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Hoàng Đức Nghĩa, 38 tuổi, nhân viên điện đài vô tuyến"
+        }
+      ],
       "lines": [
         {
           "n": 1,
-          "text": "Tôi được phân công trực đài quang trên đỉnh tháp đèn suốt ca đêm từ 20h đến 04h sáng."
+          "speaker": "Điều tra viên",
+          "text": "Tối 24/9 anh làm gì?"
         },
         {
           "n": 2,
-          "text": "Gió bão cấp 11 quất rung chuyển cả ngọn tháp, tôi sợ thấu kính bị nứt nên phải liên tục dùng giẻ lau kiểm tra."
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Tôi trực điện đài. Cứ ba mươi phút tôi gọi Đài thông tin duyên hải Đồ Sơn một lần, báo thời tiết và tình trạng đèn."
         },
         {
           "n": 3,
-          "text": "Đúng 23h43 bóng đèn cao áp phụt tắt tối đen như mực."
+          "speaker": "Điều tra viên",
+          "text": "Bữa tối anh có to tiếng với trạm trưởng?"
         },
         {
           "n": 4,
-          "text": "Tôi bật đèn pin chạy thục mạng xuống cầu thang xoắn ốc xuống thẳng tầng hầm tìm anh Thắng."
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Vợ tôi sắp sinh, tôi xin về Kiến An. Anh ấy không cho vì bão, không có người thay. Tôi có nói nặng mấy câu, chỉ thế thôi."
         },
         {
           "n": 5,
-          "text": "Khoảng 23h46 tôi xuống tới tầng hầm thì thấy anh Thắng đang cầm kìm đứng trước tủ điện khói bốc nghi ngút."
+          "speaker": "Điều tra viên",
+          "text": "Lần cuối anh biết trạm trưởng còn sống là lúc nào?"
         },
         {
           "n": 6,
-          "text": "Hai anh em tôi hì hục sửa và quay tay quay máy phụ đến đúng 00h00 thì đèn sáng lại."
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Lúc 23 giờ 47, ngay sau khi mất điện. Anh ấy đi ngang cửa phòng đài, nói: \"Mất điện rồi, tôi ra xem tủ điện hiên sau.\" Tôi ghi ngay vào sổ đài."
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Sau đó thì sao?"
+        },
+        {
+          "n": 8,
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "0 giờ 05 tôi báo đất liền. Ba anh em cầm đèn pin ra hiên sau tìm, gió quá, không thấy gì, đành chờ sáng."
         }
-      ]
+      ],
+      "signature": "Người khai: Hoàng Đức Nghĩa"
     },
     {
       "id": "d08",
-      "stage": 2,
+      "stage": 1,
       "type": "testimony",
-      "title": "Lời khai của nhân viên vô tuyến Hoàng Đức Nghĩa",
-      "date": "21h30 ngày 25/09/1998",
+      "title": "Lời khai của công nhân trực đèn Bùi Xuân Tùng",
+      "header": [
+        "Công an thành phố Hải Phòng",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "18 giờ 00 ngày 25/9/1998",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Bùi Xuân Tùng, 25 tuổi, công nhân vận hành đèn"
+        }
+      ],
       "lines": [
         {
           "n": 1,
-          "text": "Tôi trực máy bộ đàm ICOM ở tầng 3 để liên lạc với Cảng vụ Hải Phòng."
+          "speaker": "Điều tra viên",
+          "text": "Anh trực ca nào?"
         },
         {
           "n": 2,
-          "text": "Máy bộ đàm của tôi chạy bằng bình ắc-quy 24V riêng biệt nên khi trạm mất điện lúc 23h43 máy vẫn phát sóng được."
+          "speaker": "Bùi Xuân Tùng",
+          "text": "Em trực ca đêm trên tầng đèn, từ 22 giờ đến 6 giờ sáng."
         },
         {
           "n": 3,
-          "text": "Lúc 23h45 tôi có dùng bộ đàm nội bộ gọi xuống phòng anh Quyết ở tầng 2 báo cáo sự cố mất điện nhưng không thấy anh Quyết nhấc máy."
+          "speaker": "Điều tra viên",
+          "text": "Đêm ấy có gì khác thường?"
+        },
+        {
+          "n": 4,
+          "speaker": "Bùi Xuân Tùng",
+          "text": "23 giờ bác Quyết lên kiểm tra đèn, ký sổ, dặn bão to phải thức. Bác xuống rồi em ngồi ngay bàn trực nhìn đèn, không chợp mắt phút nào."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Lúc mất điện?"
+        },
+        {
+          "n": 6,
+          "speaker": "Bùi Xuân Tùng",
+          "text": "23 giờ 43 đèn tắt phụt, mô-tơ quay dừng. Em ghi sổ rồi chạy xuống phòng máy. 23 giờ 46 em tới nơi, thấy anh Thắng cầm cờ-lê đứng cạnh máy."
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Anh có biết trạm trưởng đề nghị cho anh nghỉ việc?"
+        },
+        {
+          "n": 8,
+          "speaker": "Bùi Xuân Tùng",
+          "text": "Em biết. Em ngủ gật trong ca một lần, em hứa sửa rồi. Em không oán bác."
+        },
+        {
+          "n": 9,
+          "speaker": "Điều tra viên",
+          "text": "Sáng nay ai thấy thi thể?"
+        },
+        {
+          "n": 10,
+          "speaker": "Bùi Xuân Tùng",
+          "text": "6 giờ 10 em ra hiên sau, nhìn xuống ghềnh đá thì thấy bác."
         }
-      ]
+      ],
+      "signature": "Người khai: Bùi Xuân Tùng"
     },
     {
       "id": "d09",
       "stage": 2,
-      "type": "report",
-      "title": "Nhật ký phát tín hiệu vô tuyến trạm Hòn Dáu",
-      "date": "24/09/1998",
-      "content": "**TRÍCH BẢN GHI ĐIỆN BÁO GỬI CẢNG VỤ HẢI PHÒNG**\n\n- 23h00: 'Gió bão hướng Đông Bắc giật cấp 11. Đèn luồng hoạt động tốt.' (Ký tên: Nghĩa).\n- 23h45: 'Khẩn cấp: Trạm nổ cầu chì tổng, đèn luồng tạm tắt lúc 23h43. Đang khắc phục bằng máy phụ.'\n- 00h02: 'Máy phát phụ đã cấp điện trở lại. Đèn sáng bình thường.'"
-    },
-    {
-      "id": "d10",
-      "stage": 3,
-      "type": "report",
-      "title": "Bản giám định kỹ thuật nguyên nhân nổ cầu chì tổng",
-      "date": "08h30 ngày 26/09/1998",
-      "image": "images/d10-cau-chi-got-mong.webp",
-      "imageCaption": "Ảnh giám định kỹ thuật: Cầu chì tổng 100A bị nổ và ruột chì bị gọt mỏng cơ học",
-      "content": "**KẾT QUẢ GIÁM ĐỊNH HỆ THỐNG ĐIỆN VÀ MÁY PHÁT YANMAR**\n\n1. Cầu chì tổng 100A tủ điện chính bị nổ đứt toác. Kiểm tra mảnh dây chì còn lại phát hiện ruột chì bị gọt mỏng cơ học chỉ còn 30% tiết diện, làm giảm khả năng chịu tải xuống dưới 30A.\n2. **Phát hiện thiết bị lạ tại máy phát chính**:\n   - Kẹp sát vào vỏ cuộn dây stato của máy phát Yanmar có một thanh lưỡng kim nhiệt (bimetal) tự chế gắn dây đồng nhỏ.\n   - Khi cuộn stato hoạt động liên tục trong khoảng 80-100 phút, nhiệt độ cuộn dây đạt ngưỡng 85°C làm thanh lưỡng kim cong vòng, chạm vào thanh giằng tiếp địa kim loại gây hiện tượng ngắn mạch có chủ đích!\n3. **Kết luận kỹ thuật**: Sự cố chập nổ cầu chì lúc 23h43 **hoàn toàn là hành vi phá hoại được lập trình trễ bằng hiệu ứng nhiệt** nhằm gây mất điện tự động sau khi máy phát vận hành được gần 2 tiếng!\n\n**Ảnh kèm theo**: cầu chì tổng cháy xém đặt cạnh thước cặp điện tử; số đo đường kính phần ruột chì còn lại hiển thị **0,95 mm**."
-    },
-    {
-      "id": "d11",
-      "stage": 3,
-      "type": "photo",
-      "title": "Ảnh chụp thanh lưỡng kim nhiệt gài lén vào stato máy nổ",
-      "date": "09h00 ngày 26/09/1998",
-      "image": "images/d11-may-phat.webp",
-      "imageCaption": "Cận cảnh thanh lưỡng kim nhiệt T-85 kẹp cuộn stato máy phát điện Yanmar 50kVA",
-      "content": "Ảnh chụp cận cảnh máy phát Yanmar: Thanh lưỡng kim nhiệt kẹp sát cuộn stato đồng đỏ có mã hiệu 'T-85 Thermo'. Đầu kim loại tiếp xúc có vệt hồ quang điện đen khét cháy xém trên thanh tiếp địa.\n\nThẻ đánh dấu tang vật **số 03** đặt ngay cạnh điểm kẹp thanh lưỡng kim."
-    },
-    {
-      "id": "d12",
-      "stage": 3,
       "type": "testimony",
-      "title": "Lời khai bổ sung của Bùi Xuân Tùng về tủ sấy quần áo",
-      "date": "09h45 ngày 26/09/1998",
+      "title": "Lời khai của chủ tàu cá HP-9127 Phạm Văn Hải",
+      "header": [
+        "Công an thành phố Hải Phòng",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "08 giờ 00 ngày 26/9/1998",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Phạm Văn Hải, 47 tuổi, chủ tàu cá HP-9127, neo tránh bão ở vụng Tây"
+        }
+      ],
       "lines": [
         {
           "n": 1,
-          "text": "Chiều hôm 24/09 trước khi bão vào, chiếc tủ sấy quần áo bảo hộ ở tầng 1 bị hỏng rơ-le ngắt nhiệt."
+          "speaker": "Điều tra viên",
+          "text": "Tối 24/9 ông lên trạm làm gì?"
         },
         {
           "n": 2,
-          "text": "Anh Thắng có mang hộp đồ nghề tháo tung bộ rơ-le nhiệt của tủ sấy ra bảo đem xuống hầm kiểm tra."
+          "speaker": "Phạm Văn Hải",
+          "text": "Thằng cháu thuyền viên bị dây neo cứa đứt tay. 22 giờ 45 tôi lên trạm xin thuốc cầm máu. Anh Quyết cho thuốc, tôi về ngay."
         },
         {
           "n": 3,
-          "text": "Bộ rơ-le nhiệt tủ sấy đó của Liên Xô cũ, có gắn thanh lưỡng kim dập chữ T-85 hệt như thanh kim loại công an vừa tìm thấy!"
+          "speaker": "Điều tra viên",
+          "text": "Trạm trưởng có nói gì khác không?"
+        },
+        {
+          "n": 4,
+          "speaker": "Phạm Văn Hải",
+          "text": "Ông ấy hỏi vặn chuyện dầu. Tôi bảo tàu tôi đổ dầu ở cảng cá Hạ Long, có hoá đơn, chưa từng mua giọt dầu nào của trạm."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Ông về tàu lúc mấy giờ?"
+        },
+        {
+          "n": 6,
+          "speaker": "Phạm Văn Hải",
+          "text": "Khoảng 23 giờ. Rồi neo trôi, hai tàu buộc áp mạn vật lộn với sóng tới gần sáng."
+        }
+      ],
+      "signature": "Người khai: Phạm Văn Hải"
+    },
+    {
+      "id": "d10",
+      "stage": 2,
+      "type": "evidence",
+      "title": "Biên bản khám nghiệm phòng làm việc của trạm trưởng",
+      "code": "212/KN",
+      "image": "images/d10-moc-ao.webp",
+      "imageCaption": "Áo mưa và đèn pin của ông Quyết trên móc sau cửa phòng làm việc.",
+      "paragraphs": [
+        "**1. Sau cửa ra vào.** Trên móc treo sau cửa: áo mưa bộ màu vàng của ông Quyết (khô) và **một đèn pin ba pin, bật thử sáng tốt**. Các nhân viên xác nhận ông Quyết chỉ có một đèn pin, ra ngoài ban đêm lúc nào cũng cầm.",
+        "**2. Bàn làm việc.** Cốc chè uống dở, bút máy mở nắp. Sổ nhật ký công tác của trạm trưởng mở ở trang 61, còn trắng.",
+        "**Trang 60 bị xé mất**, mép xé ở gáy sổ còn mới. Các trang trước ghi đến hết ngày 23/9.",
+        "**3. Ghi nhận.** Không có dấu vết lục lọi. Ngăn kéo khoá. Cửa sổ đóng chốt trong."
+      ]
+    },
+    {
+      "id": "d11",
+      "stage": 2,
+      "type": "report",
+      "title": "Sổ liên lạc của Đài thông tin duyên hải Đồ Sơn đêm 24/9 (trích)",
+      "header": [
+        "Đài thông tin duyên hải Đồ Sơn"
+      ],
+      "heading": "Trích sổ liên lạc vô tuyến",
+      "code": "41/TTDH",
+      "date": "Ngày 26 tháng 9 năm 1998",
+      "sections": [
+        {
+          "heading": "23:00",
+          "paragraphs": [
+            "Hòn Dáu (người gọi: Nghĩa). Gió cấp 9, giật cấp 11. Đèn bình thường."
+          ]
+        },
+        {
+          "heading": "23:18–23:26",
+          "paragraphs": [
+            "Tàu cá HP-9127 (người gọi: chủ tàu Phạm Văn Hải) báo đang neo ở vụng Tây đảo Hòn Dáu, neo trôi, buộc áp mạn tàu HP-8840. Đài hướng dẫn thả thêm neo phụ."
+          ]
+        },
+        {
+          "heading": "23:30",
+          "paragraphs": [
+            "Hòn Dáu (Nghĩa). Gió cấp 10, giật cấp 11. Đèn bình thường."
+          ]
+        },
+        {
+          "heading": "23:44",
+          "paragraphs": [
+            "Tàu Hồng Hà 05 báo không thấy đèn Hòn Dáu."
+          ]
+        },
+        {
+          "heading": "00:05",
+          "paragraphs": [
+            "Hòn Dáu (Nghĩa). Mất điện từ 23:43 đến 00:00 do nổ cầu chì tổng, đã sáng lại bằng máy phụ. Trạm trưởng ra kiểm tra tủ điện hiên sau từ 23:47, chưa thấy về."
+          ]
+        },
+        {
+          "heading": "00:40",
+          "paragraphs": [
+            "Hòn Dáu (Nghĩa). Chưa tìm thấy trạm trưởng. Gió quá mạnh, chờ sáng."
+          ]
+        }
+      ],
+      "signature": "Trưởng ca: Đinh Thị Loan"
+    },
+    {
+      "id": "d12",
+      "stage": 2,
+      "type": "report",
+      "title": "Điện văn của Xí nghiệp gửi trạm Hòn Dáu ngày 23/9",
+      "header": [
+        "Xí nghiệp Bảo đảm hàng hải Hải Phòng"
+      ],
+      "heading": "Điện văn",
+      "code": "58/ĐV-XN",
+      "date": "Ngày 23 tháng 9 năm 1998",
+      "fields": [
+        {
+          "label": "Gửi",
+          "value": "Đồng chí Đỗ Đình Quyết, trạm trưởng trạm hải đăng Hòn Dáu"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Đã nhận",
+          "paragraphs": [
+            "Xí nghiệp đã nhận điện báo số 07 ngày 21/9 của đồng chí về hai việc sau."
+          ]
+        },
+        {
+          "heading": "2. Hao hụt dầu",
+          "paragraphs": [
+            "Từ tháng 7 đến tháng 9, trạm hao hụt **3.200 lít dầu diesel** so với giờ chạy máy. Các phiếu xuất dầu đều do phó trạm **Vũ Văn Thắng** ký. Có dấu hiệu dầu được bán cho tàu cá, nghi là tàu **HP-9127** (chủ tàu Phạm Văn Hải) thường neo ở vụng Tây."
+          ]
+        },
+        {
+          "heading": "3. Nhân sự",
+          "paragraphs": [
+            "Xí nghiệp ghi nhận đề nghị **chấm dứt hợp đồng** với công nhân **Bùi Xuân Tùng** vì ngủ gật trong ca trực đèn lần thứ hai."
+          ]
+        },
+        {
+          "heading": "4. Chỉ đạo",
+          "paragraphs": [
+            "Đoàn kiểm tra sẽ ra đảo ngay sau bão. Đề nghị giữ nguyên sổ máy, phiếu xuất dầu và sổ đài.",
+            "Điện văn do đài trạm Hòn Dáu thu lúc 14 giờ 20 ngày 23/9. Người thu: Hoàng Đức Nghĩa."
+          ]
+        }
+      ],
+      "signature": "Giám đốc Xí nghiệp: Trần Đình Khôi"
+    },
+    {
+      "id": "d13",
+      "stage": 2,
+      "type": "report",
+      "title": "Biên bản xác minh hai tàu cá neo ở vụng Tây",
+      "header": [
+        "Công an thành phố Hải Phòng",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản xác minh",
+      "code": "73/XM",
+      "date": "Ngày 26/9/1998",
+      "sections": [
+        {
+          "heading": "1. Hai tàu",
+          "paragraphs": [
+            "Tàu HP-9127 (chủ tàu Phạm Văn Hải, 2 thuyền viên) và tàu HP-8840 (chủ tàu Phạm Văn Tư, 3 thuyền viên) neo tránh bão ở vụng Tây từ chiều 24/9, buộc áp mạn nhau."
+          ]
+        },
+        {
+          "heading": "2. Lời xác nhận",
+          "paragraphs": [
+            "Ông Tư và ba thuyền viên tàu HP-8840 (không quen biết ông Hải trước đó) cùng xác nhận: ông Hải về tới tàu khoảng 23 giờ 05. Từ khoảng 23 giờ 10 đến 1 giờ sáng, hai tàu trôi neo, ông Hải đứng mũi tàu cầm đèn pha, gọi bờ bằng máy VHF, **không rời tàu lúc nào**."
+          ]
+        },
+        {
+          "heading": "3. Quãng đường",
+          "paragraphs": [
+            "Đường mòn từ vụng Tây lên hiên sau trạm dài khoảng 900 m, dốc đá. Thực nghiệm đêm 25/9 (gió cấp 6): đi một chiều mất 22 phút."
+          ]
+        }
+      ],
+      "signers": [
+        {
+          "role": "Điều tra viên",
+          "name": "Thiếu tá Nguyễn Hữu Long"
         }
       ]
     },
     {
-      "id": "d13",
-      "stage": 3,
-      "type": "report",
-      "title": "Bản vẽ sơ đồ nguyên lý ngắn mạch trễ",
-      "date": "10h15 ngày 26/09/1998",
-      "image": "images/d13-so-do-ngan-mach.webp",
-      "imageCaption": "Sơ đồ nguyên lý bẫy đoản mạch trễ: Cơ chế kích nổ cầu chì tự động sau 103 phút",
-      "content": "**SƠ ĐỒ NGUYÊN LÝ BẪY ĐOẢN MẠCH TRỄ**\n\n- Máy phát nổ lúc 18h00 nhưng tải thấp (chỉ thắp sáng đèn thường).\n- Đến 22h00 khi bắt đầu chạy thêm quạt hút và đèn công suất cao, stato sinh nhiệt tăng dần.\n- Sau đúng 103 phút (lúc 23h43), thanh lưỡng kim đạt độ cong cực đại 4mm chạm vỏ mát, gây chập nổ sợi chì bị gọt mỏng.\n\n**Dòng thời gian ghi trên sơ đồ**\n\n- 22h00: Gài bẫy.\n- 23h43: Cầu chì nổ.\n- 00h00: Đóng máy phụ.\n\nNhiệt độ cuộn stato máy phát tăng từ 45°C lên 85°C trong 103 phút; thanh lưỡng kim T-85 cong 4 mm thì chạm mát."
-    },
-    {
       "id": "d14",
-      "stage": 4,
-      "type": "report",
-      "title": "Biên bản khám xét túi đồ nghề của Vũ Văn Thắng",
-      "date": "11h00 ngày 26/09/1998",
-      "image": "images/d14-dao-gam-va-kim.webp",
-      "imageCaption": "Bàn kiểm kê tang vật: Dao găm thợ lặn 25cm dính máu và kìm mỏ nhọn dính mạt chì",
-      "content": "**TANG VẬT THU GIỮ TỪ TÚI ĐỒ NGHỀ CỦA THẮNG**\n\n1. Một chiếc kìm mỏ nhọn cán bọc nhựa đỏ. Trên lưỡi kìm kẹp có dính mạt kim loại chì mềm, phân tích quang phổ trùng khớp 100% với hợp kim của dây cầu chì tổng bị gọt.\n2. Một con dao găm thợ lặn nhãn hiệu US Divers dài 25cm chuôi bọc cao su đen, lưỡi thép có rãnh thoát khí giấu trong hốc thông gió máy nổ phụ.\n\nThẻ tang vật trên bàn kiểm kê: **số 01** là con dao găm, **số 02** là chiếc kìm mỏ nhọn cán đỏ. Thước đặt cạnh cho thấy dao dài khoảng 25 cm."
+      "stage": 2,
+      "type": "testimony",
+      "title": "Lời khai lần hai của Hoàng Đức Nghĩa",
+      "header": [
+        "Công an thành phố Hải Phòng",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "10 giờ 00 ngày 26/9/1998",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Hoàng Đức Nghĩa, nhân viên điện đài"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Từ 23 giờ đến lúc mất điện anh ở đâu?"
+        },
+        {
+          "n": 2,
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Ở phòng đài. 23 giờ và 23 giờ 30 tôi gọi đất liền, sổ của Đài duyên hải có ghi."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Anh có rời phòng đài lúc nào không?"
+        },
+        {
+          "n": 4,
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Khoảng 23 giờ 20 tôi lên tầng đèn đưa bản tin thời tiết cho Tùng chép vào sổ. Nó gục đầu xuống bàn ngủ say, đèn vẫn quay. Tôi không gọi, để tờ tin trên bàn rồi xuống."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Rồi anh đi đâu?"
+        },
+        {
+          "n": 6,
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Tôi xuống bếp lấy nước sôi pha chè, về phòng đài trước 23 giờ 30."
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Anh có biết nội dung điện báo ngày 21/9 của trạm trưởng?"
+        },
+        {
+          "n": 8,
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Tôi là người đánh điện thì phải biết. Chuyện dầu là chuyện phòng máy, tôi không dính vào."
+        }
+      ],
+      "signature": "Người khai: Hoàng Đức Nghĩa"
     },
     {
       "id": "d15",
-      "stage": 4,
-      "type": "photo",
-      "title": "Ảnh chiếc áo mưa dính máu và trang nhật ký bị xé giấu trong bầu lọc gió",
-      "date": "11h45 ngày 26/09/1998",
-      "image": "images/d15-ao-mua.webp",
-      "imageCaption": "Ảnh tang vật: Vệt máu trên vạt trong áo mưa vàng và trang nhật ký nhét trong bầu lọc gió",
-      "content": "Ảnh chụp tang vật: Vạt trong chiếc áo mưa vàng của Vũ Văn Thắng có vệt quẹt máu khô màu nâu sẫm. Cạnh đó là bầu lọc gió máy nổ phụ chứa mẩu giấy nhật ký bị vò nát nhét bên trong.\n\nThẻ đánh dấu tang vật **R** đặt cạnh bầu lọc gió có mẩu giấy bị vò."
+      "stage": 3,
+      "type": "evidence",
+      "title": "Kết luận giám định kỹ thuật sự cố mất điện đêm 24/9",
+      "code": "305/KTHS",
+      "image": "images/d15-cau-chi.webp",
+      "imageCaption": "Hộp cầu chì tổng và đoạn dây chì bị đứt (thước tỷ lệ cm).",
+      "paragraphs": [
+        "**1. Cầu chì tổng 100 A.** Dây chì đứt làm hai đoạn. Hai đầu đứt **phẳng, có vết ép của hai lưỡi kìm**, không có giọt kim loại nóng chảy. Hộp sứ không ám khói.",
+        "Dây chì đứt do quá tải hay chập mạch luôn để lại đầu chảy tròn và vết khói. **Dây chì này bị cắt.**",
+        "**2. Máy phát chính.** Cách điện tốt, không có dấu hiệu quá tải hay chập mạch.",
+        "**3. Máy phát phụ.** Đường dầu kín, các đầu nối không có vết xì dầu, không có chỗ để khí lọt vào. Theo sổ máy, máy phụ chạy thử lúc 17 giờ ngày 24/9 bình thường (người ký: Vũ Văn Thắng).",
+        "Với loại máy này, kể cả khi đường dầu có khí, xả e chỉ mất 2–3 phút."
+      ]
     },
     {
       "id": "d16",
-      "stage": 4,
-      "type": "report",
-      "title": "Bản khôi phục trang nhật ký bị xé của Trạm trưởng Quyết",
-      "date": "13h30 ngày 26/09/1998",
-      "image": "images/d16-trang-nhat-ky-xe.webp",
-      "imageCaption": "Bản phục chế trang nhật ký bị xé của Trạm trưởng Quyết tố cáo bán trộm 3.200 lít dầu",
-      "content": "**NỘI DUNG TRANG NHẬT KÝ THU TRONG BẦU LỌC GIÓ**\n\n'...Hôm nay 24/09, tôi đã kiểm kê lại kho dầu ngầm và phát hiện hao hụt 3.200 lít dầu diesel chuyên dụng. Phó trạm trưởng Vũ Văn Thắng thừa nhận đã thông đồng với tàu cá rút trộm dầu đem bán ra ngoài luồng. Thắng xin tôi bỏ qua nhưng tôi kiên quyết lập biên bản gửi đoàn thanh tra của Sở Giao thông ra đảo vào thứ Hai tới sau khi tan bão số 5...'\n\nBút tích phục chế: đầu trang ghi \"Hòn Dáu, chiều 24/09/1998\", cuối trang ký tên **Đỗ Đình Quyết**."
+      "stage": 3,
+      "type": "testimony",
+      "title": "Lời khai lần hai của Vũ Văn Thắng",
+      "header": [
+        "Công an thành phố Hải Phòng",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "09 giờ 00 ngày 29/9/1998",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Vũ Văn Thắng, phó trạm trưởng"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Đế ủng của anh dính đất đỏ. Trên đảo đất đỏ chỉ có ở luống rau hiên sau."
+        },
+        {
+          "n": 2,
+          "speaker": "Vũ Văn Thắng",
+          "text": "Tuần trước tôi xới luống rau giúp anh Quyết, đất bám vào khe đế, chưa rửa."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Tay quay khởi động máy phụ vì sao mới được lau sạch?"
+        },
+        {
+          "n": 4,
+          "speaker": "Vũ Văn Thắng",
+          "text": "Dính dầu thì lau. Thợ máy nào chả lau đồ nghề."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Dây chì cầu chì tổng bị cắt bằng kìm."
+        },
+        {
+          "n": 6,
+          "speaker": "Vũ Văn Thắng",
+          "text": "Tôi không cắt. Cầu chì nổ thì tôi tháo ra để đấy, chưa rõ nguyên nhân thì không dám đóng lại máy chính. Ai cắt thì tôi không biết."
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Đêm ấy anh có ra hiên sau không?"
+        },
+        {
+          "n": 8,
+          "speaker": "Vũ Văn Thắng",
+          "text": "Không. Tôi nói rồi, cả tối tôi ở phòng máy."
+        }
+      ],
+      "signature": "Người khai: Vũ Văn Thắng"
     },
     {
       "id": "d17",
-      "stage": 4,
-      "type": "report",
-      "title": "Biên bản xác minh vết đứt nút áo",
-      "date": "14h00 ngày 26/09/1998",
-      "content": "**ĐỐI CHIẾU VẬT CHỨNG HIỆN TRƯỜNG TẦNG 2**\n\nChiếc nút áo nhựa màu xám thu tại lan can tầng 2 (d02) hoàn toàn đồng chất, đồng kích thước với hàng cúc trên chiếc áo len cổ lọ của Trạm trưởng Quyết, mép chỉ áo len bị giật đứt mạnh chứng tỏ đã xảy ra xô xát dữ dội tại ban công tầng 2 trước khi nạn nhân rơi xuống vực."
+      "stage": 3,
+      "type": "evidence",
+      "title": "Biên bản khám xét phòng máy và đồ dùng của Vũ Văn Thắng",
+      "code": "88/KX",
+      "image": "images/d17-tang-vat.webp",
+      "imageCaption": "Tay quay khởi động máy phụ, đôi ủng cao su và kìm cắt thu trong phòng máy.",
+      "paragraphs": [
+        "**1. Tay quay khởi động máy phụ.** Thanh thép gập hình chữ L, đầu tay cầm hình tròn đường kính 2,5 cm. Toàn thân mới được lau bằng giẻ tẩm dầu. **Trong khe khớp gập còn vết màu nâu.** Đã niêm phong gửi giám định.",
+        "**2. Đôi ủng cao su của Thắng.** Để dưới gầm bàn phòng máy. Đế và mũi ủng **bám đất đỏ còn ẩm lẫn tro xám**. Đã lấy mẫu.",
+        "**3. Túi đồ nghề.** Một kìm cắt cán đỏ, một bộ cờ-lê, cuộn dây chì dự phòng. Đã thu kìm cắt.",
+        "**4. Áo mưa.** Áo mưa bộ màu vàng của Thắng treo trong phòng máy, mặt ngoài còn đọng cát và đất đỏ ở gấu quần."
+      ]
     },
     {
       "id": "d18",
-      "stage": 5,
+      "stage": 3,
       "type": "report",
-      "title": "Kết quả giám định ADN vết máu trên áo mưa và dao găm",
-      "date": "15h30 ngày 26/09/1998",
-      "content": "**KẾT LUẬN GIÁM ĐỊNH SINH HỌC ADN**\n\n1. Vết máu trên vạt trong áo mưa vàng của Vũ Văn Thắng và vết máu sót lại trong rãnh dao găm thợ lặn thu trong hốc gió máy phụ có kiểu gen ADN hoàn toàn trùng khớp với ADN của Trạm trưởng Đỗ Đình Quyết.\n2. Vết thương đâm sau lưng nạn nhân khớp hoàn hảo về kích thước bản dao và độ sâu lưỡi dao của con dao găm thu từ Vũ Văn Thắng."
+      "title": "Kết luận giám định tay quay, ủng và kìm cắt",
+      "header": [
+        "Phân viện Khoa học hình sự",
+        "Bộ Công an"
+      ],
+      "heading": "Kết luận giám định",
+      "code": "1214/GĐ",
+      "date": "Ngày 2/10/1998",
+      "sections": [
+        {
+          "heading": "1. Tay quay",
+          "paragraphs": [
+            "Vết màu nâu trong khe khớp là **máu người, nhóm O**, cùng nhóm máu ông Đỗ Đình Quyết (các nhân viên khác trên trạm: Thắng nhóm A, Nghĩa nhóm B, Tùng nhóm A).",
+            "Đầu tay cầm tròn 2,5 cm **phù hợp với hình dạng và kích thước vết lõm** ở vùng chẩm nạn nhân."
+          ]
+        },
+        {
+          "heading": "2. Đất trên ủng",
+          "paragraphs": [
+            "Đất đỏ trên đế ủng cùng thành phần với đất luống rau hiên sau. **Lớp tro xám lẫn trong đất cùng loại tro phủ mặt luống**, còn ẩm, chưa bị nước rửa trôi."
+          ]
+        },
+        {
+          "heading": "3. Kìm cắt",
+          "paragraphs": [
+            "Vết ép trên hai đầu dây chì cầu chì tổng **trùng khớp với hai lưỡi kìm cắt cán đỏ** thu trong túi đồ nghề của Thắng."
+          ]
+        }
+      ],
+      "signature": "Giám định viên: Thượng tá Lê Hữu Nghĩa"
     },
     {
       "id": "d19",
-      "stage": 5,
-      "type": "report",
-      "title": "Bản tự thú của Phó trạm trưởng Vũ Văn Thắng",
-      "date": "16h30 ngày 26/09/1998",
-      "content": "**LỜI THÚ TỘI CỦA VŨ VĂN THẮNG**\n\n'Tôi đã rút trộm hơn 3 tấn dầu diesel bán lấy tiền tiêu xài. Khi anh Quyết kiên quyết gửi biên bản lên Sở thanh tra tước quân tịch và tống tôi vào tù, tôi biết mình cùng đường rồi. Tối đó trước khi bão đổ bộ, tôi cài thanh lưỡng kim nhiệt vào máy phát để hẹn giờ chập điện lúc nửa đêm. Đến 23h25, tôi lên phòng anh Quyết ở tầng 2 giả vờ xin tha tội, khi anh ấy ra lan can quan sát luồng biển, tôi rút dao đâm anh rồi hất xác xuống biển. Xong việc tôi phi nhanh xuống hầm máy vờ túc trực. Khi cầu chì nổ lúc 23h43, thằng Tùng chạy xuống hầm thì tôi đã đứng sẵn ở đó làm nhân chứng cho tôi...'"
+      "stage": 4,
+      "type": "evidence",
+      "title": "Phục hồi vết hằn trên trang 61 sổ nhật ký của trạm trưởng",
+      "code": "TV-07",
+      "image": "images/d19-vet-han.webp",
+      "imageCaption": "Trang 61 chụp dưới ánh sáng xiên: vết hằn từ trang 60 bị xé.",
+      "fields": [
+        {
+          "label": "Phương pháp",
+          "value": "Chiếu sáng xiên, chụp tăng tương phản (Phòng Kỹ thuật hình sự, 30/9/1998)"
+        },
+        {
+          "label": "Nét chữ",
+          "value": "Nét bút máy của ông Đỗ Đình Quyết"
+        }
+      ],
+      "paragraphs": [
+        "Các dòng đọc được:",
+        "\"**24/9. 19h** — N. xin nghỉ phép về Kiến An, vợ sắp sinh. Bão, không người thay. Không duyệt.\"",
+        "\"**21h30** — Soát sổ đài. Các đêm 7/8, 22/8, 5/9, 19/9 tàu HP-9127 gọi vào trạm lúc gần nửa đêm, sổ chỉ ghi 'liên lạc thử máy'. Đúng các đêm hao dầu. Hỏi N., N. chối. 6h sáng mai điện bổ sung cho xí nghiệp.\"",
+        "\"**22h45** — Hải (HP-9127) lên xin thuốc cầm máu. Hỏi chuyện dầu, chối.\"",
+        "\"**23h15** — Thắng báo tủ điện hiên sau bị nước tạt. Ra xem cùng T.\"",
+        "Dòng cuối dừng ở chữ \"T.\". Không có dòng nào sau 23h15."
+      ]
     },
     {
       "id": "d20",
+      "stage": 4,
+      "type": "note",
+      "title": "Sổ tay của chủ tàu HP-9127 (thu khi khám xét tàu)",
+      "paragraphs": [
+        "(Trang cuối, chữ ông Phạm Văn Hải. Thu ngày 30/9/1998.)",
+        "**7/8** — 10 can (200 l). A. Thắng giao ở cầu cảng Nam, 1 giờ sáng. Trả 600 nghìn. A. N. đài hẹn giờ: 100 nghìn.",
+        "**22/8** — 15 can (300 l). Cầu cảng Nam. 900 nghìn. A. N. 120 nghìn.",
+        "**5/9** — 20 can (400 l). 1 tr 200. A. N. 150 nghìn.",
+        "**19/9** — 20 can (400 l). 1 tr 200. A. N. 150 nghìn.",
+        "Cộng từ 3/7: 16 chuyến, 160 can.",
+        "(Ghi chú bên lề: \"Tàu vào vụng thì gọi đài trạm, kênh riêng. A. N. báo giờ ông trạm ngủ.\")"
+      ]
+    },
+    {
+      "id": "d21",
+      "stage": 4,
+      "type": "testimony",
+      "title": "Lời khai lần hai của Bùi Xuân Tùng",
+      "header": [
+        "Công an thành phố Hải Phòng",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "14 giờ 00 ngày 30/9/1998",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Bùi Xuân Tùng, công nhân vận hành đèn"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Anh Nghĩa khai 23 giờ 20 anh đang ngủ ở bàn trực."
+        },
+        {
+          "n": 2,
+          "speaker": "Bùi Xuân Tùng",
+          "text": "Em xin khai thật. Bác Quyết xuống được một lúc thì em gục xuống bàn, đến lúc đèn tắt, trời tối om em mới giật mình dậy."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Còn dòng 23 giờ 30 trong sổ trực đèn?"
+        },
+        {
+          "n": 4,
+          "speaker": "Bùi Xuân Tùng",
+          "text": "Em ghi bù sau khi đèn sáng lại. Em sợ bị đuổi việc thật."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Trước ca trực, anh có thấy gì lạ không?"
+        },
+        {
+          "n": 6,
+          "speaker": "Bùi Xuân Tùng",
+          "text": "Khoảng 21 giờ 55 em đi qua cửa phòng máy để lên tháp. Anh Nghĩa đang ở trong với anh Thắng. Em nghe anh Thắng nói: \"Phần sổ sách mày lo, ghi đúng như tao dặn. Phần còn lại để tao.\""
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Họ thấy anh không?"
+        },
+        {
+          "n": 8,
+          "speaker": "Bùi Xuân Tùng",
+          "text": "Thấy em thì hai anh im bặt. Em tưởng là chuyện phiếu xuất dầu."
+        }
+      ],
+      "signature": "Người khai: Bùi Xuân Tùng"
+    },
+    {
+      "id": "d22",
+      "stage": 4,
+      "type": "testimony",
+      "title": "Lời khai lần ba của Hoàng Đức Nghĩa",
+      "header": [
+        "Công an thành phố Hải Phòng",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "16 giờ 00 ngày 30/9/1998",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Hoàng Đức Nghĩa, nhân viên điện đài"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Lúc 23 giờ 47 anh thấy trạm trưởng hay chỉ nghe tiếng?"
+        },
+        {
+          "n": 2,
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Tối om, tôi chỉ nghe. Nhưng đúng giọng anh Quyết: \"Mất điện rồi, tôi ra xem tủ điện hiên sau.\" Tôi nhìn đồng hồ dạ quang, 23 giờ 47, ghi luôn vào sổ đài."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Ông ấy có cầm đèn pin không?"
+        },
+        {
+          "n": 4,
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Tối thế thì phải cầm. Tôi thấy loáng ánh đèn ngoài hành lang."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Anh có liên lạc riêng với tàu HP-9127?"
+        },
+        {
+          "n": 6,
+          "speaker": "Hoàng Đức Nghĩa",
+          "text": "Tôi biết đó là tàu hay neo vụng Tây. Tôi chưa từng liên lạc riêng gì với tàu ấy."
+        }
+      ],
+      "signature": "Người khai: Hoàng Đức Nghĩa"
+    },
+    {
+      "id": "d23",
+      "stage": 5,
+      "type": "evidence",
+      "title": "Biên bản khám xét bếp tập thể, phòng ở và sổ đài của Hoàng Đức Nghĩa",
+      "code": "91/KX",
+      "image": "images/d23-giay-chay.webp",
+      "imageCaption": "Mẩu giấy cháy dở trong xô tro bếp tập thể.",
+      "paragraphs": [
+        "**1. Bếp tập thể.** Trong xô tro bếp than tổ ong (chưa đổ từ đêm 24/9) có **một mẩu giấy kẻ dòng cháy dở** khoảng 4 × 6 cm. Còn đọc được: \"…ra xem cùng T.\" và \"…HP-9127 gọi vào…\".",
+        "**2. Phòng ở của Nghĩa.** Dưới đáy va li: phong bì ghi \"9127\" đựng 1.150.000 đồng.",
+        "Trong túi áo khoác treo đầu giường: một bút bi **mực đen**.",
+        "**3. Sổ nhật ký đài trạm.** Dòng \"23:47 – TT Quyết báo mất điện, ra kiểm tra tủ điện hiên sau\" **viết chen** giữa dòng 23:30 và dòng 00:05, chữ nhỏ hơn, **mực đen**.",
+        "Mọi dòng khác trong ngày 24/9 viết bằng mực xanh của chiếc bút bi buộc dây cạnh máy đài.",
+        "Các ngày 7/8, 22/8, 5/9, 19/9 đều có dòng \"liên lạc thử máy\" lúc gần nửa đêm, không ghi đài đối phương."
+      ]
+    },
+    {
+      "id": "d24",
       "stage": 5,
       "type": "report",
-      "title": "Kết luận điều tra vụ án hải đăng Hòn Dáu",
-      "date": "17h30 ngày 26/09/1998",
-      "content": "**KẾT LUẬN ĐIỀU TRA**\n\nVụ án sát hại Trạm trưởng Đỗ Đình Quyết đã được làm sáng tỏ hoàn toàn. Kẻ thủ ác Vũ Văn Thắng đã dùng tri thức cơ điện tinh vi để tạo bẫy nhiệt và bằng chứng ngoại phạm giả mạo nhưng không qua mắt được nghiệp vụ khoa học hình sự."
+      "title": "Kết luận giám định mẩu giấy cháy và mực sổ đài",
+      "header": [
+        "Phân viện Khoa học hình sự",
+        "Bộ Công an"
+      ],
+      "heading": "Kết luận giám định",
+      "code": "1251/GĐ",
+      "date": "Ngày 5/10/1998",
+      "sections": [
+        {
+          "heading": "1. Mẩu giấy cháy",
+          "paragraphs": [
+            "Cùng loại giấy với sổ nhật ký công tác của ông Quyết. **Mép xé còn lại khớp với cuống trang 60.** Chữ trên mẩu giấy là chữ ông Quyết."
+          ]
+        },
+        {
+          "heading": "2. Dòng 23:47 trong sổ đài",
+          "paragraphs": [
+            "Mực dòng 23:47 **cùng loại với mực chiếc bút bi đen** thu trong túi áo khoác của Nghĩa. Các dòng 23:30 và 00:05 viết bằng chiếc bút buộc dây cạnh máy đài.",
+            "Chữ viết dòng 23:47 là chữ Hoàng Đức Nghĩa."
+          ]
+        }
+      ],
+      "signature": "Giám định viên: Thượng tá Lê Hữu Nghĩa"
     }
   ],
   "questions": [
     {
       "id": "q1",
       "stage": 1,
-      "type": "evidence",
-      "title": "Vết đâm dao găm và sự cố ngắt điện hải đăng",
-      "intro": "Trạm trưởng hải đăng Hòn Dáu tử vong dưới vực đá trong đêm bão biển. Hãy kiểm tra các dấu hiệu ban đầu chứng minh vụ án mạng.",
-      "prompt": "Ghim 2 tài liệu chứng minh Trạm trưởng bị đâm từ phía sau bằng dao găm thợ lặn trước khi rơi xuống vực và thời gian ngọn đèn biển bị tắt gián đoạn 17 phút.",
-      "need": 2,
+      "type": "choice",
+      "title": "Trượt chân trong bóng tối?",
+      "prompt": "Báo chí viết trạm trưởng ra hiên sau kiểm tra tủ điện lúc mất điện rồi không trở về. Theo hồ sơ đang mở, nhận định nào đứng vững?",
+      "options": [
+        "Ông Quyết ra hiên sau trong bóng tối, gió bão giật mạnh làm ông trượt chân trên mặt hiên ướt, lộn qua lan can và va đầu vào ghềnh đá.",
+        "Ông Quyết bị đánh mạnh vào sau đầu bằng một vật kim loại đầu tròn, bất tỉnh hoặc chết, rồi mới bị đưa qua lan can rơi xuống ghềnh đá.",
+        "Ông Quyết lên cơn đau tim khi đang kiểm tra tủ điện ngoài hiên, ngã gục qua lan can thấp rồi rơi xuống, đầu va phải mỏm đá tròn."
+      ],
       "answer": [
-        "d03",
-        "d05"
+        1
       ],
+      "nudges": {
+        "0": {
+          "message": "Vết thương vùng chẩm có giống vết va vào đá không? Khi rơi, ông còn sống không?"
+        },
+        "2": {
+          "message": "Pháp y nói gì về hình dạng vết lõm vùng chẩm?"
+        }
+      },
       "hints": [
-        "Kết quả giám định tử thi xác nhận vết đâm thấu ngực lưng bằng dao găm thợ lặn trước khi va đập đá.",
-        "Trích sao sổ nhật ký vận hành hải đăng ghi nhận đèn vụt tắt 17 phút bất thường lúc 01h15 sáng."
+        "Đọc kết quả pháp y.",
+        "Vết lõm vùng chẩm do vật gì? Các vết do rơi có phản ứng sống không?",
+        "d03: vết lõm hình cung 2,5 cm do vật kim loại đầu tròn, không phù hợp ghềnh đá; các vết do rơi gần như không có phản ứng sống."
       ],
+      "solved": "Đây là án mạng: ông Quyết bị đánh từ phía sau rồi mới rơi.",
       "explanation": [
-        "Tài liệu d03 xác nhận vết thương chí mạng do lưỡi dao găm thợ lặn đâm từ sau lưng vào khoang màng phổi gây tử vong trước khi rơi.",
-        "Tài liệu d05 ghi nhận ngọn hải đăng cấp quốc gia bị mất điện hoàn toàn từ 01h15 đến 01h32 sáng giữa đêm mưa bão."
+        {
+          "title": "Vết lõm",
+          "body": [
+            "d03: hình cung 2,5 cm, bờ gọn, do vật kim loại đầu tròn; đá ghềnh để lại vết rách nham nhở."
+          ]
+        },
+        {
+          "title": "Khi rơi",
+          "body": [
+            "d03: thương tích do rơi có phản ứng sống rất yếu."
+          ]
+        },
+        {
+          "title": "Lan can",
+          "body": [
+            "d02: lan can cao 1 m, không gãy, không cong."
+          ]
+        }
       ]
     },
     {
       "id": "q2",
-      "stage": 2,
+      "stage": 1,
       "type": "line",
-      "title": "Lời khai túc trực tầng hầm máy nổ",
-      "intro": "Các nhân viên gác đèn trên đảo biệt lập đều phải tường trình chi tiết ca trực đêm.",
-      "prompt": "Trong các biên bản hỏi cung nhân viên trạm đèn Hòn Dáu, hãy chỉ ra dòng lời khai quả quyết túc trực liên tục dưới tầng hầm máy phát từ 23h00 không hề bước lên các tầng tháp cho tới sáng?",
+      "title": "Căn cứ của giờ 23:47",
+      "prompt": "Giả thuyết \"ra kiểm tra lúc mất điện\" chỉ dựa vào một dòng khai, dòng cho biết ông Quyết còn sống sau khi đèn tắt. Chỉ ra dòng đó.",
       "answer": [
-        "d06:003"
+        "d07:006"
       ],
+      "nudges": {
+        "d06:004": {
+          "message": "Thắng nói về lúc 22:30. Tìm người nói đã gặp ông sau 23:43."
+        }
+      },
       "hints": [
-        "Rà soát lời khai của Phó trạm trưởng phụ trách cơ điện.",
-        "Tìm câu khẳng định ở lì dưới hầm máy nổ canh áp lực dầu suốt cả đêm."
+        "Ai nói đã gặp hoặc nghe ông Quyết sau 23:43?",
+        "Đọc lời khai của người trực điện đài.",
+        "d07 dòng 6: 23:47 ông Quyết đi ngang cửa phòng đài, nói ra xem tủ điện hiên sau."
       ],
+      "solved": "Chỉ có lời anh Nghĩa đặt ông Quyết còn sống sau 23:43. Dòng khai ấy cần được kiểm tra.",
       "explanation": [
-        "Tại d06 dòng 003, Vũ Văn Thắng khai: 'Từ 23h00 đêm tôi xuống tầng hầm túc trực máy nổ chính và theo dõi bảng điều áp, suốt đêm tôi ở lì dưới hầm máy không hề bước chân lên các tầng tháp đèn cho tới sáng hôm sau'."
+        {
+          "title": "Dòng khai",
+          "body": [
+            "d07 dòng 6: 23:47 ông Quyết đi ngang phòng đài, nói ra xem tủ điện."
+          ]
+        },
+        {
+          "title": "Còn lại",
+          "body": [
+            "d05: ông Quyết ký sổ trực đèn lúc 23:00. Ngoài lời anh Nghĩa, không ai thấy ông sau giờ ấy."
+          ]
+        },
+        {
+          "title": "Cần kiểm tra",
+          "body": [
+            "Nếu dòng này sai, ông Quyết có thể đã ra hiên sau trước khi mất điện."
+          ]
+        }
       ]
     },
     {
       "id": "q3",
-      "stage": 3,
+      "stage": 2,
       "type": "evidence",
-      "title": "Nhật ký tắt đèn, cầu chì gọt mỏng và bẫy nhiệt đoản mạch",
-      "intro": "Cơ quan điều tra nghi ngờ sự cố mất điện hải đăng là một màn kịch kỹ thuật có chủ đích.",
-      "prompt": "Ghim 3 tài liệu liên kết thời gian mất điện 17 phút (Vòng 1) với kết luận giám định sợi chì bị gọt mỏng (Vòng 3) và bản vẽ sơ đồ nguyên lý ngắn mạch nhiệt trễ gắn vào máy nổ (Vòng 3).",
-      "need": 3,
+      "need": 2,
+      "title": "Khi đèn hiên còn sáng",
+      "prompt": "Ghim 2 tài liệu cho thấy ông Quyết không ra hiên sau trong lúc mất điện, mà ra khi đèn còn sáng.",
       "answer": [
-        "d05",
-        "d10",
-        "d13"
+        "d02",
+        "d10"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d07",
+            "d11"
+          ],
+          "near": true,
+          "message": "Hai tài liệu này chỉ chép lại lời anh Nghĩa. Cần vật chứng: ông mang theo gì, để lại gì?"
+        }
       ],
       "hints": [
-        "Nhật ký hải đăng ghi nhận thời điểm tắt đèn lúc 01h15 (ở Vòng 1).",
-        "Bản giám định nguyên nhân nổ cầu chì tổng do sợi chì bị dùng dao gọt mỏng chỉ còn 0.8mm.",
-        "Bản vẽ sơ đồ nguyên lý ngắn mạch trễ sử dụng thanh lưỡng kim nhiệt gài vào cuộn stato máy phát."
+        "Một biên bản ở hiên sau, một biên bản trong phòng ông Quyết.",
+        "Mất điện thì hiên sau sáng hay tối? Ông Quyết ra ngoài ban đêm thường cầm theo gì?",
+        "d02: mất điện là cả hiên tối hẳn; trên người và quanh ông không có đèn pin. d10: đèn pin duy nhất của ông vẫn treo sau cửa, bật sáng tốt."
       ],
+      "solved": "Ông Quyết ra hiên sau khi đèn pha còn sáng, nghĩa là trước 23:43. Lời khai lúc 23:47 không đứng vững.",
       "explanation": [
-        "Tài liệu d05 xác định chính xác khung giờ đèn vụt tắt 17 phút.",
-        "Tài liệu d10 vạch trần cầu chì tổng không đứt tự nhiên mà do bị gọt mỏng tiết diện để chịu tải yếu.",
-        "Tài liệu d13 giải mã cơ chế bẫy nhiệt trễ: Khi máy nổ chạy nóng đến 75°C sau 2 tiếng, thanh lưỡng kim uốn cong chạm mạch làm nổ cầu chì, tạo cớ kéo Trạm trưởng xuống sửa chữa hoặc ngắt đèn đón tàu buôn lậu."
+        {
+          "title": "Hiên tối",
+          "body": [
+            "d02: hai đèn pha chạy chung nguồn máy chính; mất điện là cả hiên tối hẳn."
+          ]
+        },
+        {
+          "title": "Đèn pin",
+          "body": [
+            "d02: không có đèn pin bên thi thể. d10: đèn pin duy nhất vẫn treo sau cửa, bật sáng tốt."
+          ]
+        },
+        {
+          "title": "Vậy",
+          "body": [
+            "Ông ra ngoài khi đèn hiên còn sáng, sau 23:00 (d05) và trước 23:43."
+          ]
+        }
       ]
     },
     {
       "id": "q4",
-      "stage": 4,
-      "type": "evidence",
-      "title": "Áo mưa dính máu và trang nhật ký tố cáo tham ô dầu",
-      "intro": "Khám xét các ngóc ngách của tháp đèn hải đăng đã phát hiện nơi cất giấu chứng cứ phạm tội.",
-      "prompt": "Ghim 2 tài liệu chỉ ra chiếc áo mưa dính máu nạn nhân giấu trong bầu lọc gió và trang nhật ký tố cáo hành vi tuồn bán hơn 3.200 lít dầu diesel của thủ phạm.",
-      "need": 2,
+      "stage": 2,
+      "type": "line",
+      "title": "Người trực đèn",
+      "prompt": "Chỉ ra dòng khai bị lời anh Nghĩa ở vòng này bác bỏ.",
       "answer": [
-        "d15",
-        "d16"
+        "d08:004"
       ],
+      "nudges": {
+        "d08:006": {
+          "near": true,
+          "message": "Chuyện lúc mất điện có anh Thắng xác nhận. Tìm câu về khoảng 23:00–23:43."
+        }
+      },
       "hints": [
-        "Ảnh chụp chiếc áo mưa bảo hộ dính máu giấu trong bầu lọc gió máy nổ phụ.",
-        "Bản khôi phục trang nhật ký bị xé của Trạm trưởng ghi rõ việc phát hiện hao hụt 3.200 lít dầu diesel phục vụ hải đăng."
+        "Lúc 23:20 anh Nghĩa thấy gì trên tầng đèn?",
+        "Tùng khai gì về khoảng thời gian sau khi ông Quyết xuống?",
+        "d08 dòng 4: không chợp mắt phút nào. d14 dòng 4: 23:20 Tùng gục xuống bàn ngủ say."
       ],
+      "solved": "Tùng ngủ gật trong ca, đúng điều khiến anh bị đề nghị đuổi việc.",
       "explanation": [
-        "Tài liệu d15 ghi nhận thu giữ chiếc áo mưa dính máu nạn nhân bị nhét sâu trong bầu lọc gió máy phát điện.",
-        "Tài liệu d16 là trang nhật ký Trạm trưởng Quyết ghi lại chứng cứ Vũ Văn Thắng rút ruột 3.200 lít dầu diesel bán cho tàu cá ngoài khơi, động cơ trực tiếp dẫn đến án mạng."
+        {
+          "title": "Câu khai",
+          "body": [
+            "d08 dòng 4: ngồi bàn trực nhìn đèn, không chợp mắt phút nào."
+          ]
+        },
+        {
+          "title": "Bị bác",
+          "body": [
+            "d14 dòng 4: 23:20 anh Nghĩa lên tầng đèn thấy Tùng ngủ say."
+          ]
+        },
+        {
+          "title": "Nhưng",
+          "body": [
+            "Người ngủ trên tầng đèn cũng không thấy gì ở hiên sau. Vì sao anh Nghĩa lên đó đúng lúc ấy?"
+          ]
+        }
       ]
     },
     {
       "id": "q5",
+      "stage": 2,
+      "type": "choice",
+      "multiple": true,
+      "cards": [
+        "thang",
+        "nghia",
+        "tung",
+        "hai"
+      ],
+      "title": "Điện báo ngày 21/9",
+      "prompt": "Chọn **tất cả** những người bị điện báo ngày 21/9 của ông Quyết đe doạ trực tiếp, theo văn bản xí nghiệp trả lời.",
+      "options": [
+        "Vũ Văn Thắng",
+        "Hoàng Đức Nghĩa",
+        "Bùi Xuân Tùng",
+        "Phạm Văn Hải"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "nudges": {
+        "1": {
+          "message": "Điện văn d12 chỉ ghi anh Nghĩa là người thu điện. Chuyện nghỉ phép là bất hoà riêng, không nằm trong điện báo."
+        }
+      },
+      "hints": [
+        "Đọc điện văn của xí nghiệp.",
+        "Điện văn nêu tên ai trong việc dầu, ai trong việc nhân sự?",
+        "d12: phiếu xuất dầu do Thắng ký; nghi bán cho tàu HP-9127 của Hải; đề nghị chấm dứt hợp đồng với Tùng."
+      ],
+      "solved": "Ba người có tên trong điện báo: Thắng, Hải và Tùng. Anh Nghĩa thì biết hết nội dung, vì chính anh thu điện.",
+      "explanation": [
+        {
+          "title": "Thắng",
+          "body": [
+            "d12: 3.200 lít dầu hao hụt, phiếu xuất do Thắng ký."
+          ]
+        },
+        {
+          "title": "Hải",
+          "body": [
+            "d12: nghi tàu HP-9127 mua dầu."
+          ]
+        },
+        {
+          "title": "Tùng",
+          "body": [
+            "d12: đề nghị chấm dứt hợp đồng vì ngủ gật lần hai."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "stage": 2,
+      "type": "choice",
+      "multiple": true,
+      "cards": [
+        "thang",
+        "nghia",
+        "tung",
+        "hai"
+      ],
+      "title": "Ai ở xa hiên sau?",
+      "prompt": "Ông Quyết ra hiên sau sau 23:00 và trước 23:43. Chọn **tất cả** những người có người **không liên quan** xác nhận ở nơi khác suốt khoảng thời gian ấy.",
+      "options": [
+        "Vũ Văn Thắng",
+        "Hoàng Đức Nghĩa",
+        "Bùi Xuân Tùng",
+        "Phạm Văn Hải"
+      ],
+      "answer": [
+        3
+      ],
+      "nudges": {
+        "0": {
+          "message": "Thắng ở phòng máy một mình cho tới 23:46. Ai xác nhận trước giờ đó?"
+        },
+        "1": {
+          "message": "Sổ Đài duyên hải chỉ ghi hai cuộc gọi lúc 23:00 và 23:30. Giữa hai cuộc gọi, chính anh Nghĩa khai đã lên tầng đèn và xuống bếp."
+        },
+        "2": {
+          "message": "Tùng ngủ trên tầng đèn, chỉ có lời anh Nghĩa nói vậy, và không phải suốt khoảng thời gian ấy."
+        }
+      },
+      "hints": [
+        "Đọc biên bản xác minh hai tàu cá.",
+        "Người xác nhận có quen người được xác nhận không? Đi từ vụng Tây lên hiên sau mất bao lâu?",
+        "d13: ông Tư và ba thuyền viên HP-8840, không quen Hải, xác nhận Hải ở trên tàu từ 23:05 đến 1:00; đường lên hiên sau mất 22 phút. d11: 23:18–23:26 Hải gọi VHF từ vụng Tây."
+      ],
+      "solved": "Chỉ ông Hải có người ngoài xác nhận ở trên tàu. Ba người trong trạm đều có những khoảng không ai thấy.",
+      "explanation": [
+        {
+          "title": "Hải",
+          "body": [
+            "d13: tàu HP-8840 xác nhận Hải không rời tàu từ 23:05; d11: gọi VHF 23:18–23:26."
+          ]
+        },
+        {
+          "title": "Quãng đường",
+          "body": [
+            "d13: 900 m dốc đá, 22 phút một chiều."
+          ]
+        },
+        {
+          "title": "Trong trạm",
+          "body": [
+            "Thắng một mình ở phòng máy, Nghĩa đi lại giữa phòng đài, tầng đèn và bếp, Tùng ngủ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "stage": 3,
+      "type": "evidence",
+      "need": 2,
+      "title": "17 phút do người làm",
+      "prompt": "Ghim 2 tài liệu cho thấy 17 phút tối đèn là do người cố ý gây ra, và chỉ ra người đó.",
+      "answer": [
+        "d15",
+        "d18"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d17"
+          ],
+          "near": true,
+          "message": "Biên bản khám xét cho biết thu được những gì. Cần kết quả giám định trên chúng."
+        },
+        {
+          "any": [
+            "d06",
+            "d16"
+          ],
+          "near": true,
+          "message": "Đó là lời Thắng. Cần kết luận kỹ thuật."
+        }
+      ],
+      "hints": [
+        "Hai kết luận giám định.",
+        "Dây chì đứt vì quá tải hay bị cắt? Bằng chiếc kìm nào?",
+        "d15: dây chì có vết ép của lưỡi kìm, không có giọt kim loại chảy; máy phụ không lọt khí. d18: vết ép trùng khớp kìm cắt cán đỏ trong túi đồ nghề của Thắng."
+      ],
+      "solved": "Cầu chì tổng bị cắt bằng kìm của Thắng. Thắng còn bịa chuyện máy phụ lọt khí để kéo dài bóng tối.",
+      "explanation": [
+        {
+          "title": "Cầu chì",
+          "body": [
+            "d15: hai đầu đứt phẳng, có vết ép lưỡi kìm, không có giọt chảy, không ám khói."
+          ]
+        },
+        {
+          "title": "Chiếc kìm",
+          "body": [
+            "d18: trùng khớp với kìm cắt cán đỏ của Thắng."
+          ]
+        },
+        {
+          "title": "Máy phụ",
+          "body": [
+            "d15: đường dầu kín, xả e chỉ 2–3 phút. d06 dòng 8: Thắng khai mất mười mấy phút."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "stage": 3,
+      "type": "line",
+      "title": "Đất đỏ và tro",
+      "prompt": "Chỉ ra dòng khai bị kết luận giám định và biên bản hiện trường cùng bác bỏ.",
+      "answer": [
+        "d16:002"
+      ],
+      "nudges": {
+        "d16:008": {
+          "near": true,
+          "message": "Đúng là Thắng nói dối ở đây, nhưng hãy chỉ câu giải thích về đất đỏ trên ủng."
+        },
+        "d16:004": {
+          "message": "Lau đồ nghề chưa bị bác thẳng. Tìm câu về đôi ủng."
+        }
+      },
+      "hints": [
+        "Tro trên luống rau được rắc khi nào?",
+        "Thắng giải thích đất trên ủng thế nào?",
+        "d16 dòng 2: xới luống rau tuần trước. d02: tro rắc chiều 23/9. d18: tro trên ủng còn ẩm, cùng loại tro phủ luống."
+      ],
+      "solved": "Đất trên ủng Thắng là đất của đêm 24/9, không phải của tuần trước.",
+      "explanation": [
+        {
+          "title": "Câu khai",
+          "body": [
+            "d16 dòng 2: đất bám từ hôm xới luống rau tuần trước."
+          ]
+        },
+        {
+          "title": "Tro",
+          "body": [
+            "d02: lớp tro mới rắc chiều 23/9. d18: tro cùng loại, còn ẩm, lẫn trong đất trên ủng."
+          ]
+        },
+        {
+          "title": "Tay quay",
+          "body": [
+            "d18: máu nhóm O trong khe khớp; đầu tròn 2,5 cm khớp vết lõm vùng chẩm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "stage": 4,
+      "type": "line",
+      "title": "Trang 60",
+      "prompt": "Chỉ ra dòng khai bị trang sổ được phục hồi bác bỏ trực tiếp.",
+      "answer": [
+        "d22:002"
+      ],
+      "nudges": {
+        "d22:004": {
+          "near": true,
+          "message": "Câu về ánh đèn pin đã bị đèn pin treo sau cửa làm lung lay (d10). Trang sổ phục hồi nói về giờ ông Quyết ra ngoài."
+        },
+        "d07:006": {
+          "near": true,
+          "message": "Đúng nội dung, nhưng anh Nghĩa đã khai lại chi tiết hơn ở lần khai thứ ba."
+        }
+      },
+      "hints": [
+        "Dòng cuối trên trang 60 ghi giờ nào, ra ngoài cùng ai?",
+        "Anh Nghĩa nói đã nghe ông Quyết lúc mấy giờ?",
+        "d19: 23h15 Thắng báo tủ điện, \"ra xem cùng T.\", không có dòng nào sau đó. d22 dòng 2: 23:47 nghe đúng giọng ông Quyết."
+      ],
+      "solved": "Ông Quyết ra hiên sau cùng Thắng lúc 23:15. Dòng 23:47 là bịa.",
+      "explanation": [
+        {
+          "title": "Câu khai",
+          "body": [
+            "d22 dòng 2: 23:47 nghe đúng giọng ông Quyết, ghi luôn vào sổ đài."
+          ]
+        },
+        {
+          "title": "Bị bác",
+          "body": [
+            "d19: 23h15 ông ra xem tủ điện \"cùng T.\", không có dòng nào sau đó."
+          ]
+        },
+        {
+          "title": "Cái cớ",
+          "body": [
+            "d02: tủ điện hiên sau khô ráo, áp-tô-mát nguyên. Chuyện \"nước tạt\" là cái cớ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "stage": 4,
+      "type": "line",
+      "title": "Hoá đơn cảng cá Hạ Long",
+      "prompt": "Chỉ ra dòng khai bị cuốn sổ thu trên tàu cá bác bỏ.",
+      "answer": [
+        "d09:004"
+      ],
+      "nudges": {
+        "d09:006": {
+          "message": "Giờ về tàu có người ngoài xác nhận (d13). Tìm câu về dầu."
+        }
+      },
+      "hints": [
+        "Sổ tay ghi những gì?",
+        "Hải nói gì về dầu của trạm?",
+        "d09 dòng 4: chưa từng mua giọt dầu nào của trạm. d20: 16 chuyến, 160 can, Thắng giao ở cầu cảng Nam."
+      ],
+      "solved": "Hải là người mua dầu. Nhưng đêm 24/9 ông ở trên tàu.",
+      "explanation": [
+        {
+          "title": "Câu khai",
+          "body": [
+            "d09 dòng 4: đổ dầu ở cảng cá Hạ Long, chưa từng mua dầu của trạm."
+          ]
+        },
+        {
+          "title": "Bị bác",
+          "body": [
+            "d20: 16 chuyến từ 3/7, Thắng giao ở cầu cảng Nam lúc 1 giờ sáng."
+          ]
+        },
+        {
+          "title": "Vai trò",
+          "body": [
+            "d13: Hải không rời tàu từ 23:05. Hải mua dầu, không ở hiên sau."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "stage": 4,
+      "type": "evidence",
+      "need": 2,
+      "title": "Người hẹn giờ tàu",
+      "prompt": "Ghim 2 tài liệu cho thấy anh Nghĩa cũng có tên trong đường dây dầu, và ông Quyết đã phát hiện ra tối 24/9.",
+      "answer": [
+        "d19",
+        "d20"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d12"
+          ],
+          "near": true,
+          "message": "Điện văn ngày 23/9 chưa nhắc tới anh Nghĩa. Ông Quyết phát hiện thêm điều gì sau đó?"
+        },
+        {
+          "any": [
+            "d21"
+          ],
+          "near": true,
+          "message": "Tùng nghe được Thắng và Nghĩa nói chuyện, nhưng chưa nói tới tiền dầu."
+        }
+      ],
+      "hints": [
+        "Một trang sổ được phục hồi, một cuốn sổ tay thu trên tàu.",
+        "Ai hẹn giờ tàu vào? Ông Quyết soát sổ đài lúc mấy giờ, định làm gì?",
+        "d20: \"A. N. đài hẹn giờ\", mỗi chuyến có phần tiền. d19: 21h30 ông Quyết soát sổ đài, hỏi N., định 6h sáng điện bổ sung."
+      ],
+      "solved": "Anh Nghĩa hẹn giờ cho tàu nhận dầu. Tối 24/9 ông Quyết đã biết, và sáng hôm sau sẽ báo lên xí nghiệp.",
+      "explanation": [
+        {
+          "title": "Đường dây",
+          "body": [
+            "d20: mỗi chuyến \"A. N. đài hẹn giờ\" có phần tiền; \"A. N. báo giờ ông trạm ngủ\"."
+          ]
+        },
+        {
+          "title": "Bị lộ",
+          "body": [
+            "d19: 21h30 ông Quyết soát sổ đài, khớp các đêm hao dầu, hỏi N.; 6h sáng mai điện bổ sung."
+          ]
+        },
+        {
+          "title": "Tối ấy",
+          "body": [
+            "d21: 21:55 Thắng dặn Nghĩa \"phần sổ sách mày lo, ghi đúng như tao dặn\"."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q-accuse",
       "stage": 5,
       "type": "choice",
-      "title": "Bản kết luận điều tra toàn diện vụ án gác đèn Hòn Dáu",
-      "intro": "Toàn bộ chuỗi chứng cứ từ dao găm thợ lặn, bẫy đoản mạch nhiệt trễ đến chiếc áo mưa và trang nhật ký xé rời đã vạch trần kẻ thủ ác.",
-      "prompt": "Dựa vào toàn bộ tài liệu hồ sơ, ai là thủ phạm đã sát hại Trạm trưởng Đỗ Đình Quyết?",
+      "multiple": true,
+      "cards": [
+        "thang",
+        "nghia",
+        "tung",
+        "hai"
+      ],
+      "title": "Chỉ mặt hung thủ và đồng phạm",
+      "prompt": "Cái chết của ông Quyết là việc của hơn một người. Chọn **đúng hai** người đã cùng bàn bạc, thực hiện và che giấu.",
       "options": [
-        "Phó trạm trưởng Vũ Văn Thắng do bị Trạm trưởng Quyết phát hiện hành vi bòn rút 3.200 lít dầu diesel bán cho tàu buôn lậu, đã gài bẫy ngắn mạch nhiệt làm tắt đèn lúc nửa đêm, nhân lúc ông Quyết lên tháp quan sát đã dùng dao găm thợ lặn đâm chết rồi đẩy xác xuống vực, sau đó giấu áo mưa và xé trang nhật ký để phi tang.",
-        "Thợ máy Bùi Xuân Tùng do bất cẩn làm chập điện tủ sấy quần áo gây nổ cầu chì, sợ bị kỷ luật nên đã xô xát đẩy ông Quyết ngã xuống vực đá.",
-        "Nhân viên gác đèn Đỗ Văn Lượng do ngủ gật để tàu cá đâm vào rạn san hô, đã dựng hiện trường giả mất điện rồi sát hại cấp trên.",
-        "Nhóm cướp biển ngoại quốc lẻn lên đảo Hòn Dáu cắt điện hải đăng để đón tàu chở hàng lậu rồi đâm chết trạm trưởng."
+        "Vũ Văn Thắng",
+        "Hoàng Đức Nghĩa",
+        "Bùi Xuân Tùng",
+        "Phạm Văn Hải"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "nudges": {
+        "2": {
+          "message": "Tùng nói dối để giữ việc: anh ngủ gật trên tầng đèn (d14, d21). Không có vật chứng nào đặt anh ở hiên sau."
+        },
+        "3": {
+          "message": "Hải mua dầu (d20) nhưng không rời tàu từ 23:05 (d13)."
+        }
+      },
+      "hints": [
+        "Một người ra tay ở hiên sau. Một người lo \"phần sổ sách\".",
+        "Dòng 23:47 trong sổ đài viết bằng bút của ai?",
+        "Thắng: tay quay, ủng, kìm (d18). Nghĩa: dòng 23:47 mực bút bi của mình (d23, d24), mẩu trang 60 cháy trong bếp (d23, d24)."
+      ],
+      "solved": "Vũ Văn Thắng và Hoàng Đức Nghĩa.",
+      "explanation": [
+        {
+          "title": "Thắng",
+          "body": [
+            "Dụ ông Quyết ra hiên sau lúc 23:15 (d19), đánh bằng tay quay (d18), cắt dây chì bằng kìm của mình (d15, d18)."
+          ]
+        },
+        {
+          "title": "Nghĩa",
+          "body": [
+            "Viết chen dòng 23:47 bằng bút bi đen (d23, d24), lên tầng đèn xem Tùng ngủ (d14), đốt trang 60 trong bếp (d23, d24)."
+          ]
+        },
+        {
+          "title": "Bàn trước",
+          "body": [
+            "d21: 21:55 \"phần sổ sách mày lo, ghi đúng như tao dặn. Phần còn lại để tao.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "stage": 5,
+      "type": "choice",
+      "title": "Kết luận điều tra",
+      "prompt": "Chọn bản kết luận đúng với hồ sơ ở mọi chi tiết: ai, bằng cách nào, và vì sao.",
+      "options": [
+        "Thắng và Nghĩa cùng bán 3.200 lít dầu cho tàu HP-9127. Tối 24/9 ông Quyết soát sổ đài, định sáng hôm sau báo lên. 23:15 Thắng lấy cớ tủ điện bị nước tạt, dụ ông ra hiên sau khi đèn còn sáng, đánh vào sau đầu bằng tay quay máy phụ rồi đẩy qua lan can, xé trang 60 đưa Nghĩa đốt. 23:43 Thắng cắt dây chì, giả vờ xả e 17 phút; Nghĩa viết chen dòng 23:47 vào sổ đài.",
+        "Tùng sắp bị đuổi việc vì ngủ gật nên oán ông Quyết. Khoảng 23:20, lợi dụng lúc không ai để ý, Tùng xuống hiên sau đánh ông Quyết bằng chiếc tay quay lấy trộm từ phòng máy, rồi quay lên ghi bù sổ trực đèn lúc 23:30. Thắng chỉ bị oan vì đôi ủng xới đất tuần trước, còn anh Nghĩa ghi giờ 23:47 theo trí nhớ nên nhầm.",
+        "Hải sợ bị báo lên vì mua dầu nên lên trạm lúc 22:45 cãi nhau với ông Quyết, rồi quay lại lúc mất điện, đánh ông ở hiên sau trong bóng tối và đẩy xuống vực. Thắng cắt dây chì chỉ để che việc bán dầu khỏi bị đoàn kiểm tra phát hiện, còn mẩu giấy cháy trong bếp là giấy nháp của ông Quyết bị vứt nhầm.",
+        "Ông Quyết ra hiên sau lúc 23:47 kiểm tra tủ điện như anh Nghĩa khai, bị Thắng đi theo đánh vào đầu trong bóng tối rồi đẩy xuống. Nghĩa không biết gì về việc dầu hay việc giết người, chỉ ghi sổ đài bằng bút khác vì bút buộc dây hết mực, và đôi ủng của Thắng dính đất khi đi tìm ông Quyết sau 0 giờ."
       ],
       "answer": [
         0
       ],
+      "exam": {
+        "examiner": "Kiểm sát viên Trần Thu Hằng",
+        "intro": "Trình bày kết luận trước kiểm sát viên: trả lời lần lượt từng câu hỏi bằng lời của mình. Không dùng được AI thì bấm “Trả lời bằng trắc nghiệm” để chọn bản kết luận đúng."
+      },
+      "nudges": {
+        "1": {
+          "message": "Tùng ngủ trên tầng đèn (d14). Tro trên ủng là của Thắng (d18), và Thắng không xới đất tuần trước."
+        },
+        "2": {
+          "message": "Hải không rời tàu từ 23:05 (d13). Mẩu giấy cháy khớp cuống trang 60 (d24)."
+        },
+        "3": {
+          "message": "Lúc mất điện hiên sau tối hẳn mà đèn pin của ông Quyết vẫn treo sau cửa (d02, d10). Trang 60 ghi ông ra hiên lúc 23h15 (d19)."
+        }
+      },
       "hints": [
-        "Ai có chuyên môn cơ điện chế tạo bẫy ngắn mạch trễ, có kìm tuốt chì, sở hữu dao găm thợ lặn và tham ô 3.200 lít dầu?",
-        "Đối chiếu vết máu trên chiếc áo mưa giấu trong bầu lọc gió với mẫu ADN của nạn nhân."
+        "Đối chiếu: ông Quyết ra hiên lúc nào (d10, d19), ai đánh (d18), ai viết dòng 23:47 (d24).",
+        "Chỉ một phương án có 23:15, tay quay, dây chì bị cắt và dòng sổ đài viết chen.",
+        "Phương án A."
       ],
+      "solved": "Hồ sơ khép lại với tên Vũ Văn Thắng và Hoàng Đức Nghĩa.",
       "explanation": [
-        "Vũ Văn Thắng là thủ phạm duy nhất. Động cơ che giấu đường dây buôn lậu dầu diesel kết hợp thủ đoạn tạo sự cố kỹ thuật hòng tạo bằng chứng ngoại phạm đã bị bóc trần hoàn toàn."
+        {
+          "title": "Ra tay",
+          "body": [
+            "d19, d18: 23:15 Thắng dụ ông Quyết ra hiên sau, đánh bằng tay quay rồi đẩy qua lan can."
+          ]
+        },
+        {
+          "title": "Dàn dựng",
+          "body": [
+            "d15, d18: 23:43 cắt dây chì, bịa chuyện máy phụ lọt khí. d23, d24: Nghĩa viết chen dòng 23:47, đốt trang 60."
+          ]
+        },
+        {
+          "title": "Vì sao",
+          "body": [
+            "d12, d19, d20: đường dây bán 3.200 lít dầu bị ông Quyết phát hiện, sáng 25/9 ông sẽ điện báo bổ sung."
+          ]
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "stage": 2,
+      "kicker": "Ngày 25–26/9/1998 · Đảo Hòn Dáu",
+      "title": "Đèn pin sau cánh cửa",
+      "voice": "audio/beat-2.mp3",
+      "paragraphs": [
+        "Vết lõm sau đầu không phải do đá. Nhưng giờ ông Quyết ra hiên sau chỉ dựa vào lời một người.",
+        "Thiếu tá Long mở cửa phòng trạm trưởng, gọi điện về Đài duyên hải Đồ Sơn xin sổ liên lạc, rồi xuống vụng Tây gặp hai chủ tàu cá.",
+        "Ông Quyết ra hiên sau khi trời tối hay khi đèn còn sáng?"
+      ]
+    },
+    {
+      "stage": 3,
+      "kicker": "Ngày 27/9–2/10/1998 · Phòng máy",
+      "title": "Dây chì không chảy",
+      "voice": "audio/beat-3.mp3",
+      "paragraphs": [
+        "Nếu ông Quyết chết trước khi mất điện, thì 17 phút tối đèn để làm gì?",
+        "Đoạn dây chì cầu chì tổng, chiếc tay quay máy phụ và một đôi ủng cao su được niêm phong, gửi về đất liền."
+      ]
+    },
+    {
+      "stage": 4,
+      "kicker": "Ngày 30/9/1998 · Trang 61",
+      "title": "Vết hằn",
+      "voice": "audio/beat-4.mp3",
+      "paragraphs": [
+        "Trang 60 trong sổ nhật ký đã bị xé. Nhưng ông Quyết viết bút máy, nét chữ hằn sâu xuống trang sau.",
+        "Cùng ngày, tổ khám xét lên tàu HP-9127. Tùng xin được khai lại.",
+        "Ai còn có tên trên trang sổ ấy?"
+      ]
+    },
+    {
+      "stage": 5,
+      "kicker": "Ngày 1–5/10/1998 · Bếp tập thể",
+      "title": "Xô tro chưa đổ",
+      "voice": "audio/beat-5.mp3",
+      "paragraphs": [
+        "Từ đêm bão, chưa ai đổ xô tro bếp than tổ ong. Cuốn sổ đài vẫn nằm cạnh máy, chiếc bút bi buộc dây vẫn ở đó.",
+        "Chỉ mặt những người đã gây ra cái chết trên hiên sau. Và giải thích vì sao."
       ]
     }
   ],
   "finale": {
-    "culprit": "Vũ Văn Thắng",
-    "text": "Trước những bằng chứng kỹ thuật điện đanh thép và kết quả giám định gen vết máu không thể chối cãi, Vũ Văn Thắng đã phải run rẩy nhận tội. Kế hoạch hoàn hảo dùng chính cơn bão số 5 và bẫy nhiệt ngắn mạch để che giấu tội ác đã sụp đổ hoàn toàn trước ánh sáng của khoa học hình sự. Ngọn hải đăng Hòn Dáu lại vươn mình soi rọi biển đêm vịnh Bắc Bộ với niềm tự hào về người trạm trưởng đã cống hiến trọn đời cho biển đảo quê hương."
-  }
+    "title": "Gác đèn Hòn Dáu",
+    "paragraphs": [
+      "Hoàng Đức Nghĩa khai nhận trước, khi mẩu giấy cháy dở và chiếc bút bi đen được đặt cạnh nhau trên bàn.",
+      "Từ tháng Bảy, Thắng rút dầu, Nghĩa hẹn giờ cho tàu vào vụng Tây và báo những đêm ông trạm ngủ say. Mười sáu chuyến, ba nghìn hai trăm lít.",
+      "Tối 24/9, ông Quyết lật cuốn sổ đài, gọi Nghĩa lên hỏi. Nghĩa chối, rồi xuống phòng máy. Thắng chỉ dặn: \"Phần sổ sách mày lo. Phần còn lại để tao.\"",
+      "23 giờ 15, Thắng gõ cửa phòng trạm trưởng, nói tủ điện hiên sau bị nước tạt. Ông Quyết ghi một dòng vào sổ, không kịp lấy áo mưa, không cần đèn pin, vì đèn pha hiên sau vẫn sáng.",
+      "Hai mươi tám phút sau, Thắng cắt dây chì cầu chì tổng. Nghĩa viết thêm một dòng vào sổ đài bằng chiếc bút trong túi áo mình. Ngọn đèn Hòn Dáu tắt mười bảy phút, đủ để mọi người tin một người gác đèn ba mươi năm đã trượt chân trong bóng tối.",
+      "Thắng chỉ nhận tội khi nghe đọc lời khai của Nghĩa. Anh ta nói: \"Ông ấy cầm đèn cả đời. Tôi chỉ cần một lúc ông ấy không có đèn.\""
+    ]
+  },
+  "epilogue": [
+    {
+      "title": "Vũ Văn Thắng",
+      "text": "Bị truy tố về tội giết người và tội tham ô tài sản."
+    },
+    {
+      "title": "Hoàng Đức Nghĩa",
+      "text": "Bị truy tố với vai trò đồng phạm giúp sức và tội tham ô tài sản. Con anh chào đời khi anh đang bị tạm giam."
+    },
+    {
+      "title": "Phạm Văn Hải",
+      "text": "Bị xử lý về hành vi mua dầu do người khác phạm tội mà có. Tàu HP-9127 bị tạm giữ."
+    },
+    {
+      "title": "Bùi Xuân Tùng",
+      "text": "Được giữ lại trạm. Trong sổ trực đèn từ đêm ấy, không còn dòng nào ghi bù."
+    }
+  ]
 }
