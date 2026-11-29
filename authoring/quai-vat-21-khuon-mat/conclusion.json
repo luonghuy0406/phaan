@@ -1,0 +1,46 @@
+{
+  "_ghi_chu": "Đáp án báo cáo kết luận trước kiểm sát viên (AI). CHỨA LỜI GIẢI. keywords không dấu.",
+  "q12": {
+    "examiner": "Kiểm sát viên Nguyễn Hoàng Yến",
+    "persona": "Kiểm sát viên Viện Kiểm sát nhân dân TP Hồ Chí Minh, ngoài bốn mươi, giọng Sài Gòn, điềm đạm nhưng hỏi tới cùng.",
+    "intro": "Tôi là kiểm sát viên phụ trách vụ bánh Kim Phượng. Đồng chí trình bày kết luận, ngắn gọn, có căn cứ.",
+    "closing": "Báo cáo đủ căn cứ ở mọi điểm. Tôi đồng ý với kết luận điều tra.",
+    "points": [
+      {
+        "id": "ai",
+        "ask": "Thứ nhất: ai đứng sau 'Mặt Nạ', ai là đồng phạm?",
+        "facts": [
+          { "id": "khang", "text": "Châu Minh Khang, phó giám đốc, chủ mưu.", "keywords": ["khang", "pho giam doc"], "probe": "Ai chủ mưu?" },
+          { "id": "luc", "text": "Phùng Văn Lực, tài xế tuyến 4, đồng phạm.", "keywords": ["luc", "tai xe"], "probe": "Ai giúp sức?" }
+        ],
+        "hint": "Gợi ý: sổ bảo vệ đêm 8/1 và máy chữ thu ở nhà trọ."
+      },
+      {
+        "id": "doc",
+        "ask": "Thứ hai: bánh bị tẩm độc ở đâu, lúc nào, và ai đưa ra kệ?",
+        "facts": [
+          { "id": "xuong", "text": "Đêm 8/1 trong xưởng đóng gói Kim Phượng: rắc kali xyanua, hàn lại túi bằng máy hàn số 3 đã dán niêm (khía 0,8 mm, bộ đếm tăng 14).", "keywords": ["8/1", "may han", "so 3", "khia", "bo dem", "14", "xuong dong goi", "niem"], "probe": "Căn cứ nào cho thấy túi được hàn lại trong xưởng?" },
+          { "id": "ke", "text": "Trưa 13/1 Lực đặt bánh lên kệ sáu điểm, đều thuộc tuyến 4; kali xyanua Lực mua ở tiệm mạ Kim Long ngày 4/1.", "keywords": ["tuyen 4", "13/1", "xep ke", "ut mai", "kim long", "tiem ma", "4/1", "xyanua"], "probe": "Ai đặt hộp lên kệ? Chất độc từ đâu?" }
+        ],
+        "hint": "Gợi ý: giám định đường hàn, sổ bảo trì, đối chiếu tuyến giao hàng, tiệm mạ."
+      },
+      {
+        "id": "tien",
+        "ask": "Thứ ba: hai tỷ tiền chuộc đã đi đâu?",
+        "facts": [
+          { "id": "tui", "text": "Hai tỷ tờ 50.000 nặng khoảng 42 kg, nhưng Khang xách túi một tay: trong túi là giấy báo.", "keywords": ["42", "kg", "mot tay", "nhe", "giay bao", "40.000"], "probe": "Lấy gì chứng minh túi không có tiền?" },
+          { "id": "di-an", "text": "Lực lái xe tuyến 4 ra Dĩ An (64 km), cắm đèn bão, lượm túi; 1,7 tỷ còn băng niêm phong ngân hàng ngày 1/2 trong nhà để xe của Khang.", "keywords": ["di an", "64", "den bao", "luom", "nha de xe", "1,7", "bang niem phong", "1/2"], "probe": "Ai lượm túi? Tiền thật nằm ở đâu?" }
+        ],
+        "hint": "Gợi ý: giấy của ngân hàng, nhân viên toa, sổ xe, bà bán nước, khám xét nhà để xe."
+      },
+      {
+        "id": "dong-co",
+        "ask": "Cuối cùng: vì sao một phó giám đốc lại tống tiền chính công ty mình?",
+        "facts": [
+          { "id": "kiem-toan", "text": "Khang rút 1,8 tỷ qua 'Cơ sở Thành Đạt' không có thật, kiểm toán bắt đầu 22/2; vụ thu hồi giúp ghi tiêu huỷ 6.800 thùng không có thật, tiền chuộc chui vào túi anh. Lực nợ lô đề 140 triệu.", "keywords": ["1,8", "thanh dat", "nhap khong", "kiem toan", "22/2", "tieu huy", "6.800", "6800", "no", "lo de"], "probe": "Kiểm toán viên phát hiện gì?" }
+        ],
+        "hint": "Gợi ý: báo cáo kiểm toán sơ bộ."
+      }
+    ]
+  }
+}
