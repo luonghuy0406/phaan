@@ -1,0 +1,45 @@
+{
+  "_ghi_chu": "Đáp án báo cáo kết luận trước kiểm sát viên (AI). CHỨA LỜI GIẢI. keywords không dấu.",
+  "q10": {
+    "examiner": "Kiểm sát viên Đoàn Thị Hạnh",
+    "persona": "Kiểm sát viên Viện Kiểm sát nhân dân thị xã Hội An, ngoài bốn mươi, giọng Quảng Nam, chậm rãi, kỹ từng chi tiết.",
+    "intro": "Tôi là kiểm sát viên phụ trách vụ mất tranh ở từ đường họ Lương. Đồng chí trình bày kết luận, ngắn gọn, có căn cứ.",
+    "closing": "Báo cáo đủ căn cứ ở mọi điểm. Tôi đồng ý với kết luận điều tra.",
+    "points": [
+      {
+        "id": "ai",
+        "ask": "Thứ nhất: ai lấy bức tranh, và vào từ đường bằng lối nào?",
+        "facts": [
+          { "id": "truc", "text": "Thợ mộc Nguyễn Văn Trực.", "keywords": ["truc", "tho moc"], "probe": "Ai lấy?" },
+          { "id": "bao-lam", "text": "Trực tháo bao lam cửa hông từ 17/8, trưa rằm gỡ cót, luồn tay qua khe 12 cm kéo then cửa hông.", "keywords": ["bao lam", "cua hong", "then", "khe", "12 cm", "tam cot", "luon tay"], "probe": "Cửa chính khoá nguyên, vậy vào lối nào?" }
+        ],
+        "hint": "Gợi ý: biên bản khám nghiệm từ đường và lời cụ Hoà."
+      },
+      {
+        "id": "ngoai-pham",
+        "ask": "Thứ hai: tấm ảnh 12 giờ 15 sai ở đâu?",
+        "facts": [
+          { "id": "nang", "text": "Cửa sổ quán quay hướng tây; lúc 12:15 mặt trời gần đỉnh đầu nên nắng không rọi vào; vệt nắng 1,6 m ứng với khoảng 14:20–14:40.", "keywords": ["nang", "huong tay", "vet nang", "1,6", "dinh dau", "14:20", "buoi chieu", "mat troi"], "probe": "Vệt nắng trong ảnh nói gì về giờ chụp?" },
+          { "id": "dong-ho", "text": "Bà Tư: Trực tới gần hai giờ chiều, mở cửa kính đồng hồ; Châu được dặn chụp cho thấy đồng hồ.", "keywords": ["ba tu", "hai gio", "mo cua kinh", "vat kim", "dong ho", "chau", "chup"], "probe": "Ai làm chứng Trực tới quán lúc nào?" }
+        ],
+        "hint": "Gợi ý: kết luận phân tích bóng nắng, lời bà Tư và anh Châu."
+      },
+      {
+        "id": "gieng",
+        "ask": "Thứ ba: chứng cứ nào nối Trực với chiếc ống nhựa dưới giếng Bá Lễ?",
+        "facts": [
+          { "id": "hoa-don", "text": "Ngày 18/8 Trực mua ống PVC phi 90, hai nắp ren, băng keo chống thấm, cước đen 0,8 mm; vân tay Trực trên băng keo và nắp; đầu cắt cước khớp cuộn của Trực; bùn giếng trên dép.", "keywords": ["hoa don", "phuoc thanh", "18/8", "nap ren", "cuoc", "van tay", "dau cat", "bun", "dep", "ong nhua"], "probe": "Ai mua đồ, và giám định cho thấy gì?" }
+        ],
+        "hint": "Gợi ý: hoá đơn tiệm kim khí, biên bản khám xét và kết luận giám định."
+      },
+      {
+        "id": "dong-co",
+        "ask": "Cuối cùng: vì sao Trực làm vậy?",
+        "facts": [
+          { "id": "tien", "text": "Cụ Hoà giữ mười lăm triệu tiền công; Trực nghe ông Định trả ba trăm triệu, tối 18/8 gọi hỏi giá bán tranh không giấy tờ.", "keywords": ["15 trieu", "muoi lam trieu", "tien cong", "300", "ba tram trieu", "dinh", "goi", "hoi gia", "khong giay to"], "probe": "Trực định làm gì với bức tranh?" }
+        ],
+        "hint": "Gợi ý: lời cụ Hoà và lời khai lần hai của ông Định."
+      }
+    ]
+  }
+}

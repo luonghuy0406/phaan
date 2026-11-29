@@ -1,0 +1,37 @@
+{
+  "_ghi_chu": "Giọng đọc lấy thẳng chữ từ case.json. Sài Gòn: giọng Nam (Bảo quê Quảng Nam: giọng Trung). Chạy: npm run gen-voice -- quai-vat-21-khuon-mat và npm run gen-doc-voice -- quai-vat-21-khuon-mat",
+  "engine": "vieneu",
+  "voices": {
+    "dan": "Thái Sơn",
+    "han": "Thùy Dung",
+    "phuong": "Thục Đoan",
+    "khang": "Minh Triết",
+    "luc": "Adam",
+    "bao": "Quang Sơn",
+    "dung": "Kim Thanh",
+    "tai": "Đức Trí",
+    "ut": "Mỹ Duyên"
+  },
+  "temperature": 0.8,
+  "clips": [
+    { "id": "intro", "source": "intro", "quotes": ["dan", "dan", "dan"] },
+    { "id": "beat-2", "source": "beat:2" },
+    { "id": "beat-3", "source": "beat:3" },
+    { "id": "beat-4", "source": "beat:4" },
+    { "id": "beat-5", "source": "beat:5", "quotes": ["dan"] },
+    { "id": "finale", "source": "finale", "quotes": [ { "voice": "khang" }, { "voice": "khang", "before": "[thở dài]" }, "dan" ] }
+  ],
+  "docs": {
+    "narrator": "dan",
+    "asker": "han",
+    "speakers": {
+      "Lý Thị Kim Phượng": "phuong",
+      "Châu Minh Khang": "khang",
+      "Phùng Văn Lực": "luc",
+      "Lâm Quốc Bảo": "bao",
+      "Trịnh Mỹ Dung": "dung",
+      "Ngô Văn Tài": "tai",
+      "Nguyễn Thị Út": "ut"
+    }
+  }
+}

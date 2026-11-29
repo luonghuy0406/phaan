@@ -1,368 +1,1805 @@
 {
   "id": "quai-vat-21-khuon-mat",
   "no": 16,
-  "status": "coming-soon",
-  "title": "Quái vật 21 khuôn mặt",
-  "tagline": "Những phong kẹo tẩm độc xyanua rải khắp kệ siêu thị và bức thư thách thức từ kẻ mang 21 khuôn mặt.",
+  "status": "available",
+  "title": "Lá thư ký tên Mặt Nạ",
+  "subtitle": "Bánh Tết tẩm độc, hai tỷ tiền chuộc và một chiếc túi quá nhẹ",
+  "tagline": "Tháng Chạp năm Mậu Dần, bánh quy bơ tẩm xyanua xuất hiện trên kệ hàng Sài Gòn. Kẻ đòi tiền ký tên \"Mặt Nạ\" và biết cả những con số chỉ có trong kho.",
   "difficulty": 4,
   "players": "2–6",
-  "duration": "110–130 phút",
-  "setting": "Osaka, Kyoto & Tokyo, Nhật Bản (1984–1985)",
-  "nationalHeader": false,
+  "duration": "100–130 phút",
+  "setting": "Công ty Bánh kẹo Kim Phượng (hư cấu), quận 6, TP Hồ Chí Minh",
+  "era": "Tháng 1–2/1999",
   "tags": [
-    "Vụ án có thật",
-    "Dễ gây ám ảnh",
-    "Kỳ án Nhật Bản",
-    "Tội phạm trí tuệ"
+    "Tống tiền",
+    "Đầu độc",
+    "Sài Gòn 1999",
+    "Có đồng phạm"
   ],
   "cover": "images/cover.webp",
-  "synopsis": "⚠️ HỒ SƠ DỰA TRÊN KỲ ÁN CÓ THẬT CHẤN ĐỘNG NƯỚC NHẬT NĂM 1984: Năm 1984, toàn bộ nước Nhật rơi vào cơn ác mộng kinh hoàng khi một tổ chức bí ẩn tự xưng là 'Quái vật 21 khuôn mặt' bắt cóc chủ tịch tập đoàn bánh kẹo Ezaki Glico, sau đó gửi hàng chục lá thư giễu cợt cảnh sát và truyền thông. Đỉnh điểm là việc chúng lén rải hàng loạt hộp kẹo socola tẩm kali xyanua dán nhãn cảnh báo chết người lên kệ siêu thị khắp các thành phố lớn. Vụ án đã huy động hơn 1,3 triệu lượt cảnh sát, phỏng vấn 125.000 nghi phạm nhưng thủ phạm với 'đôi mắt cáo' đã vĩnh viễn biến mất không một dấu vết trước khi hết thời hiệu khởi tố.",
+  "contentWarning": "Hồ sơ có tình tiết đầu độc thực phẩm và một em bé bị ngộ độc (đã qua khỏi). Công ty, nhân vật và sự việc đều hư cấu.",
+  "synopsis": [
+    "Giữa tháng 1/1999, chỉ một tháng trước Tết Kỷ Mão, bảy hộp bánh quy bơ Kim Phượng tẩm kali xyanua xuất hiện trên kệ hàng ở quận 6, quận 8 và quận 11. Sáu hộp có dán giấy cảnh báo ký tên \"Mặt Nạ\". Hộp thứ bảy thì không.",
+    "Kẻ gây án đòi hai tỷ đồng tiền mặt. Và hắn biết những điều chỉ người trong công ty mới biết."
+  ],
   "intro": {
-    "title": "Quái vật 21 khuôn mặt",
+    "title": "Lá thư ký tên Mặt Nạ",
     "paragraphs": [
-      "Bạn nhận được tập hồ sơ chuyên án tuyệt mật từ Cục Cảnh sát Quốc gia Nhật Bản (NPA). Một cuộc chiến cân não nghẹt thở chống lại tổ chức tội phạm trí tuệ bậc thầy thời kỳ hoàng kim kinh tế thập niên 80.",
-      "Liệu những ký tự máy đánh chữ sứt mẻ và các phiên giao dịch chứng khoán ngầm có hé lộ động cơ thực sự của bóng ma thế kỷ?",
-      "Bạn là điều tra viên thụ lý hồ sơ. Hãy đọc kỹ các tài liệu trên bàn, đối chiếu lời khai và trả lời từng trọng điểm để mở niêm phong phần hồ sơ tiếp theo."
+      "Sáng 11/1/1999, bà Lý Thị Kim Phượng, giám đốc Công ty Bánh kẹo Kim Phượng, nhận một lá thư đánh máy ký tên \"Mặt Nạ\". Hai ngày sau, bánh quy bơ tẩm độc bắt đầu xuất hiện trên kệ hàng.",
+      "Chiều 14/1, bé Thảo bảy tuổi ở quận 8 cắn một miếng bánh từ chiếc hộp duy nhất không có giấy cảnh báo.",
+      "Bạn là điều tra viên Phòng Cảnh sát hình sự Công an Thành phố Hồ Chí Minh. Chỉ còn một tháng nữa là Tết. \"Mặt Nạ\" nói công an không bắt được người không có mặt. Hãy bắt đầu từ câu hỏi: hắn biết những gì?"
     ],
-    "objective": "Lần theo dấu vết trên hộp kẹo và những bức thư đánh máy, đánh giá thiệt hại của các tập đoàn, rồi đưa ra kết luận về động cơ thật sự của nhóm tội phạm."
+    "objective": "Tìm ra ai đứng sau \"Mặt Nạ\", ai đã giúp sức, bằng cách nào và vì sao."
+  },
+  "victim": {
+    "id": "phuong",
+    "name": "Lý Thị Kim Phượng",
+    "age": 63,
+    "role": "Giám đốc Công ty Bánh kẹo Kim Phượng (người bị hại)",
+    "image": "images/id-phuong.webp",
+    "note": "Nhận thư tống tiền ngày 11/1/1999. Công ty thu hồi toàn bộ hàng Tết."
+  },
+  "suspects": [
+    {
+      "id": "khang",
+      "name": "Châu Minh Khang",
+      "age": 41,
+      "role": "Phó giám đốc tài chính, con rể bà Phượng",
+      "image": "images/id-khang.webp",
+      "suspicion": "Giữ phiếu xuất kho và chìa khoá xưởng; được \"Mặt Nạ\" chỉ định mang tiền chuộc."
+    },
+    {
+      "id": "luc",
+      "name": "Phùng Văn Lực",
+      "age": 34,
+      "role": "Tài xế giao hàng tuyến số 4",
+      "image": "images/id-luc.webp",
+      "suspicion": "Ở lại công ty buổi tối; lái xe giao hàng tới các quận có bánh độc."
+    },
+    {
+      "id": "bao",
+      "name": "Lâm Quốc Bảo",
+      "age": 45,
+      "role": "Nguyên trưởng phòng kiểm nghiệm",
+      "image": "images/id-bao.webp",
+      "suspicion": "Bị cho nghỉ việc tháng 9/1998, từng gửi thư đánh máy đòi minh oan; rành máy móc, bao bì của công ty."
+    },
+    {
+      "id": "dung",
+      "name": "Trịnh Mỹ Dung",
+      "age": 38,
+      "role": "Giám đốc kinh doanh Công ty Bánh kẹo Phương Nam",
+      "image": "images/id-dung.webp",
+      "suspicion": "Hãng đối thủ hưởng lợi khi hàng Tết Kim Phượng bị thu hồi; một tổng đại lý đặt hàng Phương Nam ba ngày trước vụ việc."
+    }
+  ],
+  "aiInterrogation": true,
+  "audio": {
+    "intro": "audio/intro.mp3",
+    "finale": "audio/finale.mp3"
   },
   "documents": [
+    {
+      "id": "d00",
+      "stage": 1,
+      "type": "people",
+      "title": "Người bị hại và những người liên quan",
+      "paragraphs": [
+        "Danh sách lập ngày 15/1/1999, sau khi bánh quy bơ Kim Phượng tẩm độc xuất hiện trên kệ ở quận 6, quận 8 và quận 11."
+      ]
+    },
     {
       "id": "d01",
       "stage": 1,
       "type": "newspaper",
-      "title": "Báo Asahi Shimbun - Cơn ác mộng độc dược trên quầy kệ bánh kẹo Nhật Bản",
-      "date": "11/05/1984",
-      "content": "**CẢNH BÁO ĐỎ TOÀN QUỐC: BÁNH KẸO TẨM XYANUA XUẤT HIỆN TẠI SIÊU THỊ**\n\nHôm qua, tại một siêu thị lớn ở thành phố Osaka, cảnh sát đã thu giữ các hộp kẹo socola của tập đoàn Ezaki Glico bị kẻ gian lén dán nhãn viết tay: 'Nguy hiểm: Đã tẩm độc. Ăn vào sẽ chết'.\n\nKiểm tra sơ bộ xác nhận kẹo chứa lượng lớn chất kịch độc Kali Xyanua đủ làm tê liệt hệ thần kinh của người trưởng thành. Cục Cảnh sát Quốc gia đã phát lệnh khẩn cấp, yêu cầu tất cả các chuỗi bán lẻ trên toàn quốc lập tức dỡ bỏ toàn bộ sản phẩm của các hãng bánh kẹo đang bị đe dọa.\n\n**CHUỖI SỰ KIỆN BẮT ĐẦU TỪ THÁNG BA**\n\nĐây không phải lần đầu Glico bị nhắm tới. Tối 18/3/1984, hai kẻ bịt mặt có vũ khí xông vào nhà riêng của chủ tịch tập đoàn, bắt ông đi ngay khi ông đang tắm, rồi đòi 1 tỷ yên cùng 100 kg vàng thỏi. Ông tự thoát khỏi nơi bị giam trước khi tiền chuộc kịp giao. Sang tháng 4, nhiều xe đậu trước trụ sở công ty bị phóng hỏa.\n\nCái tên 'Quái vật 21 khuôn mặt' được mượn từ một kẻ phản diện giỏi cải trang trong dòng truyện trinh thám nổi tiếng của Nhật Bản.",
+      "title": "Báo Sài Gòn Tin Chiều: Bánh Tết tẩm độc trên kệ hàng",
+      "masthead": "Sài Gòn Tin Chiều",
+      "issue": "Số 3.027",
+      "date": "Thứ Sáu, 15/1/1999",
+      "headline": "Bánh quy bơ tẩm độc xuất hiện trên kệ hàng Tết",
+      "deck": "Một bé gái bảy tuổi phải cấp cứu. Kẻ gây án dán giấy ký tên \"Mặt Nạ\".",
       "image": "images/d01-bao-chi.webp",
-      "imageCaption": "Ảnh tư liệu Báo Asahi Shimbun: Cảnh sát phong tỏa trụ sở tập đoàn bánh kẹo"
+      "imageCaption": "Nhân viên một siêu thị ở quận 6 dỡ bánh Kim Phượng khỏi kệ sáng 15/1.",
+      "paragraphs": [
+        "Trong hai ngày 13 và 14/1, bảy hộp bánh quy bơ hiệu Kim Phượng có chứa chất độc được phát hiện tại sáu cửa hàng, siêu thị ở quận 6, quận 8 và quận 11. Sáu hộp có dán mẩu giấy đánh máy: \"CÓ ĐỘC. ĂN LÀ CHẾT. MẶT NẠ\".",
+        "Hộp thứ bảy không có giấy cảnh báo. Chiều 14/1, bé Nguyễn Ngọc Thảo (7 tuổi, quận 8) ăn một miếng, thấy đắng nên nhổ ra, sau đó co giật và được đưa đi cấp cứu. Bé đã qua cơn nguy kịch.",
+        "Công ty Bánh kẹo Kim Phượng đã thu hồi toàn bộ hàng Tết trên thị trường. Công an thành phố đã lập chuyên án."
+      ]
     },
     {
       "id": "d02",
       "stage": 1,
-      "type": "report",
-      "title": "Biên bản thu giữ hộp kẹo socola tại siêu thị Daiei Osaka",
-      "date": "14h00 ngày 10/05/1984",
-      "content": "**BIÊN BẢN KHÁM NGHIỆM TANG VẬT ĐẦU ĐỘC**\n\n- **Địa điểm**: Quầy bánh kẹo trẻ em, siêu thị Daiei, quận Kita, Osaka.\n- **Tình trạng hộp kẹo**: Hộp kẹo socola nhãn hiệu Glico được bọc màng co nhiệt nguyên vẹn. Tuy nhiên mép dán đáy hộp có dấu vết bị dùng dao lam rạch nhẹ một đường rồi dán lại bằng keo dán công nghiệp.\n- **Nhãn cảnh báo bên ngoài**: Một mẩu giấy trắng kẻ ngang dán đè lên mặt trước hộp bằng băng dính trong, viết bằng bút dạ đen: 'Kiken: Dokuiri Kiken. Tabettara Shinu. Kaijin 21 Mensō' (Nguy hiểm: Đã tẩm độc. Ăn vào sẽ chết. Quái vật 21 khuôn mặt)."
+      "type": "evidence",
+      "title": "Biên bản thu giữ bảy hộp bánh quy bơ tẩm độc",
+      "code": "35/TG",
+      "image": "images/d02-hop-banh.webp",
+      "imageCaption": "Một trong bảy hộp bánh quy bơ thu giữ, mẩu giấy cảnh báo dán mặt trước.",
+      "paragraphs": [
+        "**1. Nơi thu giữ.** Siêu thị Sao Mai (quận 6): 1 hộp. Siêu thị Phú Lâm (quận 6): 1 hộp. Cửa hàng Hồng Ân (quận 11): 1 hộp. Cửa hàng Ngọc Lan (quận 8): 1 hộp. Cửa hàng Bình Phú (quận 6): 1 hộp.",
+        "Tạp hoá Út Mai (quận 8): 2 hộp, gồm 1 hộp có giấy cảnh báo thu trên kệ và 1 hộp không có giấy, đã bán cho mẹ bé Thảo chiều 14/1 (thu lại tại nhà).",
+        "**2. Mô tả.** Hộp giấy bánh quy bơ Kim Phượng 400 g, in ngày sản xuất 26/12/1998. Bên trong là túi nhựa hàn kín mép. Vỏ hộp nguyên, nắp hộp dán lại bằng hồ.",
+        "Giấy cảnh báo khổ 5 × 8 cm, chữ đánh máy, dán bằng hồ lên mặt trước hộp."
+      ]
     },
     {
       "id": "d03",
       "stage": 1,
       "type": "report",
-      "title": "Kết quả giám định độc chất viện nghiên cứu khoa học cảnh sát Osaka",
-      "date": "16h30 ngày 10/05/1984",
-      "content": "**KẾT QUẢ PHÂN TÍCH ĐỘC CHẤT HỌC**\n\n1. **Độc chất thu được**: Bột tinh thể màu trắng nhét trong 3 viên kẹo socola là Kali Xyanua (KCN) tinh khiết 98%.\n2. **Độc lực**: Mỗi viên kẹo chứa khoảng 80 mg xyanua (gấp 3 lần liều lượng gây tử vong tuyệt đối cho người trưởng thành trong vòng 2 phút do ức chế men hô hấp tế bào cytochrom oxidase).\n3. **Mục đích của việc dán nhãn cảnh báo**: Nhóm thủ phạm cố tình dán nhãn cảnh báo để người tiêu dùng không ăn phải, chứng tỏ mục tiêu của chúng không phải là thảm sát hàng loạt mà là gây hoảng loạn tâm lý tối đa để hủy hoại uy tín tập đoàn.\n\n**Chú thích trên phiếu (dịch từ tiếng Nhật)**: Viện Nghiên cứu Khoa học Hình sự, Cảnh sát phủ Osaka. Mẫu nghi vấn: socola Glico. Phát hiện Kali Xyanua (KCN), hàm lượng 80 mg/viên, gấp 3 lần liều gây chết. Nhãn dán trên hộp kẹo ghi \"Có độc, nguy hiểm\".",
-      "image": "images/d03-giam-dinh-doc-chat.webp",
-      "imageCaption": "Phiếu hóa nghiệm độc chất: Kali Xyanua (KCN) tinh khiết 98% trong viên kẹo socola"
+      "title": "Kết quả giám định chất độc trong bánh",
+      "header": [
+        "Phân viện Khoa học hình sự tại TP Hồ Chí Minh",
+        "Bộ Công an"
+      ],
+      "heading": "Kết luận giám định",
+      "code": "061/GĐ",
+      "date": "Ngày 16 tháng 1 năm 1999",
+      "sections": [
+        {
+          "heading": "1. Chất độc",
+          "paragraphs": [
+            "Trong cả bảy hộp, mặt bánh được rắc **kali xyanua** dạng bột, khoảng 2 g mỗi hộp. Lượng này đủ gây tử vong cho người lớn.",
+            "Kali xyanua thường dùng trong nghề xi mạ vàng, bạc; không bán tự do."
+          ]
+        },
+        {
+          "heading": "2. Túi nhựa bên trong",
+          "paragraphs": [
+            "Mép trên của túi nhựa bị cắt rồi **hàn lại bằng máy hàn nhiệt**. Đường hàn mới nằm thấp hơn đường hàn gốc của nhà máy khoảng 1 cm."
+          ]
+        },
+        {
+          "heading": "3. Bé Nguyễn Ngọc Thảo",
+          "paragraphs": [
+            "Bé ăn phải một lượng nhỏ, nhổ ra ngay vì vị đắng, nên qua khỏi."
+          ]
+        }
+      ],
+      "signature": "Giám định viên: Thượng tá Võ Thành Nhân"
     },
     {
       "id": "d04",
       "stage": 1,
-      "type": "report",
-      "title": "Sơ đồ các địa điểm phát hiện kẹo độc tại vùng Kansai",
-      "date": "31/07/1984 (bản tổng hợp)",
-      "content": "**SƠ ĐỒ PHÂN BỐ CÁC ĐIỂM RẢI ĐỘC DƯỢC**\n\nTổng hợp các cửa hàng phát hiện kẹo bị tẩm độc từ tháng 6 đến tháng 7/1984: **21 cửa hàng**.\n\n- Osaka: 10 cửa hàng.\n- Kobe: 3 cửa hàng.\n- Kyoto: 3 cửa hàng.\n- Tokyo: 5 cửa hàng.\n- Đặc điểm chung: Tất cả các điểm rải kẹo đều nằm gần các nhà ga lớn dọc tuyến tàu cao tốc Shinkansen (đường vàng trên bản đồ), tạo điều kiện cho thủ phạm nhanh chóng tẩu thoát qua hệ thống giao thông công cộng.\n\n(Bản đồ của Ban chuyên án, Cục Cảnh sát Quốc gia. Chấm đỏ: cửa hàng bị hại.)",
-      "image": "images/d04-ban-do-rai-keo.webp",
-      "imageCaption": "Sơ đồ trinh sát các địa điểm rải kẹo độc tại vùng Kansai và Tokyo"
+      "type": "letter",
+      "title": "Lá thư thứ nhất ký tên \"Mặt Nạ\" (gửi ngày 11/1)",
+      "date": "Thư đánh máy, bưu điện quận 5 đóng dấu ngày 11/1/1999",
+      "greeting": "Gửi bà Lý Thị Kim Phượng,",
+      "paragraphs": [
+        "Bánh quy bơ lô KP-1228 của bà đã có thêm thứ gia vị đặc biệt của chúng tôi. Vài ngày nữa nó sẽ nằm trên kệ, có dán giấy báo trước, vì chúng tôi chưa muốn ai chết. Lần sau thì chưa chắc.",
+        "Bà chuẩn bị hai tỷ đồng, toàn tờ năm mươi nghìn. Chờ thư sau.",
+        "Báo công an thì cứ báo. Công an không bắt được người không có mặt."
+      ],
+      "signature": "MẶT NẠ"
     },
     {
       "id": "d05",
       "stage": 1,
-      "type": "photo",
-      "title": "Ảnh chụp bức thư nặc danh máy đánh chữ gửi tòa soạn báo",
-      "date": "18h00 ngày 10/05/1984",
-      "image": "images/d05-buc-thu.webp",
-      "imageCaption": "Ảnh tư liệu Báo Mainichi: Bức thư nặc danh máy đánh chữ có ký tự 'ka' bị mẻ khuyết góc",
-      "content": "Ảnh chụp bức thư khiêu khích gửi báo Mainichi Shimbun: Gõ bằng máy đánh chữ cơ học tiếng Nhật. Ký tự 'ka' (か) có vết sứt cơ học mòn vẹt ở góc trái. Chân thư ký tên con dấu đỏ 'Quái vật 21 khuôn mặt'. Nội dung giễu cợt: 'Cảnh sát ngu ngốc các người chỉ biết đi tuần ngoài phố, làm sao bắt được ta?'."
-    },
-    {
-      "id": "d06",
-      "stage": 2,
       "type": "testimony",
-      "title": "Lời khai của Giám đốc điều hành tập đoàn Morinaga",
-      "date": "09h00 ngày 15/09/1984",
+      "title": "Lời khai của bà Lý Thị Kim Phượng (giám đốc Công ty Kim Phượng)",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "09 giờ 00 ngày 15/1/1999",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Lý Thị Kim Phượng, 63 tuổi, giám đốc Công ty TNHH Bánh kẹo Kim Phượng"
+        }
+      ],
       "lines": [
         {
           "n": 1,
-          "text": "Sau khi tập đoàn Glico bị tấn công, đến lượt Morinaga chúng tôi nhận được thư tống tiền 100 triệu Yên."
+          "speaker": "Điều tra viên",
+          "text": "Bà nhận lá thư khi nào?"
         },
         {
           "n": 2,
-          "text": "Chúng đe dọa nếu không nộp tiền, chúng sẽ rải độc vào kẹo socola Morinaga trên toàn quốc."
+          "speaker": "Lý Thị Kim Phượng",
+          "text": "Sáng 11/1, bưu điện đưa tới, đề gửi tận tay tôi. Tôi đưa liền cho Khang, con rể tôi, phó giám đốc lo tài chính."
         },
         {
           "n": 3,
-          "text": "Chúng tôi đã phải thu hồi khẩn cấp hàng triệu hộp bánh kẹo khỏi các kệ hàng, thiệt hại ước tính lên tới hơn 40 triệu USD."
+          "speaker": "Điều tra viên",
+          "text": "Thư nhắc tới lô KP-1228. Những ai biết số lô ấy?"
         },
         {
           "n": 4,
-          "text": "Giá cổ phiếu của công ty chúng tôi trên sàn chứng khoán Tokyo đã tụt dốc thảm hại gần 50% chỉ trong hai tuần!"
+          "speaker": "Lý Thị Kim Phượng",
+          "text": "Mã lô chỉ in trên thùng carton trong kho và trên phiếu xuất kho nội bộ. Hộp bánh bán ngoài chợ chỉ in ngày sản xuất. Người ngoài mua bánh không thể biết lô KP-1228."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Công ty có ai bất mãn không?"
+        },
+        {
+          "n": 6,
+          "speaker": "Lý Thị Kim Phượng",
+          "text": "Cậu Bảo, trưởng phòng kiểm nghiệm cũ, tháng 9 năm ngoái bị cho nghỉ sau vụ một lô kẹo dừa bị mốc. Cậu ấy viết mấy lá thư đòi minh oan. Còn bên Phương Nam thì giành khách của tôi mấy năm nay."
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Công ty định làm gì nếu bị đòi tiền?"
+        },
+        {
+          "n": 8,
+          "speaker": "Lý Thị Kim Phượng",
+          "text": "Tiền thì tôi chịu mất. Tôi chỉ sợ có đứa nhỏ nào nữa như bé Thảo."
         }
-      ]
+      ],
+      "signature": "Người khai: Lý Thị Kim Phượng"
+    },
+    {
+      "id": "d06",
+      "stage": 1,
+      "type": "testimony",
+      "title": "Lời khai của phó giám đốc Châu Minh Khang",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "10 giờ 30 ngày 15/1/1999",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Châu Minh Khang, 41 tuổi, phó giám đốc phụ trách tài chính, con rể bà Phượng"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Anh làm gì khi nhận lá thư?"
+        },
+        {
+          "n": 2,
+          "speaker": "Châu Minh Khang",
+          "text": "Tôi đề nghị báo công an liền, đồng thời thu hồi toàn bộ hàng Tết cho chắc. Mẹ tôi đồng ý."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Ai giữ phiếu xuất kho lô KP-1228?"
+        },
+        {
+          "n": 4,
+          "speaker": "Châu Minh Khang",
+          "text": "Phòng kho với phòng kế toán. Nhưng phiếu xuất cũng đi theo xe ra cửa hàng, ai cầm cũng thấy."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Từ sau Tết dương lịch anh có ở lại xưởng buổi tối lần nào không?"
+        },
+        {
+          "n": 6,
+          "speaker": "Châu Minh Khang",
+          "text": "Không. Từ 31/12 tới giờ tôi không ở lại xưởng buổi tối lần nào, tối nào cũng về ăn cơm với vợ con."
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Anh nghĩ ai làm?"
+        },
+        {
+          "n": 8,
+          "speaker": "Châu Minh Khang",
+          "text": "Tôi không dám nói bừa. Nhưng người hiểu máy móc, hiểu bao bì công ty thì không nhiều."
+        }
+      ],
+      "signature": "Người khai: Châu Minh Khang"
     },
     {
       "id": "d07",
-      "stage": 2,
-      "type": "report",
-      "title": "Biên bản thu hồi bánh kẹo toàn quốc",
-      "date": "10h30 ngày 15/09/1984",
-      "content": "**CHIẾN DỊCH THU HỒI BÁNH KẸO LỚN NHẤT LỊCH SỬ**\n\nHơn 35.000 cửa hàng tiện lợi và siêu thị trên khắp lãnh thổ Nhật Bản đã niêm phong và cất toàn bộ sản phẩm của Glico và Morinaga vào kho. Các kệ bánh kẹo của siêu thị trống trơn, cảnh sát tuần tra 24/24 tại tất cả các quầy hàng.\n\n**THIỆT HẠI CỦA RIÊNG GLICO**\n\n- Đợt thu hồi tháng 5/1984 khiến Glico thiệt hại khoảng 21 triệu USD.\n- Hơn 450 công nhân bán thời gian bị cho nghỉ việc.\n- Ngày 26/6/1984, nhóm gửi thư chỉ vỏn vẹn một câu 'Chúng tôi tha thứ cho Glico', không nêu lý do, rồi chuyển mũi nhọn sang Morinaga, Marudai Ham và House Food."
+      "stage": 1,
+      "type": "testimony",
+      "title": "Lời khai của Lâm Quốc Bảo (nguyên trưởng phòng kiểm nghiệm)",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "14 giờ 00 ngày 15/1/1999",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Lâm Quốc Bảo, 45 tuổi, nguyên trưởng phòng kiểm nghiệm Công ty Kim Phượng (nghỉ việc 9/1998)"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Từ khi nghỉ việc anh làm gì?"
+        },
+        {
+          "n": 2,
+          "speaker": "Lâm Quốc Bảo",
+          "text": "Tôi dạy kèm hoá cho học sinh, tối chạy xe ôm ở Gò Vấp."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Anh có viết thư cho công ty?"
+        },
+        {
+          "n": 4,
+          "speaker": "Lâm Quốc Bảo",
+          "text": "Có, ba lá thư đánh máy đòi minh oan, ký tên tôi đàng hoàng. Lô kẹo mốc là do kho dột, không phải do tôi. Tôi không bao giờ viết thư nặc danh."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Từ khi nghỉ anh có quay lại công ty không?"
+        },
+        {
+          "n": 6,
+          "speaker": "Lâm Quốc Bảo",
+          "text": "Chưa lần nào. Thẻ ra vào bị thu từ tháng 9."
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Tối 8/1 anh ở đâu?"
+        },
+        {
+          "n": 8,
+          "speaker": "Lâm Quốc Bảo",
+          "text": "Ở phòng trọ một mình ở Gò Vấp. Không ai làm chứng."
+        }
+      ],
+      "signature": "Người khai: Lâm Quốc Bảo"
     },
     {
       "id": "d08",
-      "stage": 2,
-      "type": "letter",
-      "title": "Bức thư thứ 14 của Quái vật 21 khuôn mặt gửi Cảnh sát trưởng",
-      "date": "20/09/1984",
-      "content": "**TRÍCH BỨC THƯ KHIÊU KHÍCH SỐ 14**\n\n'Gửi các viên cảnh sát ngốc nghếch!\n\nĐừng có nói dối nữa. Mọi tội ác đều bắt đầu từ một lời nói dối. Ở Nhật Bản này không ai có thể giấu nổi chúng ta điều gì đâu.\n\nCác người không thể bắt được chúng ta đâu. Tầm nhìn của các người quá hạn hẹp, cảnh sát chỉ biết chạy theo cái bóng của chính mình. Hãy để chúng ta chỉ cho các người cách phá án nhé...'\n\n(Ký tên: Quái vật 21 khuôn mặt)."
+      "stage": 1,
+      "type": "scan",
+      "title": "Sơ đồ các điểm phát hiện bánh tẩm độc",
+      "image": "images/d08-so-do.webp",
+      "caption": "Sơ đồ lập ngày 15/1/1999: sáu điểm phát hiện ở quận 6, quận 8, quận 11 và xưởng Kim Phượng ở Bình Phú."
     },
     {
       "id": "d09",
       "stage": 2,
-      "type": "report",
-      "title": "Ảnh phác thảo truy nã 'Người đàn ông mắt cáo'",
-      "date": "25/09/1984",
-      "image": "images/d09-phac-hoa-mat-cao.webp",
-      "imageCaption": "Bản phác họa truy nã 'Người đàn ông mắt cáo' của Cảnh sát Osaka",
-      "content": "**BẢN PHÁC HỌA NHẬN DẠNG NGHI PHẠM CHỦ CHỐT**\n\nCăn cứ lời khai của các nhân viên tàu điện và camera an ninh: Người đàn ông trạc 35-45 tuổi, cao khoảng 1m75, dáng người thể thao, đội mũ bóng chày màu xanh đậm, có đôi mắt xếch dài sắc lạnh đặc trưng như mắt loài cáo ('Fox-Eyed Man'), xuất hiện tại nhiều điểm hẹn giao tiền chuộc ở Kyoto và Nagoya.\n\n**LẦN ĐẦU LỘ MẶT (28/6/1984)**\n\nNhóm đòi 50 triệu yên, yêu cầu ném túi tiền ra khỏi đoàn tàu chạy về hướng Kyoto tại nơi có cắm một lá cờ trắng. Lá cờ không hề xuất hiện. Tuy vậy, viên cảnh sát chìm áp tải tiền để ý một người đàn ông vạm vỡ, tóc ngắn xoăn, mắt xếch như mắt cáo, liên tục theo dõi anh trên tàu. Tổ bám đuôi mất dấu người này khi đối tượng xuống ga."
+      "type": "evidence",
+      "title": "Kết luận giám định đường hàn và chữ đánh máy",
+      "code": "074/GĐ",
+      "image": "images/d09-vet-han.webp",
+      "imageCaption": "Đường hàn trên túi nhựa dưới kính lúp: khía lõm lặp lại đều.",
+      "paragraphs": [
+        "**1. Đường hàn.** Trên cả 7 túi nhựa, đường hàn mới có **một khía lõm 0,8 mm lặp lại đều mỗi 42 mm**, dấu của lưỡi hàn bị sứt.",
+        "Đối chiếu mẫu túi hàn thử trên 5 máy hàn của xưởng đóng gói Kim Phượng: **chỉ máy số 3** để lại khía 0,8 mm mỗi 42 mm. Bốn máy còn lại cho đường hàn trơn.",
+        "**2. Chữ đánh máy.** Thư ngày 11/1 và sáu mẩu giấy cảnh báo đánh trên **cùng một máy chữ cơ có dấu tiếng Việt**. Ở thư, mọi chữ \"ư\" đều in thiếu nửa móc trên.",
+        "Ba lá thư ký tên Lâm Quốc Bảo gửi công ty năm 1998 đánh trên **một máy chữ khác**, chữ \"ư\" đầy đủ."
+      ]
     },
     {
       "id": "d10",
-      "stage": 3,
+      "stage": 2,
       "type": "report",
-      "title": "Báo cáo giám định kỹ thuật cơ học chiếc máy đánh chữ Panwriter",
-      "date": "14h00 ngày 05/10/1984",
-      "image": "images/d10-giam-dinh-may-chu.webp",
-      "imageCaption": "Ảnh vi thể giám định cơ học ký tự 'ka' bị sứt mòn 0.3mm của máy đánh chữ Panwriter",
-      "content": "**GIÁM ĐỊNH TÀI LIỆU CƠ HỌC**\n\n1. Tất cả 28 bức thư nặc danh gửi tới báo chí đều được gõ từ cùng **một chiếc máy đánh chữ cơ học xách tay hiệu Panwriter Model 210 (sản xuất năm 1978)**.\n2. **Khuyết tật nhận dạng độc quyền**: Thanh dập ký tự 'ka' (か) bị mẻ khuyết một góc 0.3mm ở cạnh trên bên trái, tạo vết đứt đoạn mực đặc trưng không thể làm giả.\n3. Ruy-băng mực sử dụng là loại ruy-băng vải đen khổ 13 mm, có sợi vải bị tưa, rẻ tiền bán đại trà tại các nhà sách vùng Kansai.\n\n**Chú thích trên ảnh (dịch)**: Hình 1, chữ \"か\" (ka) phóng to 50 lần, vết mẻ 0,3 mm được khoanh đỏ. Kết luận: chữ \"ka\" trên các bức thư được gõ từ cùng một máy đánh chữ Panwriter Model 210."
+      "title": "Sổ bảo trì máy hàn xưởng đóng gói (trích)",
+      "header": [
+        "Công ty TNHH Bánh kẹo Kim Phượng"
+      ],
+      "heading": "Sổ bảo trì thiết bị",
+      "date": "Xưởng đóng gói, Bình Phú, quận 6",
+      "sections": [
+        {
+          "heading": "18/11/1998",
+          "paragraphs": [
+            "Máy hàn số 3: lưỡi hàn sứt một chỗ, đường hàn có khía. Đã đặt lưỡi mới, vẫn cho chạy."
+          ]
+        },
+        {
+          "heading": "31/12/1998",
+          "paragraphs": [
+            "Ngừng máy số 3, rút điện, dán niêm \"chờ thay lưỡi\". Bộ đếm chu kỳ: **418.230**."
+          ]
+        },
+        {
+          "heading": "12/1/1999",
+          "paragraphs": [
+            "Thay lưỡi máy số 3. Bộ đếm trước khi thay: **418.244** (tăng 14 chu kỳ so với lúc dán niêm). Niêm dán bị rách một góc."
+          ]
+        }
+      ],
+      "signature": "Tổ trưởng bảo trì: Hồ Văn Sang"
     },
     {
       "id": "d11",
-      "stage": 3,
-      "type": "photo",
-      "title": "Ảnh chụp vi thể mép dán keo nhiệt polyurethane trên hộp kẹo",
-      "date": "15h30 ngày 05/10/1984",
-      "image": "images/d11-hop-keo.webp",
-      "imageCaption": "Ảnh vi thể kính hiển vi quét: Vết keo dán nhiệt Polyurethane PUR-82 trên mép hộp kẹo",
-      "content": "Ảnh chụp hộp kẹo socola dán nhãn độc và kết quả kính hiển vi quét: Lớp keo dán nhiệt ở mép hộp là hợp chất keo công nghiệp Polyurethane mã hiệu PUR-82. Loại keo này đòi hỏi súng phun nhiệt nhiệt độ trên 140°C để dán phẳng phiu như mới xuất xưởng."
+      "stage": 2,
+      "type": "report",
+      "title": "Sổ bảo vệ: người ra vào ngoài giờ từ 31/12 đến 12/1 (trích)",
+      "header": [
+        "Công ty TNHH Bánh kẹo Kim Phượng"
+      ],
+      "heading": "Sổ trực bảo vệ cổng xưởng",
+      "date": "Trích từ 31/12/1998 đến 12/1/1999",
+      "sections": [
+        {
+          "heading": "5/1 (ban ngày)",
+          "paragraphs": [
+            "9:00–9:30: ông Lâm Quốc Bảo (nhân viên cũ) vào phòng hành chính lấy sổ bảo hiểm. Bảo vệ đi kèm suốt, không vào xưởng."
+          ]
+        },
+        {
+          "heading": "8/1 (ngoài giờ)",
+          "paragraphs": [
+            "20:30–23:50: tài xế **Phùng Văn Lực**, bốc hàng lên xe tuyến 4 tại kho.",
+            "21:10–23:40: phó giám đốc **Châu Minh Khang**, ghi \"kiểm kê\", tự mở cửa xưởng đóng gói."
+          ]
+        },
+        {
+          "heading": "Các tối khác",
+          "paragraphs": [
+            "Không có ai ra vào ngoài giờ."
+          ]
+        },
+        {
+          "heading": "Ghi chú",
+          "paragraphs": [
+            "Chìa khoá xưởng đóng gói do phó giám đốc giữ. Kho và xưởng đóng gói thông nhau qua một cửa nội bộ."
+          ]
+        }
+      ],
+      "signature": "Bảo vệ trưởng: Nguyễn Văn Ri"
     },
     {
       "id": "d12",
-      "stage": 3,
-      "type": "report",
-      "title": "Danh sách các cơ sở sở hữu súng keo PUR-82 tại Kobe",
-      "date": "16h30 ngày 05/10/1984",
-      "content": "**RÀ SOÁT CÔNG NGHỆ ĐÓNG GÓI BAO BÌ**\n\nTại vùng Hyogo và Kobe chỉ có 3 nhà máy in ấn bao bì thực phẩm nhập khẩu súng phun keo PUR-82. Trong đó có Công ty In bao bì Kobe Seihan - nơi cựu kỹ sư Kenjiro Sato từng làm việc."
+      "stage": 2,
+      "type": "testimony",
+      "title": "Lời khai của tài xế Phùng Văn Lực",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "08 giờ 00 ngày 21/1/1999",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Phùng Văn Lực, 34 tuổi, tài xế xe tải giao hàng Công ty Kim Phượng"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Anh làm gì ở Kim Phượng?"
+        },
+        {
+          "n": 2,
+          "speaker": "Phùng Văn Lực",
+          "text": "Em lái xe tải giao hàng tuyến số 4: quận 6, quận 8, quận 11. Tối nào có hàng gấp thì ở lại bốc hàng."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Tối 8/1 anh làm gì trong công ty?"
+        },
+        {
+          "n": 4,
+          "speaker": "Phùng Văn Lực",
+          "text": "Bốc hàng lên xe cho chuyến sáng hôm sau, ở ngoài kho thôi, em không vô xưởng đóng gói."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Anh có nợ ai không?"
+        },
+        {
+          "n": 6,
+          "speaker": "Phùng Văn Lực",
+          "text": "Dạ không. Lương em đủ sống."
+        }
+      ],
+      "signature": "Người khai: Phùng Văn Lực"
     },
     {
       "id": "d13",
-      "stage": 3,
-      "type": "report",
-      "title": "Bản phân tích quang phổ âm thanh băng ghi âm chỉ dẫn giao tiền",
-      "date": "17h00 ngày 05/10/1984",
-      "image": "images/d13-quang-pho-am-thanh.webp",
-      "imageCaption": "Biểu đồ quang phổ tần số âm thanh (Sonogram) băng ghi âm giọng trẻ con tống tiền",
-      "content": "**PHÂN TÍCH ÂM HỌC TỔNG ĐÀI ĐIỆN THOẠI**\n\nCuộn băng cassette TDK D60 tống tiền gửi tập đoàn Morinaga ghi lại giọng một **bé gái khoảng 9–11 tuổi** đọc từng câu chữ theo một kịch bản viết sẵn. Giọng đọc có ngữ điệu phương ngữ vùng Kyoto - Shiga rất đặc trưng.\n\n**Ghi chú phân tích (dịch từ biểu đồ phổ âm)**:\n- Tần số cơ bản F0 = 295 Hz: giọng trẻ em.\n- Các câu bị ngắt quãng không tự nhiên, như đang đọc theo giấy.\n- Nền băng có tiếng còi tàu hỏa."
+      "stage": 2,
+      "type": "testimony",
+      "title": "Lời khai của bà Trịnh Mỹ Dung (giám đốc kinh doanh Công ty Phương Nam)",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "14 giờ 00 ngày 21/1/1999",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Trịnh Mỹ Dung, 38 tuổi, giám đốc kinh doanh Công ty Bánh kẹo Phương Nam"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Phương Nam được lợi gì từ vụ này?"
+        },
+        {
+          "n": 2,
+          "speaker": "Trịnh Mỹ Dung",
+          "text": "Hàng Tết Kim Phượng rút khỏi kệ thì khách mua hàng tụi tôi. Nói không lợi là nói dối. Nhưng không ai bên tôi mong chuyện độc hại."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Chị quen ông Tài, tổng đại lý chợ Bình Tây?"
+        },
+        {
+          "n": 4,
+          "speaker": "Trịnh Mỹ Dung",
+          "text": "Quen sơ thôi. Tôi chỉ gặp ông ấy sau khi báo đăng tin bánh độc, ông ấy tự tìm tới hỏi lấy hàng."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Ngày 10/1 ông Tài đặt 3.000 thùng bánh Tết Phương Nam, ba ngày trước khi bánh độc xuất hiện. Chị giải thích sao?"
+        },
+        {
+          "n": 6,
+          "speaker": "Trịnh Mỹ Dung",
+          "text": "Tôi không nhớ ngày. Đơn hàng Tết thì tháng nào chẳng có."
+        }
+      ],
+      "signature": "Người khai: Trịnh Mỹ Dung"
     },
     {
       "id": "d14",
-      "stage": 4,
-      "type": "report",
-      "title": "Báo cáo cuộc phục kích bắt hụt người đàn ông mắt cáo trên tàu Shinkansen",
-      "date": "15/11/1984",
-      "image": "images/d14-phuc-kich-shinkansen.webp",
-      "imageCaption": "Sơ đồ phục kích toa số 7 tàu Shinkansen Hikari và trích xuất camera ga Kyoto",
-      "content": "**CUỘC CHẠY TRỐN NGHẸT THỞ TRÊN TÀU CAO TỐC**\n\nĐêm 14/11, cảnh sát mật cải trang trên chuyến tàu đêm Shinkansen từ Tokyo về Kyoto đã phát hiện một người đàn ông có nhân dạng mắt cáo ngồi ghế 14B toa số 7. Khi tàu dừng bánh tại ga Kyoto, đối tượng đã nhanh chóng lẩn vào đám đông hành khách và biến mất sau cầu vượt nhà ga trước khi lực lượng vây bắt kịp áp sát. Camera cổng soát vé ga Kyoto lúc 21:48 ghi được hình một người đàn ông đội mũ lưỡi trai, đeo kính, mặc áo khoác dài lẫn trong dòng người.\n\n**Kết luận của Sở Cảnh sát (dịch)**: Đối tượng thoát được do sai sót trong hệ thống chỉ huy. Cần tăng cường bố trí lực lượng trong nhà ga.\n\n**KẸO MORINAGA (THÁNG 10/1984)**\n\nMột tháng trước cuộc phục kích, nhóm báo cho báo chí rằng 21 gói kẹo Morinaga đã bị tẩm natri xyanua. Cảnh sát thu hồi đủ 21 gói trước khi có người ăn phải. Gói nào cũng dán dòng chữ cảnh báo có chất độc.\n\n**ĐIỂM GIAO TIỀN TRÊN CAO TỐC MEISHIN**\n\nCùng đợt này, nhóm đòi 100 triệu yên, yêu cầu thả vào một chiếc thùng buộc vải trắng bên đường cao tốc Meishin, đoạn qua khu vực Otsu (tỉnh Shiga). Lực lượng mai phục tìm thấy mảnh vải trắng nhưng không thấy chiếc thùng. Người đàn ông mắt cáo lại bị phát hiện quanh khu vực rồi một lần nữa biến mất."
+      "stage": 2,
+      "type": "letter",
+      "title": "Lá thư thứ hai ký tên \"Mặt Nạ\" (gửi ngày 20/1)",
+      "date": "Thư đánh máy, bưu điện quận 5 đóng dấu ngày 20/1/1999",
+      "greeting": "Gửi bà Phượng,",
+      "paragraphs": [
+        "Bà đã thấy chúng tôi giữ lời. Bây giờ đến lượt bà.",
+        "Tối thứ Ba 2/2, ông Khang đi một mình, tàu Thống Nhất chiều ra Bắc, ngồi toa số 5. Hai tỷ đồng toàn tờ năm mươi nghìn, đựng trong một túi du lịch. Không đánh dấu tiền, không chép số sê-ri. Nếu có, hộp sau sẽ không có giấy dán.",
+        "Qua ga Dĩ An, khi thấy một chiếc đèn bão buộc vải trắng bên trái đường ray thì ném túi xuống."
+      ],
+      "signature": "MẶT NẠ"
     },
     {
       "id": "d15",
-      "stage": 4,
-      "type": "report",
-      "title": "Biểu đồ biến động cổ phiếu bất thường của Glico và Morinaga trên sàn Tokyo",
-      "date": "10/12/1984",
-      "content": "**BẰNG CHỨNG THAO TÚNG THỊ TRƯỜNG CHỨNG KHOÁN**\n\nỦy ban Giám sát Giao dịch Chứng khoán Nhật Bản phát hiện:\n1. Ngay trước mỗi đợt gửi thư đe dọa tẩm độc, một nhóm tài khoản ngầm tại Osaka đã thực hiện lệnh **bán khống (short-selling) hàng triệu cổ phiếu** của Glico và Morinaga.\n2. Khi tin tức kẹo tẩm độc nổ ra trên báo chí, giá cổ phiếu lập tức giảm sàn từ 40% đến 50%.\n3. Ngay sau đó, nhóm này mua lại cổ phiếu ở mức đáy để đóng vị thế, thu lợi nhuận ròng ước tính hơn **1,2 tỷ Yên** (khoảng 8 triệu USD thời điểm năm 1984)!",
-      "image": "images/d15-bieu-do-co-phieu.webp",
-      "imageCaption": "Biểu đồ biến động giá cổ phiếu tập đoàn Glico trong khủng hoảng"
+      "stage": 3,
+      "type": "evidence",
+      "title": "Biên bản phục kích giao tiền đêm 2/2/1999",
+      "code": "12/PK",
+      "image": "images/d15-den-bao.webp",
+      "imageCaption": "Chiếc đèn bão buộc vải trắng cắm cạnh đường ray, chụp lúc 21 giờ đêm 2/2.",
+      "paragraphs": [
+        "**1. Trên tàu.** Bốn trinh sát mặc thường phục đi toa 5 và toa 6. Ông Khang lên tàu lúc 19:20 ở ga Sài Gòn, mang **một túi du lịch vải màu xanh**, tự đặt lên giá hành lý.",
+        "20:12, quá ga Dĩ An khoảng 2 km, ông Khang mở cửa cuối toa ném túi xuống phía trái. Tàu không dừng.",
+        "**2. Dưới đất.** Vì thư không cho biết điểm ném, tổ mặt đất từ ga Dĩ An đến nơi lúc 20:40. Chỉ thấy một đèn bão buộc vải trắng cắm trên cọc tre cạnh đường ray. **Không thấy túi.**",
+        "Trên đường đất song song đường ray có vết bánh xe tải nhỏ còn mới.",
+        "**3. Tiền.** Theo yêu cầu của ông Khang, công an không đánh dấu và không chép số sê-ri tờ tiền."
+      ]
     },
     {
       "id": "d16",
-      "stage": 4,
-      "type": "report",
-      "title": "Hồ sơ trinh sát nhóm đầu cơ Kansai và băng đảng Yakuza",
-      "date": "15/01/1985",
-      "content": "**MỐI LIÊN HỆ TỘI PHẠM CÓ TỔ CHỨC**\n\nCảnh sát xác định các tài khoản chứng khoán ngầm được mở thông qua các công ty bình phong có liên quan đến Yamaguchi-gumi (băng đảng Yakuza lớn nhất Nhật Bản) và cựu giám đốc một công ty đầu tư tài chính tại Osaka."
+      "stage": 3,
+      "type": "testimony",
+      "title": "Lời khai lần hai của Châu Minh Khang",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "09 giờ 00 ngày 3/2/1999",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Châu Minh Khang, phó giám đốc Công ty Kim Phượng"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Anh kể lại việc chuẩn bị tiền."
+        },
+        {
+          "n": 2,
+          "speaker": "Châu Minh Khang",
+          "text": "Sáng 1/2 tôi rút hai tỷ ở ngân hàng, mang về cất két công ty. Chiều 2/2 tôi tự tay xếp đủ hai tỷ vào túi du lịch, kéo khoá lại, không để ai đụng vào."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Vì sao anh không đồng ý cho công an đánh dấu tiền?"
+        },
+        {
+          "n": 4,
+          "speaker": "Châu Minh Khang",
+          "text": "Thư dặn có dấu thì hộp sau không dán giấy. Tôi không dám đánh đổi mạng người."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Trên tàu thì sao?"
+        },
+        {
+          "n": 6,
+          "speaker": "Châu Minh Khang",
+          "text": "Quá ga Dĩ An tôi thấy cái đèn bão buộc vải trắng bên trái, mở cửa cuối toa ném túi xuống đúng như thư dặn."
+        }
+      ],
+      "signature": "Người khai: Châu Minh Khang"
     },
     {
       "id": "d17",
-      "stage": 4,
+      "stage": 3,
       "type": "report",
-      "title": "Bi kịch tự sát của Cảnh sát trưởng tỉnh Shiga",
-      "date": "08/08/1985",
-      "content": "**BI KỊCH TẬN CÙNG CỦA CUỘC ĐIỀU TRA**\n\nDo áp lực quá lớn và nỗi dằn vặt vì đã để 'Người đàn ông mắt cáo' trốn thoát trong ca trực của mình tại ga tàu, Cảnh sát trưởng tỉnh Shiga - ông Shoji Yamamoto - đã tự thiêu để tạ lỗi trước danh dự của lực lượng cảnh sát Nhật Bản."
+      "title": "Xác nhận của ngân hàng về khoản chi tiền mặt ngày 1/2/1999",
+      "header": [
+        "Ngân hàng Ngoại thương Việt Nam",
+        "Chi nhánh TP Hồ Chí Minh"
+      ],
+      "heading": "Giấy xác nhận",
+      "code": "27/XN",
+      "date": "Ngày 4 tháng 2 năm 1999",
+      "sections": [
+        {
+          "heading": "1. Khoản chi",
+          "paragraphs": [
+            "Ngày 1/2/1999 chi tiền mặt **2.000.000.000 đồng** từ tài khoản Công ty TNHH Bánh kẹo Kim Phượng, người nhận: ông Châu Minh Khang."
+          ]
+        },
+        {
+          "heading": "2. Mệnh giá và đóng gói",
+          "paragraphs": [
+            "Toàn bộ tờ 50.000 đồng: **40.000 tờ**, 400 thếp, mỗi thếp có băng niêm phong của ngân hàng ghi ngày 01/02/1999.",
+            "Đóng thành 4 bao. **Tổng trọng lượng khoảng 42 kg** (mỗi tờ khoảng 1 g). Hai bảo vệ ngân hàng khiêng ra xe."
+          ]
+        }
+      ],
+      "signature": "Trưởng phòng ngân quỹ: Đặng Thị Bích"
     },
     {
       "id": "d18",
-      "stage": 5,
-      "type": "letter",
-      "title": "Bức thư tuyên bố kết thúc chiến dịch của Quái vật 21 khuôn mặt",
-      "date": "12/08/1985",
-      "image": "images/d18-thu-dinh-chien.webp",
-      "imageCaption": "Bản scan bức thư tuyên bố đình chiến kết thúc chiến dịch của Quái vật 21 khuôn mặt",
-      "content": "**LỜI TUYÊN BỐ BIẾN MẤT CỦA BÓNG MA THẾ KỶ**\n\n'Yamamoto của cảnh sát Shiga đã chết. Thật là một cái chết của một người đàn ông dũng cảm! Chúng ta xin gửi lời chia buồn chân thành.\n\nChúng ta quyết định buông tha các công ty thực phẩm. Kể từ nay, nếu có ai đầu độc bánh kẹo nữa, đó không phải là chúng ta. Nghề tội phạm của chúng ta thế là đủ rồi. Chúng ta là những kẻ xấu, điều đó có nghĩa chúng ta có nhiều việc phải làm hơn là bắt nạt các công ty kẹo.\n\nThật vui khi được sống một cuộc đời như những kẻ bất hảo!\n\nQuái vật với 21 khuôn mặt - Kính chào tạm biệt!'\n\n(Đoạn tiếp theo của bức thư)\n\n'Chúng ta chẳng có bạn bè hay hang ổ nào ở Shiga cả. Kẻ đáng phải chết là Yoshino hoặc Shikata. Một năm năm tháng qua bọn họ đã làm được gì? Có nhiều kẻ ngốc muốn bắt chước chúng ta. Từ nay ai tống tiền công ty thực phẩm thì đó chỉ là đồ bắt chước. Làm kẻ xấu vui lắm.'\n\nSau lá thư này, nhóm hoàn toàn im lặng.\n\n**Bản dịch bức thư gốc tiếng Nhật trong ảnh** (đề ngày 12/8 năm Chiêu Hòa 60, tức 12/08/1985; lưu trong hồ sơ vụ án của Sở Cảnh sát, số 16):\n\n\"Gửi các cơ quan báo chí và cảnh sát toàn quốc. Cầu nguyện cho linh hồn ông Yamamoto. Kẹo Glico và Morinaga giờ có thể yên tâm mà ăn. Hoạt động của chúng tôi đến đây là chấm dứt. Làm chuyện xấu thật là vui… Tạm biệt mọi người Nhật Bản. Ký tên: Quái vật 21 khuôn mặt.\""
+      "stage": 3,
+      "type": "report",
+      "title": "Biên bản xác minh lời nhân viên toa số 5",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản xác minh",
+      "code": "19/XM",
+      "date": "Ngày 4/2/1999",
+      "sections": [
+        {
+          "heading": "Nội dung",
+          "paragraphs": [
+            "Anh Lê Văn Hoà, nhân viên toa số 5 tàu Thống Nhất chiều 2/2, cho biết: hành khách mặc áo sơ mi trắng (đã nhận diện qua ảnh là ông Châu Minh Khang) **xách túi du lịch màu xanh bằng một tay**, tự nhấc lên giá hành lý trên đầu, không nhờ ai.",
+            "Lúc 20:12 hành khách này đứng cuối toa, mở cửa, **một tay** ném túi ra ngoài."
+          ]
+        }
+      ],
+      "signers": [
+        {
+          "role": "Điều tra viên",
+          "name": "Thiếu tá Trần Ngọc Hân"
+        }
+      ]
     },
     {
       "id": "d19",
-      "stage": 5,
+      "stage": 3,
       "type": "report",
-      "title": "Bản tổng kết 15 năm điều tra của Cục Cảnh sát Quốc gia Nhật Bản",
-      "date": "Năm 2000 (Hết thời hiệu khởi tố)",
-      "content": "**TỔNG KẾT ĐẠI CHUYÊN ÁN GLICO MORINAGA**\n\n- Tổng số cảnh sát tham gia: 1.300.000 lượt cán bộ chiến sĩ.\n- Số nghi phạm bị điều tra: 125.000 người.\n- Số chứng cứ thu thập: 28.300 mẫu vật.\n- Kết quả: Đúng 0h00 ngày 13/02/2000, thời hiệu khởi tố vụ án chính thức hết hiệu lực theo luật pháp Nhật Bản mà không có bất kỳ ai bị truy tố ra tòa. Vụ án mãi mãi khép lại như một bí ẩn thế kỷ.\n\n- Số thư nặc danh nhóm gửi cảnh sát và báo chí trong 17 tháng: hơn 100 lá.\n- Áp phích phác họa 'người đàn ông mắt cáo' dán khắp vùng Kansai từ cuối năm 1984: không có người trình báo nào dẫn tới nghi phạm.\n\n**CÁC GIẢ THUYẾT CHƯA ĐƯỢC CHỨNG MINH**\n\n1. Băng đảng Yakuza (Yamaguchi-gumi, Ichiwa-kai) đang trong cuộc chiến giành địa bàn cùng thời điểm.\n2. Các nhóm cực đoan cánh tả hoặc cánh hữu.\n3. Giới đầu cơ chứng khoán trục lợi từ việc giá cổ phiếu lao dốc.\n4. Điệp viên nước ngoài muốn phá hoại kinh tế Nhật Bản."
+      "title": "Biên bản xác minh lời bà bán nước cạnh đường ray Dĩ An",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản xác minh",
+      "code": "20/XM",
+      "date": "Ngày 5/2/1999",
+      "sections": [
+        {
+          "heading": "Nội dung",
+          "paragraphs": [
+            "Bà Võ Thị Lài, bán nước ở đầu con đường đất song song đường ray, cách ga Dĩ An khoảng 2 km, cho biết:",
+            "Khoảng 19:50 tối 2/2, một **xe tải nhỏ thùng trắng, hông xe sơn chữ \"Kim Phượng\"** chạy vào đường đất rồi tắt đèn đậu. Một người đàn ông cắm cây đèn bão bên đường ray.",
+            "Lúc tàu chạy qua, có cái túi văng xuống. Người đó chạy ra lượm, quăng lên thùng xe, xe chạy về hướng Sài Gòn."
+          ]
+        }
+      ],
+      "signers": [
+        {
+          "role": "Điều tra viên",
+          "name": "Thiếu tá Trần Ngọc Hân"
+        }
+      ]
     },
     {
       "id": "d20",
+      "stage": 3,
+      "type": "report",
+      "title": "Sổ xe ra vào kho Kim Phượng ngày 2/2/1999 (trích)",
+      "header": [
+        "Công ty TNHH Bánh kẹo Kim Phượng"
+      ],
+      "heading": "Sổ xe ra vào kho",
+      "date": "Ngày 2/2/1999",
+      "sections": [
+        {
+          "heading": "Xe tải 51C-073.18 (tuyến 4)",
+          "paragraphs": [
+            "Ra 18:35. Người lái: **Phùng Văn Lực**. Ghi: \"giao hàng gấp quận 8\".",
+            "Vào 22:40. Đồng hồ cây số tăng **64 km**.",
+            "Không có phiếu giao hàng nào của xe này trong tối 2/2. Từ kho Bình Phú tới quận 8 và quay về khoảng 12 km."
+          ]
+        },
+        {
+          "heading": "Ghi chú",
+          "paragraphs": [
+            "Từ kho Bình Phú tới đoạn đường ray cách ga Dĩ An 2 km, đi và về khoảng 60 km."
+          ]
+        }
+      ],
+      "signature": "Thủ kho: Trương Thị Mai"
+    },
+    {
+      "id": "d21",
+      "stage": 3,
+      "type": "testimony",
+      "title": "Lời khai lần hai của Phùng Văn Lực",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "14 giờ 00 ngày 4/2/1999",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Phùng Văn Lực, tài xế giao hàng tuyến số 4"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Tối 2/2 anh ở đâu?"
+        },
+        {
+          "n": 2,
+          "speaker": "Phùng Văn Lực",
+          "text": "Em bị sốt, nằm ở nhà trọ quận 8 từ chiều tới sáng, không đi đâu hết."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Xe tải tuyến 4 tối đó ai lái?"
+        },
+        {
+          "n": 4,
+          "speaker": "Phùng Văn Lực",
+          "text": "Chiều em gửi xe ở kho rồi về. Ai lấy xe thì em không biết."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Anh có hay ra phía Dĩ An?"
+        },
+        {
+          "n": 6,
+          "speaker": "Phùng Văn Lực",
+          "text": "Em chạy nội thành, ra Dĩ An làm chi."
+        }
+      ],
+      "signature": "Người khai: Phùng Văn Lực"
+    },
+    {
+      "id": "d22",
+      "stage": 4,
+      "type": "testimony",
+      "title": "Lời khai của ông Ngô Văn Tài (tổng đại lý chợ Bình Tây)",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "09 giờ 00 ngày 6/2/1999",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Ngô Văn Tài, 52 tuổi, tổng đại lý bánh kẹo chợ Bình Tây, quận 6"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Ông đặt 3.000 thùng bánh Tết Phương Nam ngày 10/1. Ai báo trước cho ông chuyện bánh độc?"
+        },
+        {
+          "n": 2,
+          "speaker": "Ngô Văn Tài",
+          "text": "Không ai báo hết. Hợp đồng nguyên tắc với Phương Nam tôi ký từ 20/11 năm ngoái, chị Dung với tôi ngồi với nhau ba bận. Ngày 10/1 chỉ là đơn đặt theo lịch hợp đồng."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Vì sao năm nay ông chuyển sang lấy hàng Phương Nam?"
+        },
+        {
+          "n": 4,
+          "speaker": "Ngô Văn Tài",
+          "text": "Phương Nam chiết khấu cao hơn Kim Phượng hai phần trăm. Buôn bán thì vậy."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Ông có giấy tờ không?"
+        },
+        {
+          "n": 6,
+          "speaker": "Ngô Văn Tài",
+          "text": "Hợp đồng ngày 20/11/1998 đây, có chữ ký chị Dung, có mộc công ty."
+        }
+      ],
+      "signature": "Người khai: Ngô Văn Tài"
+    },
+    {
+      "id": "d23",
+      "stage": 4,
+      "type": "report",
+      "title": "Đối chiếu các điểm phát hiện bánh độc với tuyến giao hàng",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản đối chiếu",
+      "code": "24/ĐC",
+      "date": "Ngày 6/2/1999",
+      "sections": [
+        {
+          "heading": "1. Tuyến giao hàng",
+          "paragraphs": [
+            "Công ty Kim Phượng có 7 tuyến xe giao hàng. **Cả sáu điểm phát hiện bánh độc đều thuộc tuyến số 4**, do tài xế Phùng Văn Lực phụ trách. Không điểm nào thuộc tuyến khác."
+          ]
+        },
+        {
+          "heading": "2. Ngày 13/1",
+          "paragraphs": [
+            "Phiếu giao hàng cho thấy trưa 13/1 xe tuyến 4 giao bổ sung bánh quy bơ tới **cả sáu điểm**, chủ cửa hàng ký nhận. Các hộp độc được phát hiện từ chiều 13/1."
+          ]
+        },
+        {
+          "heading": "3. Nguồn hàng",
+          "paragraphs": [
+            "Sáu điểm này chỉ nhận bánh Kim Phượng từ xe công ty, không lấy qua đại lý."
+          ]
+        }
+      ],
+      "signers": [
+        {
+          "role": "Điều tra viên",
+          "name": "Thiếu tá Trần Ngọc Hân"
+        }
+      ]
+    },
+    {
+      "id": "d24",
+      "stage": 4,
+      "type": "testimony",
+      "title": "Lời khai của bà Nguyễn Thị Út (chủ tạp hoá Út Mai, quận 8)",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "14 giờ 00 ngày 6/2/1999",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Nguyễn Thị Út, 55 tuổi, chủ tạp hoá Út Mai, quận 8"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Trưa 13/1 ai giao bánh Kim Phượng cho bà?"
+        },
+        {
+          "n": 2,
+          "speaker": "Nguyễn Thị Út",
+          "text": "Cậu Lực lái xe Kim Phượng, như mọi tuần. Cậu tự xách thùng vô, tự xếp lên kệ."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Hôm đó có gì khác?"
+        },
+        {
+          "n": 4,
+          "speaker": "Nguyễn Thị Út",
+          "text": "Xếp xong cậu còn đứng sửa lại kệ bánh quy bơ một hồi lâu, tôi kêu vô uống nước cậu cũng không vô. Mọi bữa cậu đi liền."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Bánh quy bơ của bà còn lấy từ ai khác không?"
+        },
+        {
+          "n": 6,
+          "speaker": "Nguyễn Thị Út",
+          "text": "Không. Hàng Kim Phượng tôi chỉ nhận từ xe công ty."
+        }
+      ],
+      "signature": "Người khai: Nguyễn Thị Út"
+    },
+    {
+      "id": "d25",
+      "stage": 4,
+      "type": "report",
+      "title": "Biên bản xác minh nguồn kali xyanua tại tiệm mạ Kim Long (quận 5)",
+      "header": [
+        "Công an Thành phố Hồ Chí Minh",
+        "Phòng Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản xác minh",
+      "code": "26/XM",
+      "date": "Ngày 7/2/1999",
+      "sections": [
+        {
+          "heading": "1. Sổ bán hoá chất",
+          "paragraphs": [
+            "Ngày 4/1/1999: \"200 g kali xyanua. Người mua: **Lực**, mua giùm tiệm mạ người quen ở quận 8. 400.000 đồng.\""
+          ]
+        },
+        {
+          "heading": "2. Nhận diện",
+          "paragraphs": [
+            "Bà Lâm Ngọc Anh, chủ tiệm, nhận ra Phùng Văn Lực trong 6 ảnh: \"Cậu mặc áo đồng phục có chữ KP trên túi ngực.\""
+          ]
+        },
+        {
+          "heading": "3. Xác minh",
+          "paragraphs": [
+            "Ở quận 8 không có tiệm mạ nào nhờ Lực mua hoá chất."
+          ]
+        }
+      ],
+      "signers": [
+        {
+          "role": "Điều tra viên",
+          "name": "Thiếu tá Trần Ngọc Hân"
+        }
+      ]
+    },
+    {
+      "id": "d26",
+      "stage": 4,
+      "type": "report",
+      "title": "Báo cáo kiểm toán sơ bộ Công ty Kim Phượng",
+      "header": [
+        "Công ty Kiểm toán Sài Gòn"
+      ],
+      "heading": "Báo cáo sơ bộ",
+      "code": "08/KT",
+      "date": "Ngày 8 tháng 2 năm 1999",
+      "sections": [
+        {
+          "heading": "1. Lịch kiểm toán",
+          "paragraphs": [
+            "Theo thư ngày 28/12/1998 gửi phó giám đốc Châu Minh Khang, đợt kiểm toán năm 1998 bắt đầu ngày 22/2/1999."
+          ]
+        },
+        {
+          "heading": "2. Nhập khống",
+          "paragraphs": [
+            "Từ tháng 3 đến tháng 11/1998, công ty trả **1,8 tỷ đồng** cho \"Cơ sở Thành Đạt\" để mua bơ và bột mì. Cơ sở này không có thật. Mọi phiếu nhập do ông Khang duyệt."
+          ]
+        },
+        {
+          "heading": "3. Tiêu huỷ hàng thu hồi",
+          "paragraphs": [
+            "Biên bản tiêu huỷ ngày 18/1 do ông Khang đề nghị ghi 38.000 thùng. Thẻ kho trước khi thu hồi chỉ có 31.200 thùng. **6.800 thùng chưa từng tồn tại** đã được ghi là tiêu huỷ, khớp với số nguyên liệu nhập khống."
+          ]
+        }
+      ],
+      "signature": "Kiểm toán viên: Phan Thanh Tâm"
+    },
+    {
+      "id": "d27",
       "stage": 5,
-      "type": "note",
-      "title": "Bài học lịch sử về quy chuẩn đóng gói thực phẩm chống cạy mở",
-      "date": "Tài liệu bảo đảm an toàn tiêu dùng",
-      "content": "**DI SẢN SAU CƠN ÁC MỘNG**\n\nSau vụ án Quái vật 21 khuôn mặt, toàn bộ nền công nghiệp sản xuất bánh kẹo thế giới và Nhật Bản đã thay đổi hoàn toàn quy chuẩn đóng gói: Phát minh ra màng niêm phong xé rách một lần (Tamper-evident packaging), tem bảo đảm chống giả và camera an ninh phủ kín toàn bộ các kệ hàng siêu thị hiện đại."
+      "type": "evidence",
+      "title": "Biên bản khám xét nhà trọ của Phùng Văn Lực",
+      "code": "41/KX",
+      "image": "images/d27-may-chu.webp",
+      "imageCaption": "Máy chữ Olympia và túi du lịch màu xanh thu ở nhà trọ của Phùng Văn Lực.",
+      "paragraphs": [
+        "**1. Gầm giường.** Một **máy chữ cơ hiệu Olympia có dấu tiếng Việt**, bọc trong bao tải. Một túi du lịch vải màu xanh, bên trong là giấy báo cắt cỡ tờ tiền, lẫn đất đỏ và cỏ khô.",
+        "**2. Tủ quần áo.** 12 chỉ vàng nhẫn kèm hoá đơn tiệm vàng chợ Bình Tây ngày 5/2/1999.",
+        "Một tờ giấy ghi nợ \"bao lô\" 140 triệu, gạch chéo, ghi \"đã trả 5/2\"."
+      ]
+    },
+    {
+      "id": "d28",
+      "stage": 5,
+      "type": "evidence",
+      "title": "Biên bản khám xét nhà để xe của gia đình Châu Minh Khang",
+      "code": "42/KX",
+      "image": "images/d28-tien.webp",
+      "imageCaption": "Tiền thu giữ trong nhà để xe, còn băng niêm phong ngân hàng.",
+      "paragraphs": [
+        "**1. Thu giữ.** Sau dãy thùng sơn có 4 thùng giấy đựng **1.700.000.000 đồng, toàn tờ 50.000**, phần lớn còn nguyên **băng niêm phong ngân hàng ghi ngày 01/02/1999**.",
+        "**2. Đối chiếu.** Số sê-ri tờ đầu và tờ cuối của 340 thếp trùng bảng kê ngân hàng lưu khi chi tiền cho ông Khang ngày 1/2."
+      ]
+    },
+    {
+      "id": "d29",
+      "stage": 5,
+      "type": "report",
+      "title": "Kết luận giám định máy chữ Olympia",
+      "header": [
+        "Phân viện Khoa học hình sự tại TP Hồ Chí Minh",
+        "Bộ Công an"
+      ],
+      "heading": "Kết luận giám định",
+      "code": "102/GĐ",
+      "date": "Ngày 12 tháng 2 năm 1999",
+      "sections": [
+        {
+          "heading": "1. Đối chiếu chữ",
+          "paragraphs": [
+            "Máy chữ thu ở nhà trọ Phùng Văn Lực có phím \"ư\" gãy nửa móc. Đây là máy đã đánh hai lá thư \"Mặt Nạ\" và sáu mẩu giấy cảnh báo."
+          ]
+        },
+        {
+          "heading": "2. Nguồn gốc",
+          "paragraphs": [
+            "Số máy trùng với máy chữ phòng kế toán Kim Phượng được thanh lý ngày 15/12/1998. Biên bản thanh lý do ông **Châu Minh Khang** ký, ghi \"bán phế liệu\", không có tên người mua."
+          ]
+        },
+        {
+          "heading": "3. Dấu vân tay",
+          "paragraphs": [
+            "Vân tay của Phùng Văn Lực trên nhiều phím chữ. Vân tay của **Châu Minh Khang** ở mặt trong nắp hộp ruy-băng."
+          ]
+        }
+      ],
+      "signature": "Giám định viên: Thượng tá Võ Thành Nhân"
     }
   ],
   "questions": [
     {
       "id": "q1",
       "stage": 1,
-      "type": "evidence",
-      "title": "Chất kịch độc trong hộp kẹo và bức thư máy đánh chữ sứt mẻ",
-      "intro": "Bóng ma bí ẩn 'Quái vật 21 khuôn mặt' reo rắc kinh hoàng lên toàn nước Nhật năm 1984. Hãy xác định độc chất và phương thức khiêu khích truyền thông.",
-      "prompt": "Ghim 2 tài liệu chứng minh chất độc kali xyanua liều lượng gây chết người trong các hộp kẹo trẻ em và bức thư khiêu khích cảnh sát đánh máy có khuyết tật cơ học đặc thù.",
-      "need": 2,
+      "type": "choice",
+      "title": "Kẻ đầu độc muốn gì?",
+      "prompt": "Theo hồ sơ đang mở, nhận định nào về mục đích của \"Mặt Nạ\" đứng vững?",
+      "options": [
+        "Mặt Nạ là kẻ thù hằn muốn giết thật nhiều người tiêu dùng; giấy cảnh báo chỉ là trò khoe khoang, rơi mất ở hộp thứ bảy là do cố ý.",
+        "Mặt Nạ muốn tống tiền công ty: bánh có giấy báo trước để gây hoảng loạn mà chưa giết ai, rồi đòi hai tỷ đồng tiền mặt.",
+        "Mặt Nạ là người của hãng đối thủ chỉ muốn đẩy Kim Phượng khỏi thị trường Tết, chuyện đòi tiền trong thư chỉ để đánh lạc hướng công an."
+      ],
       "answer": [
-        "d03",
-        "d05"
+        1
       ],
+      "nudges": {
+        "0": {
+          "message": "Thư nói gì về việc dán giấy? Thư đòi gì?"
+        },
+        "2": {
+          "message": "Ở vòng này chưa có tài liệu nào nối Mặt Nạ với hãng đối thủ. Thư đòi cụ thể điều gì?"
+        }
+      },
       "hints": [
-        "Báo cáo hóa nghiệm độc chất của Viện Khoa học Hình sự Osaka phát hiện Kali Xyanua tinh khiết 98% nồng độ 80mg/viên.",
-        "Ảnh chụp bức thư nặc danh đánh máy bằng máy cơ có ký tự chữ 'ka' bị mẻ khuyết độc nhất gửi tòa soạn báo Mainichi."
+        "Đọc lá thư thứ nhất và biên bản thu giữ.",
+        "Vì sao có giấy cảnh báo? Thư đòi gì?",
+        "d04: \"có dán giấy báo trước, vì chúng tôi chưa muốn ai chết\"; đòi hai tỷ toàn tờ năm mươi nghìn. d02: sáu trong bảy hộp có giấy."
       ],
+      "solved": "Đây là một vụ tống tiền. Câu hỏi tiếp theo: kẻ viết thư biết những gì?",
       "explanation": [
-        "Tài liệu d03 xác nhận chất độc là Kali Xyanua cực độc có thể giết chết người lớn trong vài phút.",
-        "Tài liệu d05 chụp bức thư đánh máy gửi truyền thông mang con dấu đỏ 'Kaijin 21 Mensō'."
+        {
+          "title": "Giấy cảnh báo",
+          "body": [
+            "d02: sáu trong bảy hộp có giấy \"CÓ ĐỘC. ĂN LÀ CHẾT\". d04: \"chúng tôi chưa muốn ai chết\"."
+          ]
+        },
+        {
+          "title": "Đòi tiền",
+          "body": [
+            "d04: hai tỷ đồng, toàn tờ năm mươi nghìn."
+          ]
+        },
+        {
+          "title": "Hộp thứ bảy",
+          "body": [
+            "d01, d02: một hộp không có giấy, bé Thảo phải cấp cứu."
+          ]
+        }
       ]
     },
     {
       "id": "q2",
-      "stage": 2,
-      "type": "line",
-      "title": "Thiệt hại tài chính và cổ phiếu lao dốc",
-      "intro": "Các tập đoàn bánh kẹo hàng đầu Nhật Bản đứng trước bờ vực phá sản vì làn sóng khủng bố độc dược.",
-      "prompt": "Trong biên bản làm việc với lãnh đạo các tập đoàn bánh kẹo, hãy chỉ ra dòng lời khai mô tả thiệt hại tài chính tàn khốc khiến cổ phiếu trên sàn giao dịch Tokyo lao dốc gần 50% chỉ trong hai tuần?",
+      "stage": 1,
+      "type": "evidence",
+      "need": 2,
+      "title": "Lô KP-1228",
+      "prompt": "Ghim 2 tài liệu cho thấy người viết thư có nguồn tin từ bên trong Công ty Kim Phượng.",
       "answer": [
-        "d06:004"
+        "d04",
+        "d05"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d02"
+          ],
+          "near": true,
+          "message": "Biên bản cho biết hộp in gì. Ai nói mã lô chỉ có ở đâu?"
+        },
+        {
+          "any": [
+            "d06"
+          ],
+          "near": true,
+          "message": "Anh Khang nói phiếu xuất ai cũng thấy. Hãy tìm lời của người nắm rõ chuyện in mã lô."
+        }
       ],
       "hints": [
-        "Rà soát lời khai của Giám đốc điều hành tập đoàn Morinaga.",
-        "Tìm câu mô tả giá cổ phiếu sụt giảm nghiêm trọng và hàng triệu hộp bánh kẹo bị thu hồi."
+        "Một lá thư, một lời khai.",
+        "Thư nhắc tới con số nào? Con số ấy in ở đâu?",
+        "d04: \"Bánh quy bơ lô KP-1228\". d05 dòng 4: mã lô chỉ in trên thùng carton trong kho và phiếu xuất kho nội bộ, hộp bán ngoài chợ chỉ in ngày sản xuất."
       ],
+      "solved": "Kẻ viết thư biết mã lô nội bộ. Hắn có người, hoặc chính là người, ở trong Kim Phượng.",
       "explanation": [
-        "Tại d06 dòng 004, Giám đốc điều hành Morinaga mô tả: 'Giá cổ phiếu của chúng tôi trên sàn giao dịch Tokyo đã tụt dốc gần 50% chỉ trong hai tuần, thiệt hại tài chính và chi phí thu hồi sản phẩm lên tới hàng chục tỷ Yên, công ty đứng trước nguy cơ phá sản'."
+        {
+          "title": "Lá thư",
+          "body": [
+            "d04: gọi đúng \"lô KP-1228\"."
+          ]
+        },
+        {
+          "title": "Mã lô",
+          "body": [
+            "d05 dòng 4: chỉ in trên thùng trong kho và phiếu xuất kho nội bộ."
+          ]
+        },
+        {
+          "title": "Vậy",
+          "body": [
+            "Người mua bánh ngoài chợ không thể biết mã lô."
+          ]
+        }
       ]
     },
     {
       "id": "q3",
-      "stage": 3,
+      "stage": 2,
       "type": "evidence",
-      "title": "Vết sứt máy Panwriter, keo dán PUR-82 và danh sách nghi vấn",
-      "intro": "Cảnh sát Quốc gia Nhật Bản lần theo các dấu vết kỹ thuật độc nhất của kẻ chủ mưu.",
-      "prompt": "Ghim 3 tài liệu liên kết bức thư khiêu khích ban đầu (Vòng 1) với báo cáo giám định vi thể vết mẻ phím chữ 'ka' trên máy đánh chữ Panwriter (Vòng 3) và ảnh chụp vi thể keo nhiệt công nghiệp PUR-82 dán lại đáy hộp kẹo (Vòng 3).",
-      "need": 3,
+      "need": 2,
+      "title": "Máy hàn số 3",
+      "prompt": "Ghim 2 tài liệu cho thấy túi bánh được hàn lại ngay trong xưởng Kim Phượng, trong khoảng từ 31/12 đến 12/1.",
       "answer": [
-        "d05",
-        "d10",
-        "d11"
+        "d09",
+        "d10"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d03"
+          ],
+          "near": true,
+          "message": "Kết quả này chỉ nói túi được hàn lại. Cần biết bằng máy nào, vào lúc nào."
+        },
+        {
+          "any": [
+            "d11"
+          ],
+          "near": true,
+          "message": "Sổ bảo vệ cho biết ai ra vào. Trước hết cần chứng minh việc hàn diễn ra trong xưởng."
+        }
       ],
       "hints": [
-        "Ảnh bức thư khiêu khích cảnh sát đánh máy bằng máy cơ học (ở Vòng 1).",
-        "Báo cáo giám định vết mẻ 0.3mm trên phím chữ 'ka' của chiếc máy đánh chữ Panwriter đời 1978.",
-        "Ảnh chụp vi thể mép dán keo nhiệt polyurethane PUR-82 dính sợi len xám chứng minh hộp kẹo bị cạy đáy tẩm độc rồi dán lại tinh vi."
+        "Một kết luận giám định, một sổ bảo trì.",
+        "Khía 0,8 mm khớp máy nào? Máy ấy được dùng lúc nào dù đã dán niêm?",
+        "d09: khía 0,8 mm mỗi 42 mm chỉ khớp máy số 3. d10: máy số 3 dán niêm từ 31/12, đến 12/1 bộ đếm tăng 14 chu kỳ, niêm rách góc."
       ],
+      "solved": "Ai đó đã bóc niêm, dùng máy hàn số 3 trong xưởng Kim Phượng sau ngày 31/12.",
       "explanation": [
-        "Tài liệu d05 là vật chứng bức thư tống tiền ban đầu.",
-        "Tài liệu d10 khẳng định toàn bộ các bức thư gửi cảnh sát đều được gõ ra từ đúng một chiếc máy đánh chữ Panwriter có phím 'ka' bị sứt mẻ độc nhất vô nhị.",
-        "Tài liệu d11 chứng minh kẻ chủ mưu sở hữu súng bắn keo nhiệt công nghiệp PUR-82 dùng trong ngành đóng gói bao bì ở khu vực cảng Kobe."
+        {
+          "title": "Khía hàn",
+          "body": [
+            "d09: khía 0,8 mm lặp mỗi 42 mm, chỉ máy số 3 để lại."
+          ]
+        },
+        {
+          "title": "Bộ đếm",
+          "body": [
+            "d10: 31/12 dán niêm ở 418.230; 12/1 là 418.244, tăng 14, niêm rách một góc."
+          ]
+        },
+        {
+          "title": "Mười bốn",
+          "body": [
+            "Bảy túi, mỗi túi cắt mép rồi hàn lại."
+          ]
+        }
       ]
     },
     {
       "id": "q4",
-      "stage": 4,
-      "type": "evidence",
-      "title": "Quang phổ âm thanh cassette, phục kích Shinkansen và cổ phiếu bán khống",
-      "intro": "Các cuộc giao tiền chuộc diễn ra nghẹt thở dọc tuyến đường sắt cao tốc Shinkansen.",
-      "prompt": "Ghim 3 tài liệu liên kết bản phân tích quang phổ giọng đọc trẻ con trong băng cassette (Vòng 3) với báo cáo phục kích bắt hụt Người đàn ông mắt cáo tại ga Kyoto (Vòng 4) và biểu đồ thao túng bán khống cổ phiếu thu lợi hơn 1,2 tỷ Yên (Vòng 4).",
-      "need": 3,
+      "stage": 2,
+      "type": "choice",
+      "multiple": true,
+      "cards": [
+        "khang",
+        "luc",
+        "bao",
+        "dung"
+      ],
+      "title": "Ai ở trong xưởng ngoài giờ?",
+      "prompt": "Chọn **tất cả** những người hồ sơ cho thấy đã ở trong khu xưởng, kho Kim Phượng ngoài giờ làm việc trong khoảng 31/12 đến 12/1.",
+      "options": [
+        "Châu Minh Khang",
+        "Phùng Văn Lực",
+        "Lâm Quốc Bảo",
+        "Trịnh Mỹ Dung"
+      ],
       "answer": [
-        "d13",
-        "d14",
-        "d15"
+        0,
+        1
       ],
+      "nudges": {
+        "2": {
+          "message": "Anh Bảo có vào công ty, nhưng ban ngày, có bảo vệ đi kèm, không vào xưởng (d11)."
+        },
+        "3": {
+          "message": "Có tài liệu nào cho thấy bà Dung vào công ty Kim Phượng không?"
+        }
+      },
       "hints": [
-        "Phân tích quang phổ âm thanh băng cassette ghi âm giọng đọc của một bé gái chỉ dẫn địa điểm ném tiền trên tàu (ở Vòng 3).",
-        "Báo cáo cuộc phục kích bắt hụt Người đàn ông mắt cáo ngồi ghế 14B toa số 7 tàu Shinkansen Hikari biến mất tại ga Kyoto.",
-        "Biểu đồ tài chính của Ủy ban Giám sát Chứng khoán vạch trần các đợt bán khống gom đáy cổ phiếu thu lợi hơn 1,2 tỷ Yên."
+        "Đọc sổ bảo vệ.",
+        "Tối nào có người ở lại? Kho và xưởng đóng gói có thông nhau không?",
+        "d11: tối 8/1 có Lực (20:30–23:50, ở kho) và Khang (21:10–23:40, tự mở xưởng đóng gói); kho và xưởng thông nhau qua cửa nội bộ."
       ],
+      "solved": "Đêm 8/1, chỉ có anh Khang và anh Lực ở trong công ty.",
       "explanation": [
-        "Tài liệu d13 cho thấy hung thủ dùng giọng trẻ con để tránh bị máy nhận diện giọng nói phân tích.",
-        "Tài liệu d14 ghi lại hình ảnh nhân dạng đối tượng then chốt 'Người đàn ông mắt cáo' trong chiến dịch phục kích.",
-        "Tài liệu d15 vạch trần bản chất thật sự: Các vụ tẩm độc kẹo chỉ là đòn hỏa mù nhằm làm sụp đổ giá cổ phiếu trên sàn TSE để các tài khoản ngầm kiếm lời khổng lồ từ nghiệp vụ bán khống."
+        {
+          "title": "Đêm 8/1",
+          "body": [
+            "d11: Lực 20:30–23:50 ở kho; Khang 21:10–23:40 tự mở xưởng đóng gói."
+          ]
+        },
+        {
+          "title": "Cửa nội bộ",
+          "body": [
+            "d11: kho và xưởng đóng gói thông nhau. Chìa khoá xưởng do phó giám đốc giữ."
+          ]
+        },
+        {
+          "title": "Anh Bảo",
+          "body": [
+            "d11: 5/1 ban ngày, có bảo vệ đi kèm, không vào xưởng."
+          ]
+        }
       ]
     },
     {
       "id": "q5",
-      "stage": 5,
-      "type": "evidence",
-      "title": "Bức thư đình chiến lịch sử và bài học quy chuẩn bao bì",
-      "intro": "Sau 17 tháng gieo rắc ác mộng, Quái vật 21 khuôn mặt gửi bức thư cuối cùng chấn động lịch sử tư pháp.",
-      "prompt": "Ghim 2 tài liệu lưu trữ bức thư đình chiến ngày 12/08/1985 tuyên bố chấm dứt chiến dịch tống tiền và tài liệu đúc kết bài học lịch sử về quy chuẩn bao bì đóng gói chống cạy mở.",
-      "need": 2,
+      "stage": 2,
+      "type": "line",
+      "title": "Tối nào cũng về ăn cơm",
+      "prompt": "Chỉ ra dòng khai bị sổ bảo vệ bác bỏ.",
       "answer": [
-        "d18",
-        "d20"
+        "d06:006"
       ],
+      "nudges": {
+        "d07:006": {
+          "near": true,
+          "message": "Anh Bảo cũng nói sai chuyện quay lại công ty, nhưng đó là ban ngày. Tìm câu khai về buổi tối."
+        },
+        "d12:004": {
+          "message": "Lực có mặt ở kho đúng như anh khai. Tìm câu khai bị sổ bác thẳng."
+        }
+      },
       "hints": [
-        "Bản scan bức thư đình chiến của Quái vật 21 khuôn mặt gửi lời chia buồn trước cái chết của Cảnh sát trưởng Yamamoto và tuyên bố buông tha các hãng bánh kẹo.",
-        "Ghi chép bài học lịch sử về việc thay đổi toàn bộ quy chuẩn bao bì niêm phong chống cạy mở (Tamper-evident) của ngành thực phẩm toàn cầu."
+        "Ai trong sổ bảo vệ đã nói mình không ở lại buổi tối?",
+        "Đọc lại lời khai của phó giám đốc.",
+        "d06 dòng 6: từ 31/12 không ở lại xưởng buổi tối lần nào. d11: tối 8/1 Khang ở xưởng 21:10–23:40, ghi \"kiểm kê\"."
       ],
+      "solved": "Anh Khang giấu việc mình ở xưởng đóng gói tối 8/1.",
       "explanation": [
-        "Tài liệu d18 là bức thư chia tay lịch sử ngày 12/08/1985 chấm dứt hoàn toàn vụ án Glico Morinaga.",
-        "Tài liệu d20 tổng kết tác động làm thay đổi vĩnh viễn ngành công nghiệp thực phẩm thế giới sang bao bì niêm phong khóa nhiệt không thể can thiệp."
+        {
+          "title": "Câu khai",
+          "body": [
+            "d06 dòng 6: không ở lại xưởng buổi tối lần nào từ 31/12."
+          ]
+        },
+        {
+          "title": "Bị bác",
+          "body": [
+            "d11: 8/1 từ 21:10 đến 23:40, tự mở cửa xưởng đóng gói."
+          ]
+        },
+        {
+          "title": "Cùng lúc",
+          "body": [
+            "d11: Lực ở kho 20:30–23:50."
+          ]
+        }
       ]
     },
     {
       "id": "q6",
+      "stage": 3,
+      "type": "evidence",
+      "need": 2,
+      "title": "Bốn mươi hai ký",
+      "prompt": "Ghim 2 tài liệu cho thấy chiếc túi ném khỏi tàu không thể chứa hai tỷ đồng.",
+      "answer": [
+        "d17",
+        "d18"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d15"
+          ],
+          "near": true,
+          "message": "Biên bản phục kích tả chiếc túi. Cần biết hai tỷ nặng bao nhiêu và người mang túi xách nó thế nào."
+        },
+        {
+          "any": [
+            "d14"
+          ],
+          "near": true,
+          "message": "Thư đòi toàn tờ năm mươi nghìn. Ngân hàng nói số tiền ấy nặng bao nhiêu?"
+        }
+      ],
+      "hints": [
+        "Một giấy của ngân hàng, một lời nhân viên toa.",
+        "Hai tỷ tờ 50.000 nặng bao nhiêu? Anh Khang xách túi thế nào?",
+        "d17: 40.000 tờ, khoảng 42 kg, hai bảo vệ khiêng. d18: Khang xách túi một tay, tự nhấc lên giá trên đầu, một tay ném xuống."
+      ],
+      "solved": "Trong túi không có hai tỷ. Tiền chưa bao giờ rời Sài Gòn.",
+      "explanation": [
+        {
+          "title": "Trọng lượng",
+          "body": [
+            "d17: 40.000 tờ 50.000, khoảng 42 kg, hai bảo vệ khiêng ra xe."
+          ]
+        },
+        {
+          "title": "Chiếc túi",
+          "body": [
+            "d18: một tay xách, một tay nhấc lên giá trên đầu, một tay ném."
+          ]
+        },
+        {
+          "title": "Không đánh dấu",
+          "body": [
+            "d15, d16: chính anh Khang không cho công an đánh dấu tiền."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "stage": 3,
+      "type": "line",
+      "title": "Túi du lịch màu xanh",
+      "prompt": "Chỉ ra dòng khai bị giấy của ngân hàng và lời nhân viên toa cùng bác bỏ.",
+      "answer": [
+        "d16:002"
+      ],
+      "nudges": {
+        "d16:004": {
+          "near": true,
+          "message": "Việc không đánh dấu tiền rất đáng ngờ, nhưng chưa bị bác thẳng. Tìm câu về những gì có trong túi."
+        }
+      },
+      "hints": [
+        "Anh Khang nói gì về chiếc túi?",
+        "Hai tỷ nặng bao nhiêu? Anh xách thế nào?",
+        "d16 dòng 2: tự tay xếp đủ hai tỷ vào túi du lịch. d17: 42 kg. d18: xách một tay."
+      ],
+      "solved": "Anh Khang nói dối về những gì có trong túi.",
+      "explanation": [
+        {
+          "title": "Câu khai",
+          "body": [
+            "d16 dòng 2: tự tay xếp đủ hai tỷ vào túi, không ai đụng vào."
+          ]
+        },
+        {
+          "title": "Bị bác",
+          "body": [
+            "d17: hai tỷ nặng khoảng 42 kg. d18: túi xách một tay."
+          ]
+        },
+        {
+          "title": "Còn lại",
+          "body": [
+            "Vậy ai đứng chờ dưới đường ray để lượm chiếc túi?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "stage": 3,
+      "type": "line",
+      "title": "Sáu mươi tư cây số",
+      "prompt": "Chỉ ra dòng khai bị sổ xe và lời bà bán nước bác bỏ.",
+      "answer": [
+        "d21:002"
+      ],
+      "nudges": {
+        "d21:004": {
+          "near": true,
+          "message": "Sổ xe ghi chính tên anh lái xe. Nhưng hãy chỉ câu anh nói mình ở đâu tối 2/2."
+        }
+      },
+      "hints": [
+        "Sổ xe ghi ai lái xe tuyến 4 tối 2/2?",
+        "Người đó khai tối 2/2 ở đâu?",
+        "d21 dòng 2: tối 2/2 sốt, ở nhà trọ. d20: Lực lái xe 51C-073.18 ra 18:35, vào 22:40, chạy 64 km, không phiếu giao hàng. d19: xe tải trắng chữ \"Kim Phượng\" chờ ở đường ray Dĩ An."
+      ],
+      "solved": "Tối 2/2 Lực lái xe tuyến 4 tới đường ray Dĩ An, cắm đèn bão và lượm chiếc túi.",
+      "explanation": [
+        {
+          "title": "Câu khai",
+          "body": [
+            "d21 dòng 2: tối 2/2 bị sốt, nằm ở nhà trọ quận 8."
+          ]
+        },
+        {
+          "title": "Sổ xe",
+          "body": [
+            "d20: ra 18:35, vào 22:40, 64 km, không có phiếu giao hàng. Đi về Dĩ An khoảng 60 km."
+          ]
+        },
+        {
+          "title": "Bà Lài",
+          "body": [
+            "d19: xe tải thùng trắng chữ \"Kim Phượng\", người cắm đèn bão, lượm túi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "stage": 4,
+      "type": "line",
+      "title": "Ba ngày trước",
+      "prompt": "Chỉ ra dòng khai bị lời ông tổng đại lý bác bỏ.",
+      "answer": [
+        "d13:004"
+      ],
+      "nudges": {
+        "d13:006": {
+          "near": true,
+          "message": "Câu này chỉ là \"không nhớ\". Tìm câu bà Dung nói về lúc quen ông Tài."
+        }
+      },
+      "hints": [
+        "Ông Tài nói gì về hợp đồng với Phương Nam?",
+        "Bà Dung nói gặp ông Tài từ khi nào?",
+        "d13 dòng 4: chỉ gặp ông Tài sau khi báo đăng tin. d22 dòng 2: hợp đồng ký từ 20/11/1998, ngồi với nhau ba bận."
+      ],
+      "solved": "Bà Dung nói dối vì sợ bị nghi biết trước. Nhưng đơn hàng ngày 10/1 đã nằm trong hợp đồng từ tháng 11.",
+      "explanation": [
+        {
+          "title": "Câu khai",
+          "body": [
+            "d13 dòng 4: chỉ gặp ông Tài sau khi báo đăng tin bánh độc."
+          ]
+        },
+        {
+          "title": "Bị bác",
+          "body": [
+            "d22: hợp đồng nguyên tắc ký 20/11/1998, ba lần gặp."
+          ]
+        },
+        {
+          "title": "Ngày 10/1",
+          "body": [
+            "d22: chỉ là đơn đặt theo lịch hợp đồng, chiết khấu cao hơn 2%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "stage": 4,
+      "type": "evidence",
+      "need": 2,
+      "title": "Người tự xếp kệ",
+      "prompt": "Ghim 2 tài liệu cho thấy ai đã đặt các hộp bánh tẩm độc lên kệ.",
+      "answer": [
+        "d23",
+        "d24"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d08"
+          ],
+          "near": true,
+          "message": "Sơ đồ cho biết các điểm ở đâu. Cần biết chúng thuộc tuyến xe nào và hôm ấy ai xếp hàng."
+        },
+        {
+          "any": [
+            "d25"
+          ],
+          "near": true,
+          "message": "Tiệm mạ cho biết ai mua chất độc. Câu hỏi này hỏi ai đặt hộp lên kệ."
+        }
+      ],
+      "hints": [
+        "Một biên bản đối chiếu, một lời khai chủ tiệm.",
+        "Sáu điểm thuộc tuyến xe nào? Trưa 13/1 ai giao hàng, ai xếp kệ?",
+        "d23: cả sáu điểm thuộc tuyến 4 của Lực; trưa 13/1 xe tuyến 4 giao bổ sung tới cả sáu điểm. d24: Lực tự xếp kệ, đứng sửa kệ bánh quy bơ rất lâu."
+      ],
+      "solved": "Lực mang bánh độc ra kệ trong chuyến giao hàng trưa 13/1.",
+      "explanation": [
+        {
+          "title": "Tuyến 4",
+          "body": [
+            "d23: cả sáu điểm thuộc tuyến 4, không điểm nào thuộc tuyến khác."
+          ]
+        },
+        {
+          "title": "Ngày 13/1",
+          "body": [
+            "d23: trưa 13/1 xe tuyến 4 giao bổ sung tới cả sáu điểm."
+          ]
+        },
+        {
+          "title": "Tạp hoá Út Mai",
+          "body": [
+            "d24: Lực tự xếp kệ, đứng sửa kệ bánh quy bơ rất lâu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "stage": 4,
+      "type": "choice",
+      "title": "Vì sao tống tiền chính công ty mình?",
+      "prompt": "Theo hồ sơ đang mở, vì sao phó giám đốc Kim Phượng lại dựng nên \"Mặt Nạ\"?",
+      "options": [
+        "Anh Khang muốn ép mẹ vợ giao lại ghế giám đốc: một vụ bê bối đầu độc sẽ khiến bà Phượng mất uy tín trước hội đồng thành viên, còn anh thì nổi lên như người xử lý khủng hoảng.",
+        "Anh Khang đã rút 1,8 tỷ qua một nhà cung cấp ma và sắp bị kiểm toán: vụ thu hồi cho phép ghi tiêu huỷ cả hàng chưa từng có, còn khoản \"tiền chuộc\" hai tỷ chui vào túi anh.",
+        "Anh Khang được hãng Phương Nam mua chuộc để phá mùa Tết của Kim Phượng: Phương Nam hứa trả anh một khoản lớn khi chiếm được thị phần, còn hai tỷ chỉ là tiền công thêm."
+      ],
+      "answer": [
+        1
+      ],
+      "nudges": {
+        "0": {
+          "message": "Hồ sơ có nói gì về ghế giám đốc không? Kiểm toán viên phát hiện điều gì?"
+        },
+        "2": {
+          "message": "Đơn hàng Phương Nam đã có từ tháng 11 (d22). Báo cáo kiểm toán nói gì về anh Khang?"
+        }
+      },
+      "hints": [
+        "Đọc báo cáo kiểm toán.",
+        "Ai duyệt phiếu nhập cho \"Cơ sở Thành Đạt\"? Biên bản tiêu huỷ ghi bao nhiêu thùng?",
+        "d26: 1,8 tỷ trả cho nhà cung cấp không có thật, phiếu do Khang duyệt; kiểm toán bắt đầu 22/2; tiêu huỷ ghi 38.000 thùng trong khi kho chỉ có 31.200."
+      ],
+      "solved": "Vụ đầu độc là để che một lỗ hổng 1,8 tỷ trước ngày kiểm toán, và để lấy thêm hai tỷ của công ty.",
+      "explanation": [
+        {
+          "title": "Lỗ hổng",
+          "body": [
+            "d26: 1,8 tỷ trả cho \"Cơ sở Thành Đạt\" không có thật, phiếu do Khang duyệt."
+          ]
+        },
+        {
+          "title": "Hạn chót",
+          "body": [
+            "d26: thư ngày 28/12 báo kiểm toán bắt đầu 22/2."
+          ]
+        },
+        {
+          "title": "Tiêu huỷ",
+          "body": [
+            "d26: 6.800 thùng chưa từng tồn tại được ghi là đã tiêu huỷ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q-accuse",
       "stage": 5,
       "type": "choice",
-      "title": "Bản kết luận điều tra toàn diện kỳ án Quái vật 21 khuôn mặt",
-      "intro": "Vụ án thế kỷ không lời giải của Cảnh sát Nhật Bản đã để lại những bài học sâu sắc về tội phạm kinh tế công nghệ cao.",
-      "prompt": "Dựa vào toàn bộ tài liệu hồ sơ, động cơ cốt lõi thực sự của tổ chức Quái vật 21 khuôn mặt đằng sau các vụ đầu độc bánh kẹo là gì?",
+      "multiple": true,
+      "cards": [
+        "khang",
+        "luc",
+        "bao",
+        "dung"
+      ],
+      "title": "Chỉ mặt \"Mặt Nạ\"",
+      "prompt": "\"Mặt Nạ\" không phải một người. Chọn **đúng hai** người đã cùng chuẩn bị và thực hiện vụ đầu độc, tống tiền.",
       "options": [
-        "Khủng bố tâm lý và thao túng thị trường tài chính: Lợi dụng sự hoảng loạn của công chúng để đánh sập giá cổ phiếu các tập đoàn bánh kẹo khổng lồ trên Sàn giao dịch chứng khoán Tokyo (TSE), từ đó các tài khoản ngầm cấu kết với thế lực Yakuza thực hiện các lệnh bán khống gom đáy thu lợi nhuận bất chính hơn 1,2 tỷ Yên.",
-        "Một cựu nhân viên bị sa thải khỏi tập đoàn Glico nuôi mối thù hận cá nhân nên đã tẩm độc kẹo để trả thù ban giám đốc và phá hoại thương hiệu.",
-        "Một tổ chức tội phạm quốc tế muốn tống tiền 1 tỷ Yên tiền mặt của chính phủ Nhật Bản để tài trợ cho các hoạt động chính trị cực đoan.",
-        "Một nhóm thanh thiếu niên cuồng tín truyện trinh thám bắt chước nhân vật Quái vật 21 mặt của nhà văn Edogawa Ranpo để trêu ngươi cảnh sát mà không vì mục đích tiền bạc."
+        "Châu Minh Khang",
+        "Phùng Văn Lực",
+        "Lâm Quốc Bảo",
+        "Trịnh Mỹ Dung"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "nudges": {
+        "2": {
+          "message": "Anh Bảo không vào xưởng sau tháng 9 (d11); thư của anh đánh trên máy chữ khác (d09)."
+        },
+        "3": {
+          "message": "Đơn hàng của bà Dung có từ tháng 11 (d22). Không tài liệu nào đặt bà ở xưởng, kho hay Dĩ An."
+        }
+      },
+      "hints": [
+        "Một người có chìa khoá xưởng, ký thanh lý máy chữ và cầm chiếc túi. Một người mua chất độc, xếp kệ và lượm túi.",
+        "Vân tay trên máy chữ là của ai?",
+        "Khang: tối 8/1 ở xưởng (d11), túi nhẹ (d17, d18), 1,7 tỷ trong nhà để xe (d28), vân tay trên hộp ruy-băng (d29). Lực: mua xyanua (d25), xếp kệ (d23, d24), lượm túi (d19, d20), máy chữ và túi xanh ở nhà trọ (d27)."
+      ],
+      "solved": "Châu Minh Khang và Phùng Văn Lực.",
+      "explanation": [
+        {
+          "title": "Khang",
+          "body": [
+            "Tối 8/1 tự mở xưởng đóng gói (d11); ném chiếc túi nhẹ (d17, d18); giữ 1,7 tỷ còn băng ngân hàng (d28); ký thanh lý máy chữ, vân tay trên hộp ruy-băng (d29)."
+          ]
+        },
+        {
+          "title": "Lực",
+          "body": [
+            "Mua 200 g kali xyanua (d25); đặt bánh lên kệ tuyến 4 (d23, d24); lượm túi ở Dĩ An (d19, d20); máy chữ, túi xanh ở nhà trọ (d27)."
+          ]
+        },
+        {
+          "title": "Vì sao",
+          "body": [
+            "Khang lấp lỗ 1,8 tỷ trước kiểm toán (d26); Lực trả nợ 140 triệu (d27)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "stage": 5,
+      "type": "choice",
+      "title": "Kết luận điều tra",
+      "prompt": "Chọn bản kết luận đúng với hồ sơ ở mọi chi tiết: ai, bằng cách nào, và vì sao.",
+      "options": [
+        "Khang rút 1,8 tỷ qua nhà cung cấp ma, sợ kiểm toán ngày 22/2. Anh lấy máy chữ thanh lý, cùng Lực dựng \"Mặt Nạ\": Lực mua kali xyanua; đêm 8/1 hai người rắc độc, hàn lại túi bằng máy số 3; trưa 13/1 Lực đặt bánh lên kệ tuyến 4. Ngày giao tiền, Khang ném túi giấy báo; Lực lượm ở Dĩ An để không ai thấy túi rỗng, còn 1,7 tỷ nằm trong nhà để xe của Khang.",
+        "Bảo bị đuổi việc oan nên căm Kim Phượng, dùng kiến thức kiểm nghiệm để pha kali xyanua, nhờ người quen trong xưởng hàn lại túi bằng máy số 3. Anh đánh thư trên máy chữ cũ của mình và thuê tài xế Lực lượm túi tiền ở Dĩ An; Khang chỉ nói dối chuyện tối 8/1 để giấu việc kiểm kê sai sót.",
+        "Bà Dung cài người vào xưởng Kim Phượng để rắc độc và viết thư nhằm phá mùa Tết của đối thủ, đồng thời báo trước cho ông Tài đặt hàng Phương Nam. Lực bị mua chuộc chỉ để lượm túi tiền; còn Khang thì tin lời thư, mang đủ hai tỷ ra tàu và bị cướp trắng.",
+        "Lực nợ lô đề 140 triệu nên tự mình nghĩ ra \"Mặt Nạ\": lấy trộm máy chữ thanh lý, mua kali xyanua, lẻn vào xưởng rắc độc và đặt bánh lên kệ tuyến 4, rồi lượm được hai tỷ ở Dĩ An. Khang không biết gì, chỉ nói dối chuyện tối 8/1 vì ở lại xưởng với người tình."
       ],
       "answer": [
         0
       ],
+      "exam": {
+        "examiner": "Kiểm sát viên Nguyễn Hoàng Yến",
+        "intro": "Trình bày kết luận trước kiểm sát viên: trả lời lần lượt từng câu hỏi bằng lời của mình. Không dùng được AI thì bấm “Trả lời bằng trắc nghiệm” để chọn bản kết luận đúng."
+      },
+      "nudges": {
+        "1": {
+          "message": "Thư của Bảo đánh trên máy chữ khác (d09); Bảo không vào xưởng sau tháng 9 (d11)."
+        },
+        "2": {
+          "message": "Đơn hàng Phương Nam có từ tháng 11 (d22). Túi Khang ném nhẹ, xách một tay (d17, d18)."
+        },
+        "3": {
+          "message": "Khang tự mở xưởng tối 8/1 (d11), giữ 1,7 tỷ còn băng ngân hàng (d28), vân tay trên máy chữ (d29)."
+        }
+      },
       "hints": [
-        "Hãy nhìn vào dòng tiền: Tại sao bọn chúng liên tục đòi tiền chuộc nhưng không bao giờ đến lấy tiền thật sự ở các điểm hẹn?",
-        "Đối chiếu biểu đồ biến động giá cổ phiếu và khối lượng bán khống bất thường trên sàn chứng khoán Tokyo trong tài liệu d15."
+        "Đối chiếu: ai mở xưởng (d11), ai mua độc (d25), ai lượm túi (d19, d20), tiền ở đâu (d28).",
+        "Chỉ một phương án có nhà cung cấp ma, túi giấy báo và 1,7 tỷ trong nhà để xe.",
+        "Phương án A."
       ],
+      "solved": "Hồ sơ khép lại với tên Châu Minh Khang và Phùng Văn Lực.",
       "explanation": [
-        "Phương án 1 là kết luận chính xác nhất của Cục Cảnh sát Quốc gia Nhật Bản: Quái vật 21 khuôn mặt thực chất là một tổ chức tội phạm kinh tế cực kỳ tinh vi. Tiền tống tiền chỉ là đòn nghi binh, nguồn tiền khổng lồ thực sự chúng kiếm được là từ việc thao túng bán khống cổ phiếu trên sàn chứng khoán."
+        {
+          "title": "Đầu độc",
+          "body": [
+            "d11, d10, d25: đêm 8/1 rắc kali xyanua Lực mua, hàn lại bằng máy số 3; d23, d24: Lực đặt lên kệ trưa 13/1."
+          ]
+        },
+        {
+          "title": "Tiền chuộc",
+          "body": [
+            "d17, d18, d19, d20, d27, d28: túi giấy báo nhẹ, Lực lượm ở Dĩ An; 1,7 tỷ trong nhà để xe của Khang."
+          ]
+        },
+        {
+          "title": "Vì sao",
+          "body": [
+            "d26: 1,8 tỷ nhập khống, kiểm toán 22/2, ghi tiêu huỷ 6.800 thùng không có thật."
+          ]
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "stage": 2,
+      "kicker": "Ngày 16–21/1/1999 · Xưởng đóng gói Bình Phú",
+      "title": "Khía lõm 0,8 mm",
+      "voice": "audio/beat-2.mp3",
+      "paragraphs": [
+        "Kẻ viết thư biết mã lô chỉ có trong kho. Thiếu tá Hân cho lấy mẫu túi hàn thử trên cả năm máy hàn của xưởng, và xin sổ bảo vệ.",
+        "Cùng lúc, lá thư thứ hai tới: ngày giờ, toa tàu, và tên người phải mang tiền."
+      ]
+    },
+    {
+      "stage": 3,
+      "kicker": "Đêm 2/2/1999 · Ga Dĩ An",
+      "title": "Chiếc đèn bão buộc vải trắng",
+      "voice": "audio/beat-3.mp3",
+      "paragraphs": [
+        "Tàu Thống Nhất chiều ra Bắc. Toa số 5. Bốn trinh sát mặc thường phục.",
+        "Quá ga Dĩ An, một chiếc túi du lịch màu xanh văng khỏi cửa toa. Khi tổ mặt đất tới nơi, chỉ còn chiếc đèn bão.",
+        "Hai tỷ đồng nặng bao nhiêu?"
+      ]
+    },
+    {
+      "stage": 4,
+      "kicker": "Ngày 6–8/2/1999 · Tuyến số 4",
+      "title": "Người tự xếp kệ",
+      "voice": "audio/beat-4.mp3",
+      "paragraphs": [
+        "Sáu cửa hàng, sáu chữ ký nhận hàng trưa 13/1. Ở chợ Bình Tây, ông tổng đại lý mang ra một bản hợp đồng. Ở quận 5, một tiệm mạ mở sổ bán hoá chất.",
+        "Và công ty kiểm toán gửi tới báo cáo sơ bộ."
+      ]
+    },
+    {
+      "stage": 5,
+      "kicker": "Ngày 9–12/2/1999 · Một tuần trước Tết",
+      "title": "Băng niêm phong ngày 1/2",
+      "voice": "audio/beat-5.mp3",
+      "paragraphs": [
+        "Hai tổ khám xét cùng lúc gõ cửa một phòng trọ ở quận 8 và một nhà để xe ở quận 6.",
+        "Chỉ mặt những người đứng sau \"Mặt Nạ\". Và giải thích vì sao."
       ]
     }
   ],
   "finale": {
-    "culprit": "Quái vật 21 khuôn mặt (Tổ chức tội phạm thao túng tài chính ngầm)",
-    "text": "Đúng 0h00 ngày 13/02/2000, thời hiệu khởi tố vụ án Glico Morinaga chính thức khép lại. Danh tính thật sự của 'Người đàn ông mắt cáo' và tổ chức 'Quái vật 21 khuôn mặt' mãi mãi chìm vào bóng tối lịch sử như một trong những kỳ án tội phạm kinh tế - tâm lý hoàn hảo và ám ảnh nhất thế giới. Di sản còn lại của vụ án chính là sự ra đời của các màng niêm phong hộp bánh kẹo chống cạy mở mà cả nhân loại đang sử dụng ngày nay."
-  }
+    "title": "Lá thư ký tên Mặt Nạ",
+    "paragraphs": [
+      "Phùng Văn Lực khai trước, khi chiếc túi du lịch màu xanh được đặt lên bàn, giấy báo cắt vụn còn lẫn cỏ khô ở Dĩ An.",
+      "Lực nợ lô đề một trăm bốn mươi triệu. Người tìm tới anh không phải chủ nợ, mà là phó giám đốc. Khang chỉ nói: \"Không ai chết đâu. Có giấy dán đàng hoàng.\"",
+      "Đêm 8/1, trong xưởng đóng gói tắt đèn, hai người cắt mép bảy túi bánh, rắc bột trắng, hàn lại bằng chiếc máy đã dán niêm. Trưa 13/1, Lực xếp chúng lên kệ, như mọi tuần.",
+      "Ở tạp hoá Út Mai, mẩu giấy cảnh báo của hộp thứ bảy bong ra trong thùng xe. Lực đứng sửa kệ rất lâu mà không tìm thấy nó.",
+      "Châu Minh Khang không nói gì cho tới khi kiểm toán viên đọc con số 6.800 thùng. Anh chỉ hỏi: \"Bé Thảo đi học lại chưa?\"",
+      "Mùa Tết Kỷ Mão năm ấy, bánh Kim Phượng trở lại kệ hàng vào ngày 30 tháng Chạp, trong hộp có thêm một lớp màng niêm phong in chữ: \"Nếu màng đã rách, xin đừng dùng.\""
+    ]
+  },
+  "epilogue": [
+    {
+      "title": "Châu Minh Khang",
+      "text": "Bị truy tố về các tội đầu độc, cưỡng đoạt tài sản và tham ô tài sản."
+    },
+    {
+      "title": "Phùng Văn Lực",
+      "text": "Bị truy tố với vai trò đồng phạm. 12 chỉ vàng bị thu làm tang vật."
+    },
+    {
+      "title": "Lâm Quốc Bảo",
+      "text": "Bà Phượng mời anh về làm trưởng phòng kiểm nghiệm. Anh là người thiết kế lớp màng niêm phong mới."
+    },
+    {
+      "title": "Trịnh Mỹ Dung",
+      "text": "Phương Nam rút lại các quảng cáo \"bánh Tết an toàn tuyệt đối\" ngay trong tuần."
+    }
+  ]
 }

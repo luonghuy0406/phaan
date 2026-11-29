@@ -1,28 +1,31 @@
-# Bảng Prompt Tạo Hình Chi Tiết: Bức thư đêm tuyết trắng (Hồ sơ 14) - [VỤ ÁN CÓ THẬT]
+# Prompt ảnh: Bức thư đêm sương muối (bản 2)
 
-Tài liệu hướng dẫn tạo ảnh chuẩn phong cách **Mockup hộp boardgame trinh thám đen nhám + chân dung cắt ghép phân mảnh (Split-face Collage Noir)**.
+Ảnh không có chữ. Sơ đồ ghi chữ sau bằng code. Mỗi prompt tạo một ảnh lưới, rồi cắt bằng `tools/crop-portraits.py`.
 
----
+## 1. Chân dung (lưới 2 × 3) → id-hieu, id-quan, id-bich, id-hanh, id-minh, id-sau
 
-### 1. Ảnh bìa hồ sơ: `images/cover.webp`
-* **Phong cách**: Mockup hộp boardgame điều tra tội phạm đứng thẳng trên sàn studio tối giản.
-* **Mô tả chi tiết bằng tiếng Việt**: 
-  > Hộp boardgame phá án màu đen nhám cao cấp đứng thẳng trên nền xám studio. Trọng tâm bìa là bức chân dung ghép mặt đa mảnh (split-face photo collage) gồm nửa khuôn mặt thiên thần của cô bé hoa khôi nhí tóc vàng đeo vương miện lấp lánh bị cắt ghép so le với ánh mắt hoảng loạn, toan tính của người mẹ cựu hoa hậu và góc mặt người cha tỷ phú. Dải băng keo niêm phong màu vàng neon dán vắt ngang qua đôi mắt, kèm các mẩu giấy ghi chú hình sự dán nghiêng: 'VỤ ÁN CÓ THẬT', 'Thư tống tiền 3 trang?', 'Không dấu chân trên tuyết'. Phía dưới là khung nhãn vàng rực rỡ in đậm: 'BỨC THƯ ĐÊM TUYẾT TRẮNG - BOULDER 1996'. Ánh sáng studio sắc sảo, độ tương phản cao, tạo cảm giác rùng mình, lạnh giá và ám ảnh tâm lý tột độ.
-* **Prompt tiếng Anh (Copy dùng cho Midjourney v6 / DALL-E 3 / Bing):**
-  ```text
-  Product photo mockup of a true crime unsolved mystery boardgame box, standing vertically on a minimalist studio gray background. The cover features a haunting fragmented split-face composite photo collage combining a young blonde beauty pageant girl and her tense wealthy parents. Neon yellow caution tape strips crossing over the eyes, paper note evidence stickers with 'TRUE CRIME - RANSOM NOTE 1996'. Premium matte black packaging, bold yellow title badge 'BUC THU DEM TUYET TRANG - COLORADO 1996'. Dark crime thriller studio lighting, sharp 8k commercial photography, medium format shot --ar 3:4 --v 6.0
-  ```
+```text
+A 2x3 grid of six vintage Vietnamese identity-document portraits, Da Lat 1997. Each tile: head-and-shoulders, front-facing, plain pale blue-grey backdrop, soft flat studio light, slightly faded colour film, fine grain, thin white border between tiles, no text, no numbers, no watermark.
+Row 1: (1) 61-year-old Vietnamese tea plantation owner of Hue origin, silver swept-back hair, stern dignified face, wire-rimmed glasses, brown wool cardigan over a white shirt. (2) 34-year-old Vietnamese man, well-groomed, slicked hair, handsome but tense, faint arrogance, grey V-neck wool sweater over a collared shirt. (3) 31-year-old Vietnamese female primary school teacher, long straight hair tied low, calm composed face, small earrings, pale blue blouse.
+Row 2: (4) 55-year-old Vietnamese woman of Hue origin, short permed hair, elegant reserved expression, pearl necklace, dark green áo dài collar. (5) 47-year-old Vietnamese businessman, square face, short hair, sharp calculating eyes, dark suit jacket with a small cross pin. (6) 63-year-old Vietnamese house steward, thin weathered face, grey crew cut, gentle sad eyes, plain khaki shirt.
+Realistic documentary photography, natural Vietnamese faces, no smiling.
+```
 
----
+## 2. Tang vật và bối cảnh (lưới 3 × 3)
 
-### 2. Ảnh tư liệu hiện trường: `images/d05-buc-thu.webp`
-* **Mô tả bối cảnh**: Ảnh chụp cận cảnh bức thư tống tiền 3 trang giấy đặt cạnh cuốn sổ tay bị xé trang tại phòng khám nghiệm tài liệu.
-* **Chi tiết khung hình**: Góc chụp từ trên xuống (flatlay). Ba trang giấy kẻ ngang màu trắng ngà xé từ sổ tay lò xo, trên mặt giấy có chữ viết tay nắn nót bằng bút dạ màu đen, dòng đầu tiên đề 'Mr. Ramsey' và con số '$118,000' nổi bật. Cạnh 3 trang thư là cuốn sổ tay lò xo hiệu Sharpie mở toang, phần mép giấy có vết răng cưa xé rách trùng khớp hoàn hảo với mép trên của các trang thư.
-* **Ánh sáng & Màu sắc**: Ánh sáng trắng phòng giám định tài liệu pháp y, độ phân giải cao, rõ từng thớ giấy và nét mực dạ đen ngấm qua giấy.
+Thứ tự ô → tên tệp: 1 `cover` (bìa + art), 2 `d01-bao-chi`, 3 `nen/so-do` (nền sơ đồ, ghi chữ bằng code),
+4 `d14-o-kinh`, 5 `d15-tuong-dong`, 6 `d18-ao-len`, 7 `d20-giay-chay`, 8 `d24-va-li`, 9 dự phòng (cầu thang có ba tờ giấy).
 
----
-
-### 3. Ảnh vật chứng: `images/d11-soi-len.webp`
-* **Mô tả bối cảnh**: Ảnh chụp qua kính hiển vi so sánh mẫu sợi vải tại phòng kỹ thuật hình sự FBI.
-* **Chi tiết khung hình**: Hình ảnh phân chia đôi màn hình kính hiển vi so sánh (comparison microscope): Một bên là mẫu sợi xơ len màu đỏ tía thu giữ dính trên mặt keo dính của cuộn băng dính đen dán miệng nạn nhân; bên kia là mẫu sợi vải lấy từ chiếc áo len dệt màu đỏ tía của người mẹ Patsy Ramsey mặc trong đêm Giáng sinh. Hai mẫu sợi len hoàn toàn tương đồng về độ xoắn, cấu trúc nhuộm màu và tỷ lệ thành phần tơ len tự nhiên.
-* **Ánh sáng & Màu sắc**: Ánh sáng vi thể kỹ thuật hình sự sắc nét, độ tương phản cao.
+```text
+A 3x3 grid of nine separate images for a 1997 Da Lat (Vietnam highlands) crime case file, thin white gutters, every tile the same size, absolutely no text, letters, numbers, labels or watermarks anywhere (all paper must be blank or illegible).
+(1) Cinematic dawn scene: an old French colonial villa with a steep roof among tall pine trees in Da Lat, the lawn completely white with hoarfrost, no footprints, one warm lamp glowing in a ground-floor window, cold blue mist, villa on the right third.
+(2) 1997 Vietnamese newspaper press photo, faded colour with halftone grain: the same French villa seen from the gate in the morning, frost-white lawn, a police jeep parked outside, pine trees.
+(3) Hand-drawn top-down site plan in blue ballpoint ink on squared paper, no lettering at all: a two-storey villa footprint with several rooms, a staircase, a small cellar under the stairs drawn dashed, a storeroom with a tiny window, a back porch with a small round fish pond, a separate small outbuilding about 30 m away across a lawn, a gate and a curved driveway, pine trees as small circles, plain north arrow.
+(4) Daytime forensic photo from outside: a small barred ventilation window at ground level in an old cream stucco wall, broken glass shards lying on dark damp soil below, an intact pot of blue hydrangeas right under the window, frost melting on the grass.
+(5) Forensic photo on a grey table: a 22 cm bronze horse statuette on a square base, wet, with a dark stain on one corner of the base, a plain ruler scale without numbers.
+(6) Forensic photo: a grey V-neck wool cardigan laid flat on brown paper, small dark brown spatter marks on the right cuff and the front, plain evidence markers without numbers.
+(7) Close-up of grey fireplace ash in an old stone fireplace, two small half-burned scraps of lined notebook paper with charred curled edges, nothing legible.
+(8) Evidence photo: an open old brown suitcase under a bed, a coil of blue nylon parachute cord with a fresh cut end and a roll of wide brown packing tape inside.
+(9) Interior: the bottom steps of a dark wooden staircase in an old villa, three blank sheets of lined paper lying on the bottom step, cold morning light.
+Realistic analog 1997 photography except tile 3; muted colours, no people, no bodies, no gore.
+```

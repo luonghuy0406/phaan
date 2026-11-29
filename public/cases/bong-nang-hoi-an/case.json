@@ -1,342 +1,1517 @@
 {
   "id": "bong-nang-hoi-an",
   "no": 6,
-  "status": "coming-soon",
+  "status": "available",
   "title": "Bóng nắng giếng Bá Lễ",
-  "tagline": "Bức tranh lụa cổ trăm năm biến mất khỏi từ đường, chỉ còn vệt bùn vàng nơi giếng cổ.",
-  "difficulty": 2,
-  "players": "1–4",
-  "duration": "45–60 phút",
-  "setting": "Từ đường họ Lương, Phố cổ Hội An, Quảng Nam (hư cấu)",
+  "subtitle": "Một bức tranh lụa, một giếng cổ và một vệt nắng không đúng giờ",
+  "tagline": "Trưa rằm tháng Bảy, bức tranh lụa thờ tổ biến mất khỏi từ đường. Kẻ bị nghi có tấm ảnh chụp đúng 12 giờ 15, nhưng vệt nắng trong ảnh thì không.",
+  "difficulty": 3,
+  "players": "1–5",
+  "duration": "60–80 phút",
+  "setting": "Từ đường họ Lương (hư cấu), phố Trần Phú, phố cổ Hội An, Quảng Nam",
+  "era": "Tháng 8/2005",
   "tags": [
     "Trộm cắp",
     "Cổ vật",
     "Phố cổ Hội An",
-    "Ngoại phạm"
+    "Ngoại phạm giả"
   ],
   "cover": "images/cover.webp",
-  "synopsis": "Đúng trưa ngày rằm tháng Bảy năm 2005 (Lễ Vu Lan), khi cả gia tộc họ Lương đang tề tựu tại chùa Cầu hành lễ, bức tranh lụa cổ 'Thập mục ngưu đồ' dát chỉ vàng hơn 200 năm tuổi treo trong từ đường bỗng không cánh mà bay. Không có dấu vết cạy phá cửa, nhưng bậc đá giếng cổ Bá Lễ phía sau nhà lại in vệt bùn vàng và một sợi cước đen lạ kỳ.",
+  "synopsis": [
+    "Trưa thứ Sáu 19/8/2005, rằm tháng Bảy, cả nhà cụ Lương Quốc Hoà ra chùa Cầu dự lễ Vu Lan. Khi về, bức tranh lụa thờ tổ hơn hai trăm năm tuổi đã bị cắt khỏi trục.",
+    "Cửa chính khoá nguyên. Một người bán chè thấy ai đó ôm ống nhựa đi về phía giếng Bá Lễ."
+  ],
   "intro": {
     "title": "Bóng nắng giếng Bá Lễ",
     "paragraphs": [
-      "Đội Cảnh sát Điều tra Công an thị xã Hội An nhận nhiệm vụ phá án trước khi bức tranh gia bảo bị tuồn ra nước ngoài. Một nghi phạm chìa ra bức ảnh chụp chính mình đang ngồi ăn cơm gà lúc 12h15 trưa với chiếc đồng hồ treo tường rõ mồn một.",
-      "Nhưng liệu góc bóng nắng của vùng đất di sản có chấp nhận lời khai ấy?",
-      "Bạn là điều tra viên thụ lý hồ sơ. Hãy đọc kỹ các tài liệu trên bàn, đối chiếu lời khai và trả lời từng trọng điểm để mở niêm phong phần hồ sơ tiếp theo."
+      "Trưa rằm tháng Bảy năm Ất Dậu, phố cổ Hội An đông người đi lễ. 11 giờ 30, cụ Lương Quốc Hoà khoá cửa từ đường, cùng con cháu ra chùa Cầu.",
+      "Hai giờ sau, trên bàn thờ chỉ còn trục treo của bức tranh lụa \"Thập mục ngưu đồ\", bảo vật họ Lương giữ hơn hai trăm năm.",
+      "Bạn là điều tra viên Công an thị xã Hội An. Bốn người có lý do muốn bức tranh. Hãy bắt đầu từ câu hỏi: kẻ trộm vào bằng lối nào?"
     ],
-    "objective": "Tìm ra kẻ gian đã vào và rời từ đường bằng lối nào, kiểm chứng tấm ảnh ngoại phạm lúc 12h15, và chỉ ra ai đã lấy bức tranh lụa."
+    "objective": "Tìm ra ai đã lấy bức tranh, bằng cách nào, và vạch trần ngoại phạm giả."
+  },
+  "victim": {
+    "id": "hoa",
+    "name": "Lương Quốc Hoà",
+    "age": 72,
+    "role": "Tộc trưởng họ Lương (người bị hại)",
+    "image": "images/id-hoa.webp",
+    "note": "Mất bức tranh lụa thờ tổ trưa rằm tháng Bảy (19/8/2005)."
+  },
+  "suspects": [
+    {
+      "id": "bao",
+      "name": "Lương Gia Bảo",
+      "age": 28,
+      "role": "Cháu đích tôn cụ Hoà",
+      "image": "images/id-bao.webp",
+      "suspicion": "Nợ cá độ hai trăm triệu, từng nài ông nội bán tranh; rời chùa giữa buổi lễ."
+    },
+    {
+      "id": "truc",
+      "name": "Nguyễn Văn Trực",
+      "age": 45,
+      "role": "Thợ mộc phục chế từ đường",
+      "image": "images/id-truc.webp",
+      "suspicion": "Bị cụ Hoà giữ mười lăm triệu tiền công; người đã tháo tấm bao lam trên cửa hông."
+    },
+    {
+      "id": "dinh",
+      "name": "Trần Khắc Định",
+      "age": 50,
+      "role": "Chủ tiệm đồ cổ ở Đà Nẵng",
+      "image": "images/id-dinh.webp",
+      "suspicion": "Trả ba trăm triệu mua bức tranh bốn ngày trước, bị cụ Hoà đuổi về."
+    },
+    {
+      "id": "huong",
+      "name": "Lương Thị Mai Hương",
+      "age": 40,
+      "role": "Con dâu trưởng, giữ chìa khoá từ đường",
+      "image": "images/id-huong.webp",
+      "suspicion": "Có tiệm bán tranh lụa; sắp phải giao việc trông từ đường cho Bảo."
+    }
+  ],
+  "aiInterrogation": true,
+  "audio": {
+    "intro": "audio/intro.mp3",
+    "finale": "audio/finale.mp3"
   },
   "documents": [
+    {
+      "id": "d00",
+      "stage": 1,
+      "type": "people",
+      "title": "Người bị hại và những người liên quan",
+      "paragraphs": [
+        "Danh sách lập chiều 19/8/2005 (rằm tháng Bảy năm Ất Dậu), sau khi bức tranh lụa thờ tổ họ Lương bị mất khỏi từ đường."
+      ]
+    },
     {
       "id": "d01",
       "stage": 1,
       "type": "newspaper",
-      "title": "Bản tin An ninh Quảng Nam - Trộm cổ vật giữa ban ngày ở Hội An",
-      "date": "16/07 Âm lịch (20/08/2005)",
-      "content": "**MẤT TRỘM TRANH LỤA CỔ THỜI CHÚA NGUYỄN TẠI PHỐ CỔ HỘI AN**\n\nTrưa hôm qua, tại ngôi nhà cổ từ đường họ Lương trên đường Trần Phú (phường Minh An), kẻ gian đã đột nhập lấy đi bức tranh lụa quý 'Thập mục ngưu đồ' dát vàng có niên đại đầu thế kỷ 19.\n\nThời điểm xảy ra vụ trộm vào khoảng từ 11h45 đến 13h00 trưa khi gia đình đi dự đại lễ Vu Lan. Công an thị xã Hội An đã rà soát các lối xuất cảnh sân bay Đà Nẵng và các cảng biển nhằm phong tỏa đường tẩu tán của cổ vật.",
+      "title": "Báo Tin Phố Hội: Mất tranh lụa cổ giữa trưa rằm",
+      "masthead": "Tin Phố Hội",
+      "issue": "Số 412",
+      "date": "Thứ Bảy, 20/8/2005",
+      "headline": "Tranh lụa cổ biến mất khỏi từ đường giữa trưa rằm tháng Bảy",
+      "deck": "Cả nhà đi lễ Vu Lan ở chùa Cầu, khi về thì khung tranh trên bàn thờ chỉ còn trục treo.",
       "image": "images/d01-bao-chi.webp",
-      "imageCaption": "Ảnh tư liệu Báo Quảng Nam: Phố cổ Hội An và khu vực giếng Bá Lễ"
+      "imageCaption": "Ngõ nhỏ dẫn ra giếng Bá Lễ, cách từ đường họ Lương chừng tám mươi mét.",
+      "paragraphs": [
+        "Trưa thứ Sáu 19/8 (rằm tháng Bảy), trong lúc gia đình cụ Lương Quốc Hoà (72 tuổi) dự lễ Vu Lan ở chùa Cầu, bức tranh lụa \"Thập mục ngưu đồ\" hơn hai trăm năm tuổi, bảo vật thờ tổ của họ Lương, đã bị lấy khỏi từ đường trên phố Trần Phú.",
+        "Cửa chính vẫn khoá nguyên. Theo một người bán hàng gần đó, khoảng giữa trưa có người ôm một ống nhựa dài đi về phía giếng Bá Lễ.",
+        "Công an thị xã Hội An đang điều tra."
+      ]
     },
     {
       "id": "d02",
       "stage": 1,
-      "type": "report",
+      "type": "evidence",
       "title": "Biên bản khám nghiệm hiện trường từ đường họ Lương",
-      "date": "14h00 ngày 19/08/2005",
-      "content": "**BIÊN BẢN KHÁM NGHIỆM HIỆN TRƯỜNG**\n\n- **Địa điểm**: Gian chính từ đường họ Lương, số 48 đường Trần Phú, Hội An.\n- **Hiện trường vụ trộm**: Vị trí treo tranh trên vách gỗ kiền kiền chỉ còn lại hai chiếc móc đồng trống không. Cửa chính phía trước vẫn khóa chốt kiên cố. Cửa nách phía sau thông ra lối ngõ hẹp dẫn tới giếng cổ Bá Lễ khép hờ, ổ khóa bấm loại Việt Tiệp không hề có dấu hiệu cạy phá, chứng tỏ kẻ gian đã dùng chìa khóa để mở.\n- **Dấu vết để lại**: Trên bậu cửa gỗ phía sau dính một ít vụn đất sét vàng pha rêu ẩm ướt."
+      "code": "47/KNHT",
+      "image": "images/d02-cua-hong.webp",
+      "imageCaption": "Cửa hông từ đường nhìn từ hẻm: ô bao lam phía trên đã tháo, tấm cót bị gỡ một góc.",
+      "paragraphs": [
+        "**1. Cửa.** Cửa chính khoá móc nguyên, không có dấu cạy phá.",
+        "Cửa hông (mở ra hẻm bên) khép, **then gỗ bên trong đã bị kéo ra**. Ổ khoá, bản lề nguyên vẹn.",
+        "**2. Ô bao lam phía trên cửa hông.** Tấm bao lam gỗ đã được tháo đi, chỗ trống che bằng một tấm cót. **Tấm cót bị gỡ một góc.** Khe hở rộng khoảng 12 cm.",
+        "Thực nghiệm: từ khe hở, một người đứng ở hẻm luồn tay xuống được tới then cửa (cách 55 cm) và kéo then ra. Mép gỗ khe hở có vết trầy mới.",
+        "**3. Bàn thờ.** Khung treo tranh còn trục gỗ phía trên. Bức tranh lụa (90 × 60 cm, cuộn được) bị cắt rời khỏi trục bằng vật sắc, đường cắt thẳng. Đồ thờ bằng đồng và tiền công đức trong hòm không bị đụng tới."
+      ]
     },
     {
       "id": "d03",
       "stage": 1,
-      "type": "photo",
-      "title": "Ảnh chụp hiện trường quanh miệng giếng cổ Bá Lễ",
-      "date": "14h30 ngày 19/08/2005",
-      "image": "images/d03-gieng-ba-le.webp",
-      "content": "Ảnh chụp bậc đá và miệng giếng Bá Lễ (cách cửa sau từ đường 80m): Trên phiến đá xanh dẫn xuống giếng có vệt bùn vàng dẻo và hoa văn đế giày thể thao dẫm nát mảng rêu. Đáng chú ý, ở kẽ nứt gạch Chăm mép giếng có buộc một mấu dây cước đen chịu lực dẫn thẳng đứng xuống lòng nước giếng sâu."
+      "type": "scan",
+      "title": "Sơ đồ khu vực từ đường, giếng Bá Lễ và chùa Cầu",
+      "image": "images/d03-so-do.webp",
+      "caption": "Sơ đồ lập khi khám nghiệm: từ đường họ Lương, hẻm bên, ngõ giếng Bá Lễ, chùa Cầu, quán cơm gà bà Tư."
     },
     {
       "id": "d04",
       "stage": 1,
-      "type": "report",
-      "title": "Sơ đồ lối đi từ từ đường ra giếng Bá Lễ",
-      "date": "15h00 ngày 19/08/2005",
-      "content": "**SƠ ĐỒ KHU VỰC HIỆN TRƯỜNG**\n\n- Từ cửa sau từ đường họ Lương có một ngõ nhỏ lát gạch thẻ dài khoảng 80 mét dẫn thông thẳng ra khu vực giếng cổ Bá Lễ.\n- Giếng Bá Lễ là giếng nước ngọt cổ nổi tiếng của Hội An, xung quanh có tường rào thấp và lùm cây râm mát, buổi trưa hè thường rất vắng người qua lại do thợ gánh nước chỉ làm việc vào sáng sớm và chiều muộn.",
-      "image": "images/d04-so-do-tu-duong.webp",
-      "imageCaption": "Sơ đồ ngõ hẹp từ cổng từ đường họ Lương ra giếng Bá Lễ"
+      "type": "testimony",
+      "title": "Lời khai của cụ Lương Quốc Hoà (tộc trưởng)",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "15 giờ 00 ngày 19/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Lương Quốc Hoà, 72 tuổi, tộc trưởng họ Lương"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Trưa nay cả nhà đi đâu?"
+        },
+        {
+          "n": 2,
+          "speaker": "Lương Quốc Hoà",
+          "text": "11 giờ 30 cả nhà ra chùa Cầu dự lễ Vu Lan của hội đồng hương. Tôi cài then cửa hông từ bên trong, đi cửa chính, khoá móc ngoài. 13 giờ 20 về thì bức tranh không còn."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Ai giữ chìa khoá?"
+        },
+        {
+          "n": 4,
+          "speaker": "Lương Quốc Hoà",
+          "text": "Chỉ tôi và con dâu tôi là Mai Hương. Cả hai chìa đều theo người lên chùa."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Tấm bao lam trên cửa hông vì sao bị tháo?"
+        },
+        {
+          "n": 6,
+          "speaker": "Lương Quốc Hoà",
+          "text": "Thợ Trực tháo ra hôm 17/8, nói đem về xưởng sơn lại, chừng tuần sau lắp. Chỗ trống nó che tạm tấm cót."
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Có ai hỏi mua bức tranh?"
+        },
+        {
+          "n": 8,
+          "speaker": "Lương Quốc Hoà",
+          "text": "Ông Định bên Đà Nẵng trả ba trăm triệu hôm 15/8, tôi đuổi về. Thằng Bảo cháu đích tôn cũng nài tôi bán để trả nợ. Hôm đó thợ Trực đang làm ở hiên, nghe hết."
+        },
+        {
+          "n": 9,
+          "speaker": "Điều tra viên",
+          "text": "Cụ có giữ tiền công của ai không?"
+        },
+        {
+          "n": 10,
+          "speaker": "Lương Quốc Hoà",
+          "text": "Tôi giữ lại mười lăm triệu tiền công của Trực, vì nghi nó tráo gỗ mít vô chỗ gỗ lim."
+        }
+      ],
+      "signature": "Người khai: Lương Quốc Hoà"
     },
     {
       "id": "d05",
       "stage": 1,
-      "type": "note",
-      "title": "Biên bản định giá và mô tả bức tranh cổ bị mất",
-      "date": "Hồ sơ di sản thị xã",
-      "content": "**MÔ TẢ BẢO VẬT GIA TỘC HỌ LƯƠNG**\n\nBức tranh 'Thập mục ngưu đồ' vẽ trên lụa tơ tằm cổ, kích thước 40cm x 120cm, bọc lụa điều, dát chỉ vàng ròng viền mép. Trục tranh làm bằng gỗ mun tiện tròn hai đầu bịt ngọc bích. Giá trị ước tính trên thị trường cổ vật quốc tế không dưới 30.000 USD (khoảng 500 triệu đồng thời điểm năm 2005).",
-      "image": "images/d05-tranh-co.webp",
-      "imageCaption": "Ảnh tư liệu: Bức tranh lụa cổ 'Thập mục ngưu đồ' dát chỉ vàng trước khi bị trộm"
-    },
-    {
-      "id": "d06",
-      "stage": 2,
       "type": "testimony",
-      "title": "Lời khai của cháu đích tôn Lương Gia Bảo",
-      "date": "15h45 ngày 19/08/2005",
+      "title": "Lời khai của bà Lương Thị Mai Hương (con dâu cụ Hoà)",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "15 giờ 40 ngày 19/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Lương Thị Mai Hương, 40 tuổi, con dâu trưởng, trông nom từ đường"
+        }
+      ],
       "lines": [
         {
           "n": 1,
-          "text": "Trưa nay tôi không đi lễ chùa Cầu với gia đình vì bận hẹn bạn bè ăn trưa."
+          "speaker": "Điều tra viên",
+          "text": "Trưa nay chị ở đâu?"
         },
         {
           "n": 2,
-          "text": "Tôi đi bộ từ nhà lúc 11h15 sang quán cơm gà trên phố Phan Chu Trinh."
+          "speaker": "Lương Thị Mai Hương",
+          "text": "Ở chùa Cầu từ 11 giờ 45, lo cỗ cúng với ban hội đồng hương, không rời một bước."
         },
         {
           "n": 3,
-          "text": "Tôi ngồi ăn cơm gà, uống bia với ba người bạn từ đúng 11h30 đến tận 13h30 chiều mới đứng dậy."
+          "speaker": "Điều tra viên",
+          "text": "Trong nhà có ai rời chùa không?"
         },
         {
           "n": 4,
-          "text": "Lúc ăn cơm, bạn tôi còn dùng máy ảnh kỹ thuật số chụp lại cảnh tôi ngồi ăn, trên tường có đồng hồ chỉ 12h15 rõ ràng."
+          "speaker": "Lương Thị Mai Hương",
+          "text": "Thằng Bảo. Khoảng mười hai giờ kém năm nó nghe điện thoại rồi đi ra, gần một giờ mới vô."
         },
         {
           "n": 5,
-          "text": "Tôi hoàn toàn có bằng chứng ngoại phạm không thể chối cãi, bác đừng vu khống tôi vì món nợ cá độ!"
+          "speaker": "Điều tra viên",
+          "text": "Nghe nói chị có tiệm tranh?"
+        },
+        {
+          "n": 6,
+          "speaker": "Lương Thị Mai Hương",
+          "text": "Tôi bán tranh lụa lưu niệm trên phố Nguyễn Thái Học, tranh vẽ mới cho khách Tây. Tranh thờ tổ thì tôi không bao giờ đụng tới."
+        },
+        {
+          "n": 7,
+          "speaker": "Điều tra viên",
+          "text": "Cụ Hoà có định giao từ đường cho ai?"
+        },
+        {
+          "n": 8,
+          "speaker": "Lương Thị Mai Hương",
+          "text": "Cha tôi nói sang năm giao cho thằng Bảo, vì nó là cháu đích tôn. Tôi trông nom hai mươi năm nay, buồn thì có buồn."
         }
-      ]
+      ],
+      "signature": "Người khai: Lương Thị Mai Hương"
+    },
+    {
+      "id": "d06",
+      "stage": 1,
+      "type": "testimony",
+      "title": "Lời khai của bà Võ Thị Sáu (bán chè đầu ngõ giếng Bá Lễ)",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "16 giờ 30 ngày 19/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Võ Thị Sáu, 61 tuổi, bán chè ở đầu ngõ dẫn vào giếng Bá Lễ"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Trưa nay bà thấy gì?"
+        },
+        {
+          "n": 2,
+          "speaker": "Võ Thị Sáu",
+          "text": "Đồng hồ ở gánh chè tôi chỉ mười hai giờ mười, có một người đàn ông đội nón lá, áo sơ mi xám, ôm cái ống nhựa xám dài cỡ một thước, đi vô ngõ giếng."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Bà có thấy mặt không?"
+        },
+        {
+          "n": 4,
+          "speaker": "Võ Thị Sáu",
+          "text": "Nón sụp xuống, tôi không thấy mặt. Người tầm thước, đi dép nhựa."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Người đó ra lúc nào?"
+        },
+        {
+          "n": 6,
+          "speaker": "Võ Thị Sáu",
+          "text": "Chừng mười phút sau đi ra, tay không. Tôi tưởng người ta đi múc nước, mà múc nước thì phải có xô."
+        }
+      ],
+      "signature": "Người khai: Võ Thị Sáu"
     },
     {
       "id": "d07",
       "stage": 2,
-      "type": "photo",
-      "title": "Bức ảnh bằng chứng ngoại phạm của Lương Gia Bảo",
-      "date": "16h00 ngày 19/08/2005",
-      "image": "images/d07-anh-com-ga.webp",
-      "content": "Bức ảnh kỹ thuật số Lương Gia Bảo cung cấp: Bảo ngồi bên bàn cơm gà, đồng hồ treo tường phía sau chỉ 12h15. Tuy nhiên, trên sàn nhà gỗ, bóng nắng đổ xiên qua song cửa sổ tạo góc dài khoảng 45 độ nghiêng về hướng đông bắc (bóng nắng xế chiều)."
+      "type": "testimony",
+      "title": "Lời khai của Lương Gia Bảo (cháu đích tôn)",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "08 giờ 00 ngày 20/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Lương Gia Bảo, 28 tuổi, cháu đích tôn cụ Hoà, làm ở Đà Nẵng"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Trưa 19/8 anh ở đâu?"
+        },
+        {
+          "n": 2,
+          "speaker": "Lương Gia Bảo",
+          "text": "Ở chùa Cầu với cả nhà từ đầu tới cuối lễ, không đi đâu hết."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Anh nợ bao nhiêu?"
+        },
+        {
+          "n": 4,
+          "speaker": "Lương Gia Bảo",
+          "text": "Hai trăm triệu, cá độ bóng đá. Tôi có xin ông nội bán tranh, ông không cho thì thôi."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Anh có liên lạc với ông Định?"
+        },
+        {
+          "n": 6,
+          "speaker": "Lương Gia Bảo",
+          "text": "Không. Tôi chỉ gặp ông ấy một lần ở nhà ông nội hôm 15/8."
+        }
+      ],
+      "signature": "Người khai: Lương Gia Bảo"
     },
     {
       "id": "d08",
       "stage": 2,
       "type": "testimony",
       "title": "Lời khai của thợ mộc Nguyễn Văn Trực",
-      "date": "16h30 ngày 19/08/2005",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "10 giờ 00 ngày 20/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Nguyễn Văn Trực, 45 tuổi, thợ mộc phục chế nhà cổ"
+        }
+      ],
       "lines": [
         {
           "n": 1,
-          "text": "Tôi được cụ Hòa thuê tu bổ vì kèo từ đường suốt một tuần nay."
+          "speaker": "Điều tra viên",
+          "text": "Anh làm gì ở từ đường?"
         },
         {
           "n": 2,
-          "text": "Trưa nay 11h30 tôi thu dọn đồ nghề rồi khóa cửa sau ra quán nước mía đầu phố ngồi uống nước đến 13h."
+          "speaker": "Nguyễn Văn Trực",
+          "text": "Phục chế bao lam, cột kèo từ tháng Sáu. Ngày 17/8 tôi tháo tấm bao lam cửa hông đem về xưởng sơn, đã che cót lại cẩn thận."
         },
         {
           "n": 3,
-          "text": "Chìa khóa cửa sau chỉ có cụ Hòa, tôi và cậu Bảo giữ một chiếc."
+          "speaker": "Điều tra viên",
+          "text": "Trưa 19/8 anh ở đâu?"
         },
         {
           "n": 4,
-          "text": "Tôi là thợ mộc chân chính, bao nhiêu đời gia đình tôi ở Hội An này ai cũng biết, tôi không bao giờ thèm lấy trộm đồ của chủ nhà."
+          "speaker": "Nguyễn Văn Trực",
+          "text": "Mười hai giờ mười lăm tôi đang ngồi ăn cơm gà ở quán bà Tư phố Phan Chu Trinh với thằng Châu xích lô. Có tấm ảnh đây, đồng hồ quán chỉ rõ mười hai giờ mười lăm."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Cụ Hoà giữ tiền công của anh?"
+        },
+        {
+          "n": 6,
+          "speaker": "Nguyễn Văn Trực",
+          "text": "Cụ giữ mười lăm triệu vì nghi oan tôi tráo gỗ. Tôi giận, nhưng tôi không làm bậy."
         }
-      ]
+      ],
+      "signature": "Người khai: Nguyễn Văn Trực"
     },
     {
       "id": "d09",
       "stage": 2,
-      "type": "testimony",
-      "title": "Lời khai của thương lái đồ cổ Trần Khắc Định",
-      "date": "17h00 ngày 19/08/2005",
-      "lines": [
+      "type": "evidence",
+      "title": "Tấm ảnh ngoại phạm do Nguyễn Văn Trực nộp",
+      "code": "TV-03",
+      "image": "images/d09-anh-com-ga.webp",
+      "imageCaption": "Ảnh màu 10 × 15 cm, máy ảnh phim, rửa ngày 20/8/2005.",
+      "fields": [
         {
-          "n": 1,
-          "text": "Hôm qua tôi có đến xem bức tranh và trả giá 300 triệu thật, nhưng cụ Hòa không bán thì thôi chứ tôi trộm làm gì."
+          "label": "Người nộp",
+          "value": "Nguyễn Văn Trực, 10 giờ ngày 20/8/2005"
         },
         {
-          "n": 2,
-          "text": "Trưa nay từ 11h đến 14h tôi ngồi tiếp khách đối tác tại sảnh khách sạn Hội An Riverside."
-        },
-        {
-          "n": 3,
-          "text": "Camera an ninh và lễ tân khách sạn đều có thể làm chứng cho tôi."
+          "label": "Ngày in trên ảnh",
+          "value": "19 8 '05 (máy ảnh phim chỉ in ngày, không in giờ)"
         }
+      ],
+      "paragraphs": [
+        "Trực (áo sơ mi xám) ngồi bàn sát cửa sổ song gỗ trong quán cơm gà bà Tư. **Đồng hồ quả lắc trên tường phía sau chỉ 12 giờ 15.**",
+        "Nắng chiếu qua song cửa sổ, in một vệt sáng xiên trên nền gạch, **mép xa nhất cách chân tường khoảng 1,6 m**."
       ]
     },
     {
       "id": "d10",
-      "stage": 3,
-      "type": "report",
-      "title": "Bản phân tích quang học góc bóng nắng trên bức ảnh ngoại phạm",
-      "date": "17h45 ngày 19/08/2005",
-      "content": "**KẾT QUẢ GIÁM ĐỊNH QUANG HỌC VÀ THIÊN VĂN ĐỊA LÝ**\n\n1. Vào ngày rằm tháng 7 âm lịch (ngày 19/08 dương lịch) tại tọa độ Hội An (Quảng Nam), mặt trời đi qua thiên đỉnh vào khoảng 12h05 trưa. Vào thời điểm 12h15, bóng nắng của các vật thể dựng đứng gần như trùng với chân vật thể (góc bóng đổ dưới 5 độ).\n2. Trong bức ảnh d07: Vệt bóng nắng chiếu qua cửa sổ hướng Tây Nam tạo góc xiên 45 độ kéo dài về hướng Đông Bắc. Góc bóng đổ này chỉ xuất hiện khi mặt trời đã ngả về phía Tây, tương ứng thời điểm thực tế từ **14h20 đến 14h40 chiều**!\n3. **Kết luận**: Đồng hồ treo tường trong bức ảnh đã bị chỉnh lùi kim thủ công khoảng 2 tiếng đồng hồ trước khi chụp nhằm tạo chứng cứ ngoại phạm giả tạo."
-    },
-    {
-      "id": "d11",
-      "stage": 3,
-      "type": "receipt",
-      "title": "Hóa đơn mua vật tư tại tiệm điện nước phố Lê Lợi",
-      "date": "08h30 ngày 19/08/2005",
-      "content": "**HÓA ĐƠN BÁN LẺ - TIỆM KIM KHÍ ĐIỆN NƯỚC AN THÀNH**\n\n- Khách hàng: Lương Gia Bảo (ghi tên sổ nợ)\n- Hàng hóa:\n  1. Ống nhựa PVC đường kính 90mm, dài 60cm: 1 đoạn.\n  2. Nắp bịt ren cao su chống thấm PVC 90: 2 chiếc.\n  3. Keo dán ống nhựa Tiền Phong: 1 tuýp.\n  4. Dây cước dù đen chịu lực: 1 cuộn 10m.",
-      "image": "images/d11-ong-nhua.webp",
-      "imageCaption": "Tang vật thu giữ: Ống nhựa PVC phi 90, nắp ren chống thấm và cuộn dây cước đen"
-    },
-    {
-      "id": "d12",
-      "stage": 3,
-      "type": "report",
-      "title": "Biên bản trục vớt vật chứng dưới lòng giếng Bá Lễ",
-      "date": "18h15 ngày 19/08/2005",
-      "content": "**BIÊN BẢN TRỤC VỚT TANG VẬT**\n\nCán bộ điều tra kéo sợi dây cước đen buộc ở thành giếng Bá Lễ lên khỏi mặt nước:\n- Trục vớt được một ống nhựa PVC dài 60cm, hai đầu bịt kín bằng nắp ren cao su bôi keo dán chống thấm tuyệt đối.\n- Mở nắp ống nhựa: Bên trong chứa nguyên vẹn bức tranh lụa cổ 'Thập mục ngưu đồ' dát vàng của họ Lương, không hề bị thấm một giọt nước."
-    },
-    {
-      "id": "d13",
-      "stage": 3,
-      "type": "report",
-      "title": "Kết quả giám định bùn đất trên giày của Lương Gia Bảo",
-      "date": "18h45 ngày 19/08/2005",
-      "content": "**KẾT QUẢ ĐỐI CHIẾU MẪU ĐẤT RÊU**\n\nMẫu bùn vàng và rêu bám trên đế giày thể thao hiệu Biti's thu giữ từ phòng ngủ của Lương Gia Bảo hoàn toàn trùng khớp về tỷ lệ vi sinh vật và bùn sét phù sa với mẫu bùn trên bậc đá giếng Bá Lễ (d03)."
-    },
-    {
-      "id": "d14",
-      "stage": 3,
+      "stage": 2,
       "type": "testimony",
-      "title": "Lời khai của chủ quán cơm gà phố Phan Chu Trinh",
-      "date": "19h00 ngày 19/08/2005",
+      "title": "Lời khai của ông Trần Khắc Định (chủ tiệm đồ cổ ở Đà Nẵng)",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "14 giờ 00 ngày 20/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Trần Khắc Định, 50 tuổi, chủ tiệm đồ cổ trên đường Trần Phú, Đà Nẵng"
+        }
+      ],
       "lines": [
         {
           "n": 1,
-          "text": "Trưa nay quán tôi đông khách lắm, mãi đến hơn 14h khách mới vãn bớt."
+          "speaker": "Điều tra viên",
+          "text": "Ông hỏi mua bức tranh khi nào?"
         },
         {
           "n": 2,
-          "text": "Lúc hơn 14h tôi thấy cậu Bảo cùng mấy người bạn mới vào quán gọi cơm."
+          "speaker": "Trần Khắc Định",
+          "text": "Ngày 15/8, tôi trả ba trăm triệu, cụ Hoà không bán. Mua bán thuận tình, tôi về."
         },
         {
           "n": 3,
-          "text": "Lúc tôi bưng đĩa gà lên thì thấy cậu Bảo đang đứng trên ghế loay hoay sờ vào chiếc đồng hồ quả lắc treo tường, bảo là đồng hồ chạy chậm."
+          "speaker": "Điều tra viên",
+          "text": "Sau đó ông có liên lạc với ai trong nhà họ Lương, hay người làm ở từ đường?"
         },
         {
           "n": 4,
-          "text": "Sau đó tôi thấy bạn cậu ấy giơ máy ảnh ra chụp lia lịa rồi cậu ấy lại trèo lên chỉnh lại đồng hồ như cũ."
+          "speaker": "Trần Khắc Định",
+          "text": "Không ai cả. Cụ đã nói không thì tôi thôi."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Trưa 19/8 ông ở đâu?"
+        },
+        {
+          "n": 6,
+          "speaker": "Trần Khắc Định",
+          "text": "Ở tiệm tôi ở Đà Nẵng, tiếp một đoàn khách Nhật, có hoá đơn."
+        }
+      ],
+      "signature": "Người khai: Trần Khắc Định"
+    },
+    {
+      "id": "d11",
+      "stage": 2,
+      "type": "report",
+      "title": "Biên bản xác minh nơi ở trưa 19/8 của Bảo và bà Mai Hương",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản xác minh",
+      "code": "18/XM",
+      "date": "Ngày 20/8/2005",
+      "sections": [
+        {
+          "heading": "1. Lương Gia Bảo",
+          "paragraphs": [
+            "Chủ quán cà phê ven sông Hoài (đường Bạch Đằng) và ông Lê Văn Tâm (người cho Bảo vay tiền) cùng xác nhận: Bảo ngồi ở quán **từ khoảng 12 giờ đến 12 giờ 45** để xin gia hạn nợ, không rời bàn.",
+            "Quán cách giếng Bá Lễ khoảng 600 m, cách từ đường họ Lương khoảng 500 m."
+          ]
+        },
+        {
+          "heading": "2. Lương Thị Mai Hương",
+          "paragraphs": [
+            "Bà Nguyễn Thị Lựu, trưởng ban hội đồng hương, và hai người trong ban xác nhận: bà Mai Hương ở chùa Cầu lo cỗ **từ 11 giờ 45 đến 13 giờ 15**, không rời đi."
+          ]
+        }
+      ],
+      "signers": [
+        {
+          "role": "Điều tra viên",
+          "name": "Đại uý Phan Thanh Tùng"
         }
       ]
     },
     {
-      "id": "d15",
+      "id": "d12",
+      "stage": 2,
+      "type": "report",
+      "title": "Biên bản xác minh nơi ở trưa 19/8 của ông Trần Khắc Định",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản xác minh",
+      "code": "19/XM",
+      "date": "Ngày 20/8/2005",
+      "sections": [
+        {
+          "heading": "Nội dung",
+          "paragraphs": [
+            "Hai nhân viên tiệm và hướng dẫn viên đoàn khách Nhật xác nhận: ông Định có mặt ở tiệm tại Đà Nẵng **từ 10 giờ 30 đến 13 giờ 30** ngày 19/8. Hoá đơn bán một bình gốm lúc 12 giờ 05 có chữ ký của ông.",
+            "Đà Nẵng cách Hội An khoảng 30 km."
+          ]
+        }
+      ],
+      "signers": [
+        {
+          "role": "Điều tra viên",
+          "name": "Đại uý Phan Thanh Tùng"
+        }
+      ]
+    },
+    {
+      "id": "d13",
+      "stage": 2,
+      "type": "evidence",
+      "title": "Biên bản trục vớt vật chứng dưới giếng Bá Lễ",
+      "code": "05/TV",
+      "image": "images/d13-ong-nhua.webp",
+      "imageCaption": "Ống nhựa PVC phi 90 và sợi cước đen vớt lên từ giếng Bá Lễ sáng 20/8.",
+      "paragraphs": [
+        "**1. Thành giếng.** Một sợi **cước câu màu đen, đường kính 0,8 mm**, buộc vào khe đá ong phía trong thành giếng, cách miệng giếng 40 cm, khó thấy từ trên nhìn xuống.",
+        "**2. Dưới nước.** Đầu kia sợi cước buộc một **ống nhựa PVC màu xám, đường kính 90 mm, dài 1 m**, treo lơ lửng dưới mặt nước khoảng 3 m. Hai đầu bịt **nắp ren**, quấn **băng keo chống thấm**.",
+        "Trong ống: bức tranh lụa \"Thập mục ngưu đồ\" cuộn tròn, khô ráo, nguyên vẹn.",
+        "**3. Quanh miệng giếng.** Bậc đá và chân thành giếng phủ bùn vàng dẻo lẫn rêu xanh, có dấu dép nhựa bị nhoè."
+      ]
+    },
+    {
+      "id": "d14",
       "stage": 3,
       "type": "report",
-      "title": "Biên bản ghi lời khai bổ sung của Lương Gia Bảo",
-      "date": "19h30 ngày 19/08/2005",
-      "content": "**LỜI THÚ NHẬN CỦA LƯƠNG GIA BẢO**\n\n'Tôi nợ cá độ bóng đá 200 triệu bị giang hồ đe dọa chặt ngón tay nếu không trả trước rằm. Tôi biết cả nhà đi chùa Cầu trưa nay nên mở cửa sau lấy bức tranh, cho vào ống nhựa chuẩn bị sẵn thả xuống giếng Bá Lễ để tránh công an kiểm tra đồ đạc khi rời phố cổ. Đến hơn 14h chiều tôi mới đến quán cơm gà vặn ngược đồng hồ lại 12h15 để chụp ảnh giả làm chứng cứ ngoại phạm...'"
+      "title": "Kết luận phân tích bóng nắng trên tấm ảnh ngoại phạm",
+      "header": [
+        "Phòng Kỹ thuật hình sự",
+        "Công an tỉnh Quảng Nam"
+      ],
+      "heading": "Kết luận giám định",
+      "code": "88/KTHS",
+      "date": "Ngày 23/8/2005",
+      "sections": [
+        {
+          "heading": "1. Hiện trường chụp ảnh",
+          "paragraphs": [
+            "Cửa sổ song gỗ của quán cơm gà bà Tư **quay về hướng tây** (đo la bàn: 268°). Bậu cửa cao 0,9 m, mép trên cao 1,9 m so với nền."
+          ]
+        },
+        {
+          "heading": "2. Mặt trời ngày 19/8/2005 tại Hội An",
+          "paragraphs": [
+            "Giữa trưa thật khoảng 11 giờ 50. **Lúc 12 giờ 15, mặt trời cao khoảng 83°**, gần đỉnh đầu, còn lệch về phía nam: nắng không thể rọi qua cửa sổ hướng tây vào sâu trong quán.",
+            "Vệt nắng có mép xa cách chân tường 1,6 m đòi hỏi mặt trời đứng ở phía tây, cao khoảng 50°. Ngày 19/8 tại Hội An, điều đó chỉ xảy ra **khoảng từ 14 giờ 20 đến 14 giờ 40**."
+          ]
+        },
+        {
+          "heading": "3. Kết luận",
+          "paragraphs": [
+            "Tấm ảnh được chụp vào buổi chiều, khoảng 14 giờ 20 – 14 giờ 40. Kim đồng hồ trong ảnh (12 giờ 15) không phải giờ chụp."
+          ]
+        }
+      ],
+      "signature": "Giám định viên: Thiếu tá Hồ Minh Quân"
+    },
+    {
+      "id": "d15",
+      "stage": 3,
+      "type": "testimony",
+      "title": "Lời khai của bà Huỳnh Thị Tư (chủ quán cơm gà)",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "09 giờ 00 ngày 22/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Huỳnh Thị Tư, 58 tuổi, chủ quán cơm gà phố Phan Chu Trinh"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Trưa 19/8 cậu Trực có ăn ở quán bà không?"
+        },
+        {
+          "n": 2,
+          "speaker": "Huỳnh Thị Tư",
+          "text": "Trưa thì không. Trưa rằm quán đông, toàn người quen đi lễ về, tôi nhớ không có cậu. Gần hai giờ chiều quán vắng cậu mới tới, đi với thằng Châu xích lô."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Đồng hồ quán hôm đó chạy đúng không?"
+        },
+        {
+          "n": 4,
+          "speaker": "Huỳnh Thị Tư",
+          "text": "Đúng chớ, sáng nào tôi cũng lên dây. Cậu Trực ngồi ngay bàn dưới đồng hồ, còn đứng dậy mở cửa kính đồng hồ ra coi, khen đồng hồ Pháp đẹp. Lúc đó tôi đang trong bếp."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Bà có thấy chụp ảnh?"
+        },
+        {
+          "n": 6,
+          "speaker": "Huỳnh Thị Tư",
+          "text": "Có nghe \"tách\" một cái lúc tôi đang dọn. Ra thì thấy hai đứa đang cười."
+        }
+      ],
+      "signature": "Người khai: Huỳnh Thị Tư"
+    },
+    {
+      "id": "d16",
+      "stage": 3,
+      "type": "testimony",
+      "title": "Lời khai của anh Lê Văn Châu (đạp xích lô)",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "10 giờ 30 ngày 22/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Lê Văn Châu, 33 tuổi, đạp xích lô ở phố cổ"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Ai rủ anh đi ăn hôm 19/8?"
+        },
+        {
+          "n": 2,
+          "speaker": "Lê Văn Châu",
+          "text": "Anh Trực. Gần hai giờ chiều anh ghé bến xích lô rủ đi ăn cơm gà, nói anh bao."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Ai chụp tấm ảnh?"
+        },
+        {
+          "n": 4,
+          "speaker": "Lê Văn Châu",
+          "text": "Anh Trực đưa máy cho tôi, dặn chụp sao cho thấy cái đồng hồ, nói để làm kỷ niệm cái đồng hồ đẹp. Tôi bấm một tấm."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Lúc đó đồng hồ chỉ mấy giờ?"
+        },
+        {
+          "n": 6,
+          "speaker": "Lê Văn Châu",
+          "text": "Tôi không để ý. Chỉ thấy anh Trực vừa ngồi xuống sau khi đứng coi đồng hồ."
+        }
+      ],
+      "signature": "Người khai: Lê Văn Châu"
+    },
+    {
+      "id": "d17",
+      "stage": 3,
+      "type": "receipt",
+      "title": "Hoá đơn tiệm kim khí Phước Thành ngày 18/8/2005",
+      "shop": "Tiệm kim khí – điện nước Phước Thành",
+      "address": "Phố Lê Lợi, Hội An",
+      "fields": [
+        {
+          "label": "Ngày",
+          "value": "18/8/2005, 16 giờ"
+        },
+        {
+          "label": "Khách",
+          "value": "Anh Trực thợ mộc (ghi sổ nợ)"
+        }
+      ],
+      "items": [
+        {
+          "name": "Ống nhựa PVC phi 90, cắt 1 m",
+          "qty": 1,
+          "price": "35.000"
+        },
+        {
+          "name": "Nắp bịt ren phi 90",
+          "qty": 2,
+          "price": "24.000"
+        },
+        {
+          "name": "Băng keo chống thấm",
+          "qty": 1,
+          "price": "8.000"
+        },
+        {
+          "name": "Cước câu đen 0,8 mm (cuộn 50 m)",
+          "qty": 1,
+          "price": "20.000"
+        }
+      ],
+      "total": "87.000 đồng",
+      "footer": [
+        "Chủ tiệm ghi chú: khách hỏi loại nắp nào \"kín nước tuyệt đối\"."
+      ]
+    },
+    {
+      "id": "d18",
+      "stage": 4,
+      "type": "evidence",
+      "title": "Biên bản khám xét nhà và xưởng của Nguyễn Văn Trực",
+      "code": "22/KX",
+      "image": "images/d18-tang-vat.webp",
+      "imageCaption": "Đôi dép bám bùn, cuộn cước câu và tấm bao lam chưa sơn thu ở xưởng của Trực.",
+      "paragraphs": [
+        "**1. Đôi dép.** Một đôi dép nhựa cỡ 41, **đế bám bùn vàng lẫn rêu xanh** đã khô.",
+        "**2. Túi đồ nghề.** Cuộn cước câu đen 0,8 mm còn khoảng 44 m; cuộn băng keo chống thấm cùng loại trên ống nhựa; một dao rọc giấy.",
+        "**3. Ống nhựa.** Ở xưởng và ở công trình từ đường họ Lương **không có đoạn ống PVC phi 90 nào**, cũng không có máng thoát nước mới lắp.",
+        "**4. Tấm bao lam cửa hông.** Để ở góc xưởng, **chưa cạo, chưa sơn**."
+      ]
+    },
+    {
+      "id": "d19",
+      "stage": 4,
+      "type": "testimony",
+      "title": "Lời khai lần hai của Nguyễn Văn Trực",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "14 giờ 00 ngày 23/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Nguyễn Văn Trực, thợ mộc"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Anh mua ống nhựa phi 90, nắp ren và cước câu ngày 18/8 làm gì?"
+        },
+        {
+          "n": 2,
+          "speaker": "Nguyễn Văn Trực",
+          "text": "Làm máng thoát nước mái hiên từ đường, tôi lắp rồi. Cước thì để câu cá."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Đế dép anh bám bùn giếng Bá Lễ."
+        },
+        {
+          "n": 4,
+          "speaker": "Nguyễn Văn Trực",
+          "text": "Giếng Bá Lễ cả phố ra múc nước, tôi múc nước pha trà mỗi ngày."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Tấm bao lam tháo về để sơn, bốn ngày rồi vẫn chưa sơn?"
+        },
+        {
+          "n": 6,
+          "speaker": "Nguyễn Văn Trực",
+          "text": "Mùa mưa, sơn không khô, tôi để đó."
+        }
+      ],
+      "signature": "Người khai: Nguyễn Văn Trực"
+    },
+    {
+      "id": "d20",
+      "stage": 4,
+      "type": "testimony",
+      "title": "Lời khai lần hai của ông Trần Khắc Định",
+      "header": [
+        "Công an thị xã Hội An",
+        "Đội Cảnh sát hình sự"
+      ],
+      "heading": "Biên bản ghi lời khai",
+      "date": "09 giờ 00 ngày 24/8/2005",
+      "fields": [
+        {
+          "label": "Người khai",
+          "value": "Trần Khắc Định, chủ tiệm đồ cổ"
+        }
+      ],
+      "lines": [
+        {
+          "n": 1,
+          "speaker": "Điều tra viên",
+          "text": "Ông nói sau 15/8 không ai liên lạc với ông. Bưu điện có cuộc gọi từ Hội An tới tiệm ông tối 18/8."
+        },
+        {
+          "n": 2,
+          "speaker": "Trần Khắc Định",
+          "text": "Tôi xin khai lại. Tối 18/8 thợ Trực gọi tới tiệm, hỏi nếu có người mang tranh lụa nhà họ Lương tới, không giấy tờ, thì tôi trả bao nhiêu. Tôi nói đồ không giấy tờ tôi không mua, rồi cúp máy."
+        },
+        {
+          "n": 3,
+          "speaker": "Điều tra viên",
+          "text": "Sao ông giấu?"
+        },
+        {
+          "n": 4,
+          "speaker": "Trần Khắc Định",
+          "text": "Tôi sợ dính vào. Buôn đồ cổ mà dính chuyện trộm thì mất nghề."
+        },
+        {
+          "n": 5,
+          "speaker": "Điều tra viên",
+          "text": "Trực còn hỏi gì nữa?"
+        },
+        {
+          "n": 6,
+          "speaker": "Trần Khắc Định",
+          "text": "Nó hỏi ở Sài Gòn ai mua đồ không giấy tờ. Tôi không chỉ."
+        }
+      ],
+      "signature": "Người khai: Trần Khắc Định"
+    },
+    {
+      "id": "d21",
+      "stage": 4,
+      "type": "report",
+      "title": "Kết luận giám định tranh, ống nhựa, cước và bùn",
+      "header": [
+        "Phòng Kỹ thuật hình sự",
+        "Công an tỉnh Quảng Nam"
+      ],
+      "heading": "Kết luận giám định",
+      "code": "91/KTHS",
+      "date": "Ngày 25/8/2005",
+      "sections": [
+        {
+          "heading": "1. Bức tranh",
+          "paragraphs": [
+            "Là bản gốc: lụa dệt tay cũ, son triện \"Lương tộc\", mép cắt khớp với phần lụa còn dính trên trục treo ở từ đường."
+          ]
+        },
+        {
+          "heading": "2. Ống nhựa",
+          "paragraphs": [
+            "**Vân tay của Nguyễn Văn Trực** trên mặt trong lớp băng keo chống thấm và trên một nắp ren."
+          ]
+        },
+        {
+          "heading": "3. Sợi cước",
+          "paragraphs": [
+            "Cước trong giếng cùng loại với cuộn trong túi đồ nghề của Trực; **đầu cắt của sợi cước khớp với đầu cắt của cuộn cước**."
+          ]
+        },
+        {
+          "heading": "4. Bùn",
+          "paragraphs": [
+            "Bùn trên đế dép của Trực cùng thành phần với bùn ở bậc đá giếng Bá Lễ (đất sét vàng lẫn rêu và vụn đá ong)."
+          ]
+        }
+      ],
+      "signature": "Giám định viên: Thiếu tá Hồ Minh Quân"
     }
   ],
   "questions": [
     {
       "id": "q1",
       "stage": 1,
-      "type": "evidence",
-      "title": "Dấu vết tại hiện trường và lối thoát ra giếng Bá Lễ",
-      "intro": "Bức tranh lụa cổ 'Thập mục ngưu đồ' bị mất trộm giữa ban ngày tại từ đường họ Lương. Hãy phân tích các dấu vết vật lý ban đầu.",
-      "prompt": "Ghim 2 tài liệu chỉ ra lối thoát hiểm phía sau từ đường và dấu vết khả nghi dính bùn rêu bên bờ giếng cổ Bá Lễ.",
-      "need": 2,
+      "type": "choice",
+      "title": "Vào bằng lối nào?",
+      "prompt": "Cửa chính khoá nguyên, cả hai chìa theo người lên chùa. Theo hồ sơ, kẻ trộm đã vào từ đường bằng cách nào?",
+      "options": [
+        "Kẻ trộm có chìa khoá riêng, mở khoá móc cửa chính, vào lấy tranh rồi khoá lại như cũ, sau đó kéo then cửa hông để đánh lạc hướng.",
+        "Kẻ trộm đứng ở hẻm bên, gỡ góc tấm cót che ô bao lam đã tháo, luồn tay qua khe 12 cm xuống kéo then, rồi vào bằng cửa hông.",
+        "Kẻ trộm trèo qua mái ngói từ nhà bên cạnh, tụt xuống sân trong, lấy tranh rồi kéo then cửa hông từ bên trong để thoát ra hẻm."
+      ],
       "answer": [
-        "d02",
-        "d03"
+        1
       ],
+      "nudges": {
+        "0": {
+          "message": "Cụ Hoà nói cả hai chìa đều theo người lên chùa. Biên bản ghi gì về ô bao lam?"
+        },
+        "2": {
+          "message": "Biên bản có ghi dấu vết nào trên mái hay sân trong không? Hãy xem ô bao lam."
+        }
+      },
       "hints": [
-        "Biên bản khám nghiệm hiện trường mô tả cánh cửa hậu từ đường dẫn ra ngõ giếng Bá Lễ.",
-        "Ảnh chụp miệng giếng cổ ghi lại vết trượt bùn rêu và dấu dây thừng cọ sát."
+        "Đọc biên bản khám nghiệm và lời cụ Hoà.",
+        "Ô bao lam trên cửa hông đang thế nào? Từ đó với tới đâu?",
+        "d02: ô bao lam đã tháo, tấm cót bị gỡ một góc, khe 12 cm, luồn tay tới then cửa (55 cm), mép khe có vết trầy mới. d04 dòng 2: cụ cài then cửa hông từ bên trong."
       ],
+      "solved": "Kẻ trộm vào qua cửa hông, nhờ ô bao lam vừa bị tháo ra. Ai biết chỗ hở ấy?",
       "explanation": [
-        "Tài liệu d02 ghi nhận cửa hậu từ đường mở hé, có dấu chân dính rêu ướt.",
-        "Tài liệu d03 phát hiện thành giếng cổ Bá Lễ có vết ma sát dây thừng mới và vết rêu bị gạt trầy."
+        {
+          "title": "Cửa chính",
+          "body": [
+            "d02: khoá móc nguyên. d04 dòng 4: hai chìa đều ở chùa."
+          ]
+        },
+        {
+          "title": "Ô bao lam",
+          "body": [
+            "d02: tháo ra, che cót, cót gỡ một góc, khe 12 cm, luồn tay kéo được then."
+          ]
+        },
+        {
+          "title": "Tháo khi nào",
+          "body": [
+            "d04 dòng 6: thợ Trực tháo hôm 17/8."
+          ]
+        }
       ]
     },
     {
       "id": "q2",
-      "stage": 2,
-      "type": "line",
-      "title": "Bằng chứng ngoại phạm của người thân cận",
-      "intro": "Các đối tượng có khả năng tiếp cận từ đường đều được lấy lời khai về lịch trình trưa ngày rằm.",
-      "prompt": "Đối chiếu lời khai của các đối tượng liên quan với thời gian biểu trong ngày rằm, hãy chỉ ra dòng lời khai khẳng định có mặt liên tục tại quán cơm gà từ 11h30 đến 13h30 chiều nhằm tạo bằng chứng ngoại phạm?",
+      "stage": 1,
+      "type": "evidence",
+      "need": 2,
+      "title": "Mười hai giờ mười",
+      "prompt": "Ghim 2 tài liệu cho thấy bức tranh bị mang đi lúc nào và về hướng nào.",
       "answer": [
-        "d06:003"
+        "d04",
+        "d06"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d01"
+          ],
+          "near": true,
+          "message": "Báo chỉ nhắc lại. Cần lời của chính người chứng kiến và người cho biết nhà vắng lúc nào."
+        },
+        {
+          "any": [
+            "d05"
+          ],
+          "near": true,
+          "message": "Bà Mai Hương nói về người rời chùa. Ai thấy chiếc ống nhựa?"
+        }
       ],
       "hints": [
-        "Rà soát lời khai của người cháu đích tôn về địa điểm ăn trưa.",
-        "Tìm câu khẳng định ngồi ăn cơm gà và uống bia suốt 2 tiếng không rời quán."
+        "Một lời khai của chủ nhà, một lời khai của người bán hàng.",
+        "Nhà vắng từ mấy giờ đến mấy giờ? Ai thấy gì lúc giữa trưa?",
+        "d04 dòng 2: nhà vắng 11:30–13:20. d06 dòng 2: 12:10 người đội nón lá ôm ống nhựa dài một thước đi vào ngõ giếng Bá Lễ, mười phút sau ra tay không."
       ],
+      "solved": "Khoảng 12 giờ 10, bức tranh được mang trong một ống nhựa ra giếng Bá Lễ.",
       "explanation": [
-        "Tại d06 dòng 003, Lương Gia Bảo khai: 'Từ đúng 11h30 đến tận 13h30 chiều tôi ngồi ăn cơm gà và uống bia một mình tại quán bà Buội phố Phan Chu Trinh, suốt thời gian đó tôi không rời quán nửa bước'."
+        {
+          "title": "Nhà vắng",
+          "body": [
+            "d04 dòng 2: từ 11:30 đến 13:20."
+          ]
+        },
+        {
+          "title": "Ống nhựa",
+          "body": [
+            "d06 dòng 2: 12:10, ống nhựa xám dài một thước, đi vào ngõ giếng."
+          ]
+        },
+        {
+          "title": "Tay không",
+          "body": [
+            "d06 dòng 6: mười phút sau đi ra tay không, không có xô múc nước."
+          ]
+        }
       ]
     },
     {
       "id": "q3",
       "stage": 2,
-      "type": "evidence",
-      "title": "Bức ảnh chụp ngoại phạm và cấu trúc bảo vật",
-      "intro": "Nghi phạm đưa ra một bức ảnh chụp đĩa cơm gà trên bàn ăn có ánh nắng chiếu xiên để làm bằng chứng ngoại phạm.",
-      "prompt": "Ghim 2 tài liệu phản ánh quy cách kích thước bảo vật bị đánh cắp và bức ảnh cung cấp bằng chứng ngoại phạm của người tình nghi.",
-      "need": 2,
+      "type": "line",
+      "title": "Cuộc điện thoại giữa lễ",
+      "prompt": "Chỉ ra dòng khai bị lời người nhà và biên bản xác minh bác bỏ.",
       "answer": [
-        "d05",
-        "d07"
+        "d07:002"
       ],
+      "nudges": {
+        "d07:006": {
+          "message": "Câu này chưa có tài liệu nào bác ở vòng này. Tìm câu về trưa 19/8."
+        }
+      },
       "hints": [
-        "Biên bản định giá và mô tả bức tranh cổ vẽ trên lụa tơ tằm cổ.",
-        "Bức ảnh ngoại phạm chụp người tình nghi ngồi bên bàn ăn có bóng nắng chiếu xiên qua khung cửa sổ."
+        "Bà Mai Hương thấy ai rời chùa?",
+        "Bảo nói gì về trưa 19/8?",
+        "d07 dòng 2: ở chùa từ đầu tới cuối lễ. d05 dòng 4: Bảo đi ra lúc mười hai giờ kém năm. d11: Bảo ở quán cà phê sông Hoài 12:00–12:45."
       ],
+      "solved": "Bảo nói dối vì xấu hổ chuyện đi xin khất nợ. Nhưng chính lời xác minh ấy cho anh ngoại phạm.",
       "explanation": [
-        "Tài liệu d05 mô tả bức tranh lụa có kích thước 1.2m cuộn tròn trong ống bảo quản.",
-        "Tài liệu d07 là bức ảnh ngoại phạm mà Bảo dùng để chứng minh thời gian ngồi ở quán."
+        {
+          "title": "Câu khai",
+          "body": [
+            "d07 dòng 2: ở chùa suốt buổi lễ."
+          ]
+        },
+        {
+          "title": "Bị bác",
+          "body": [
+            "d05 dòng 4: rời chùa khoảng 11:55. d11: ngồi quán cà phê sông Hoài 12:00–12:45."
+          ]
+        },
+        {
+          "title": "Nhưng",
+          "body": [
+            "d11: chủ quán và người cho vay xác nhận Bảo không rời bàn."
+          ]
+        }
       ]
     },
     {
       "id": "q4",
-      "stage": 3,
-      "type": "evidence",
-      "title": "Vạch trần góc bóng nắng và vật chứng giếng Bá Lễ",
-      "intro": "Phân tích khoa học hình sự về góc bóng nắng và việc trục vớt lòng giếng đã lật tẩy toàn bộ màn kịch.",
-      "prompt": "Ghim 3 tài liệu chứng minh sự mâu thuẫn thời gian qua góc bóng đổ quang học, công cụ chống thấm nước nghi phạm đã mua sắm và vị trí thu hồi bảo vật nguyên vẹn.",
-      "need": 3,
+      "stage": 2,
+      "type": "choice",
+      "multiple": true,
+      "cards": [
+        "bao",
+        "truc",
+        "dinh",
+        "huong"
+      ],
+      "title": "Ai có người làm chứng?",
+      "prompt": "Chọn **tất cả** những người được **người khác** xác nhận đang ở nơi khác lúc 12 giờ 10.",
+      "options": [
+        "Lương Gia Bảo",
+        "Nguyễn Văn Trực",
+        "Trần Khắc Định",
+        "Lương Thị Mai Hương"
+      ],
       "answer": [
-        "d10",
-        "d11",
-        "d12"
+        0,
+        2,
+        3
       ],
+      "nudges": {
+        "1": {
+          "message": "Trực chỉ đưa ra một tấm ảnh. Đã có ai xác nhận anh ở quán lúc 12:10 chưa?"
+        }
+      },
       "hints": [
-        "Bản phân tích thiên văn học chứng minh góc bóng nắng trong ảnh thuộc về khung giờ 14h20 chứ không phải 12h15 trưa.",
-        "Hóa đơn bán lẻ ghi nhận việc mua ống nhựa PVC phi 90 có nắp bịt cao su chống nước.",
-        "Biên bản trục vớt vật chứng dưới lòng giếng cổ Bá Lễ."
+        "Đọc hai biên bản xác minh.",
+        "Ai được người khác xác nhận? Ai chỉ có một tấm ảnh?",
+        "d11: Bảo ở quán cà phê 12:00–12:45, Mai Hương ở chùa 11:45–13:15. d12: Định ở Đà Nẵng 10:30–13:30. Trực chỉ có tấm ảnh (d09)."
       ],
+      "solved": "Ba người có người làm chứng. Chỉ còn tấm ảnh của thợ Trực.",
       "explanation": [
-        "Tài liệu d10 khẳng định bức ảnh d07 được chụp lúc 14h20 chiều, vạch trần Bảo đã nói dối giờ ăn cơm gà.",
-        "Tài liệu d11 thể hiện Bảo đã mua ống nhựa chống nước từ sáng để chuẩn bị giấu tranh.",
-        "Tài liệu d12 ghi nhận trục vớt ống nhựa chứa bức tranh 'Thập mục ngưu đồ' thả chìm dưới giếng Bá Lễ."
+        {
+          "title": "Bảo, Mai Hương",
+          "body": [
+            "d11: chủ quán cà phê, người cho vay; ban hội đồng hương."
+          ]
+        },
+        {
+          "title": "Định",
+          "body": [
+            "d12: nhân viên, hướng dẫn viên, hoá đơn 12:05 ở Đà Nẵng."
+          ]
+        },
+        {
+          "title": "Trực",
+          "body": [
+            "d08, d09: chỉ có một tấm ảnh với chiếc đồng hồ chỉ 12:15."
+          ]
+        }
       ]
     },
     {
       "id": "q5",
       "stage": 3,
+      "type": "evidence",
+      "need": 2,
+      "title": "Vệt nắng trên nền gạch",
+      "prompt": "Trực nói 12 giờ 15 anh đang ngồi ăn cơm. Ghim 2 tài liệu cho thấy khoảnh khắc anh đưa ra làm bằng chứng thực ra xảy ra vào buổi chiều.",
+      "answer": [
+        "d09",
+        "d14"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d15",
+            "d16"
+          ],
+          "near": true,
+          "message": "Lời khai này cho biết giờ Trực tới quán. Câu hỏi muốn chứng minh từ chính tấm ảnh."
+        }
+      ],
+      "hints": [
+        "Một tấm ảnh, một kết luận giám định.",
+        "Trong ảnh nắng in trên nền xa bao nhiêu? Cửa sổ quay hướng nào?",
+        "d09: vệt nắng xa 1,6 m qua cửa sổ. d14: cửa sổ quay hướng tây; lúc 12:15 mặt trời cao 83°, nắng không rọi vào; vệt 1,6 m ứng với khoảng 14:20–14:40."
+      ],
+      "solved": "Tấm ảnh được chụp sau hai giờ chiều. Ai đã vặn kim đồng hồ?",
+      "explanation": [
+        {
+          "title": "Trong ảnh",
+          "body": [
+            "d09: đồng hồ 12:15, vệt nắng xiên dài tới 1,6 m."
+          ]
+        },
+        {
+          "title": "Mặt trời",
+          "body": [
+            "d14: cửa sổ hướng tây; 12:15 mặt trời gần đỉnh đầu, lệch nam."
+          ]
+        },
+        {
+          "title": "Giờ thật",
+          "body": [
+            "d14: khoảng 14:20–14:40."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "stage": 3,
+      "type": "line",
+      "title": "Chiếc đồng hồ Pháp",
+      "prompt": "Chỉ ra dòng khai bị lời chủ quán cơm gà bác bỏ.",
+      "answer": [
+        "d08:004"
+      ],
+      "nudges": {
+        "d08:002": {
+          "near": true,
+          "message": "Chuyện tháo bao lam chưa bị bác ở đây. Tìm câu về giờ ăn cơm."
+        }
+      },
+      "hints": [
+        "Bà Tư nói Trực tới lúc nào?",
+        "Trực nói trưa 19/8 mình ở đâu?",
+        "d08 dòng 4: 12:15 đang ăn cơm gà ở quán bà Tư. d15 dòng 2: trưa không có, gần hai giờ chiều mới tới; dòng 4: Trực mở cửa kính đồng hồ."
+      ],
+      "solved": "Trực tới quán gần hai giờ chiều, mở cửa kính đồng hồ, rồi bảo bạn chụp ảnh cho thấy cái đồng hồ.",
+      "explanation": [
+        {
+          "title": "Câu khai",
+          "body": [
+            "d08 dòng 4: 12:15 đang ăn ở quán bà Tư."
+          ]
+        },
+        {
+          "title": "Bị bác",
+          "body": [
+            "d15 dòng 2: trưa không có cậu, gần hai giờ chiều mới tới."
+          ]
+        },
+        {
+          "title": "Đồng hồ",
+          "body": [
+            "d15 dòng 4: Trực mở cửa kính đồng hồ. d16 dòng 4: dặn chụp sao cho thấy đồng hồ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "stage": 3,
+      "type": "evidence",
+      "need": 2,
+      "title": "Nắp ren kín nước",
+      "prompt": "Ghim 2 tài liệu cho thấy ai đã mua đúng những thứ tìm thấy dưới giếng Bá Lễ.",
+      "answer": [
+        "d13",
+        "d17"
+      ],
+      "nudges": [
+        {
+          "any": [
+            "d06"
+          ],
+          "near": true,
+          "message": "Bà Sáu thấy chiếc ống. Cần biết dưới giếng có gì và ai mua chúng."
+        }
+      ],
+      "hints": [
+        "Một biên bản trục vớt, một hoá đơn.",
+        "Dưới giếng có những gì? Ai mua đúng những thứ ấy ngày 18/8?",
+        "d13: ống PVC phi 90 dài 1 m, hai nắp ren, băng keo chống thấm, cước đen 0,8 mm. d17: 18/8 anh Trực thợ mộc mua đủ bốn thứ, hỏi nắp \"kín nước tuyệt đối\"."
+      ],
+      "solved": "Một ngày trước rằm, thợ Trực đã mua đủ bộ đồ để giấu bức tranh dưới nước.",
+      "explanation": [
+        {
+          "title": "Dưới giếng",
+          "body": [
+            "d13: ống phi 90 dài 1 m, hai nắp ren, băng keo, cước đen 0,8 mm."
+          ]
+        },
+        {
+          "title": "Hoá đơn",
+          "body": [
+            "d17: 18/8, anh Trực thợ mộc, đủ bốn món."
+          ]
+        },
+        {
+          "title": "Kín nước",
+          "body": [
+            "d17: khách hỏi loại nắp \"kín nước tuyệt đối\"."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "stage": 4,
+      "type": "line",
+      "title": "Máng thoát nước",
+      "prompt": "Chỉ ra dòng khai bị biên bản khám xét bác bỏ.",
+      "answer": [
+        "d19:002"
+      ],
+      "nudges": {
+        "d19:004": {
+          "near": true,
+          "message": "Bùn trên dép còn cần giám định. Tìm câu bị khám xét bác thẳng."
+        },
+        "d19:006": {
+          "near": true,
+          "message": "Tấm bao lam chưa sơn rất đáng ngờ, nhưng câu ấy chỉ là lời giải thích. Tìm câu về ống nhựa."
+        }
+      },
+      "hints": [
+        "Ống nhựa phi 90 có ở công trình không?",
+        "Trực nói đã dùng ống nhựa làm gì?",
+        "d19 dòng 2: làm máng thoát nước mái hiên từ đường, đã lắp. d18: ở xưởng và công trình không có ống phi 90 nào, không có máng mới lắp."
+      ],
+      "solved": "Ống nhựa Trực mua không ở công trình. Nó ở dưới giếng Bá Lễ.",
+      "explanation": [
+        {
+          "title": "Câu khai",
+          "body": [
+            "d19 dòng 2: làm máng thoát nước, đã lắp."
+          ]
+        },
+        {
+          "title": "Bị bác",
+          "body": [
+            "d18: không có ống phi 90, không có máng mới."
+          ]
+        },
+        {
+          "title": "Giám định",
+          "body": [
+            "d21: vân tay Trực trên băng keo và nắp ren; đầu cắt cước khớp cuộn của Trực."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "stage": 4,
       "type": "choice",
-      "title": "Bản kết luận điều tra toàn diện vụ án giếng Bá Lễ Hội An",
-      "intro": "Toàn bộ chuỗi chứng cứ từ vết rêu thành giếng, góc bóng nắng thiên văn đến biên bản trục vớt đã khép lại vụ án.",
-      "prompt": "Dựa trên toàn bộ hồ sơ vụ án, ai là kẻ đã lấy cắp bức tranh cổ 'Thập mục ngưu đồ', bằng thủ đoạn nào và vì động cơ gì?",
+      "title": "Vì sao lại là thợ Trực?",
+      "prompt": "Theo hồ sơ, điều gì đẩy người thợ mộc tới việc lấy bức tranh?",
       "options": [
-        "Lương Gia Bảo do nợ cá độ 200 triệu đồng bị đe dọa, đã lợi dụng lúc gia đình dự lễ chùa Cầu để mở cửa sau trộm tranh, cuộn vào ống nhựa PVC chống nước giấu dưới giếng Bá Lễ, rồi đến quán cơm gà chỉnh lùi kim đồng hồ lúc chiều tà để tạo ngoại phạm giả.",
-        "Thợ mộc Nguyễn Văn Trực do túng thiếu tiền bạc khi sửa chữa vì kèo từ đường, đã lén mở cửa hông lấy trộm tranh lụa, dùng ống nhựa thả xuống giếng Bá Lễ chờ cơ hội bán cho lái buôn Định, sau đó cố tình ra quán nước mía đầu phố ngồi uống nước để tạo ngoại phạm.",
-        "Thương lái Trần Khắc Định do bị cụ tộc trưởng từ chối bán tranh giá 300 triệu, đã câu kết với kẻ gian mở khóa sau từ đường lấy trộm cổ vật đem thả xuống lòng giếng cổ Bá Lễ, đồng thời cố tình ngồi sảnh khách sạn Riverside suốt buổi trưa để qua mắt công an thị xã.",
-        "Chủ quán cơm gà phố Phan Chu Trinh thông đồng cùng Lương Gia Bảo, trực tiếp nhận giấu bức tranh lụa cổ sau chái bếp rồi tự tay chỉnh lùi kim đồng hồ quả lắc về 12h15 để chụp ảnh che giấu hành vi trộm cắp cho Bảo nhằm chia chác số tiền bán cổ vật ra nước ngoài."
+        "Trực bị cụ Hoà giữ mười lăm triệu tiền công, lại nghe ông Định trả ba trăm triệu; anh tháo bao lam tạo lối vào, rồi tối 18/8 gọi hỏi giá bán tranh không giấy tờ.",
+        "Trực được Bảo thuê lấy tranh để trả nợ cá độ; Bảo chia cho anh một nửa, còn việc gọi điện cho ông Định là do Bảo nhờ anh hỏi giá hộ.",
+        "Trực muốn trả thù việc bị nghi tráo gỗ, định giấu bức tranh một thời gian cho cụ Hoà khổ sở rồi trả lại, không hề có ý bán cho ai."
       ],
       "answer": [
         0
       ],
+      "nudges": {
+        "1": {
+          "message": "Có tài liệu nào nối Bảo với Trực không? Trưa 19/8 Bảo ở đâu (d11)?"
+        },
+        "2": {
+          "message": "Ông Định kể Trực hỏi gì tối 18/8 (d20)?"
+        }
+      },
       "hints": [
-        "Xem xét đối tượng nào có nợ nần cờ bạc, có tên trên hóa đơn mua ống nhựa PVC và có vết bùn rêu giếng trên giày.",
-        "Đối chiếu bức ảnh góc bóng nắng do nghi phạm chụp với phân tích quang học của chuyên gia thiên văn."
+        "Đọc lời cụ Hoà và lời khai lần hai của ông Định.",
+        "Trực nghe được gì hôm 15/8? Tối 18/8 Trực hỏi ông Định điều gì?",
+        "d04: giữ mười lăm triệu tiền công; Trực nghe ông Định trả ba trăm triệu. d20: tối 18/8 Trực gọi hỏi giá tranh họ Lương không giấy tờ."
       ],
+      "solved": "Trực định bán bức tranh.",
       "explanation": [
-        "Lương Gia Bảo là thủ phạm duy nhất. Y lên kế hoạch tinh vi dùng ống nhựa bảo quản tranh dưới nước và lợi dụng góc bóng nắng để ngụy tạo ngoại phạm nhưng đã bị khoa học hình sự lật tẩy."
+        {
+          "title": "Tiền công",
+          "body": [
+            "d04 dòng 10: cụ Hoà giữ mười lăm triệu."
+          ]
+        },
+        {
+          "title": "Ba trăm triệu",
+          "body": [
+            "d04 dòng 8: Trực nghe ông Định trả giá."
+          ]
+        },
+        {
+          "title": "Hỏi giá",
+          "body": [
+            "d20: tối 18/8 gọi hỏi giá tranh không giấy tờ, hỏi người mua ở Sài Gòn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q-accuse",
+      "stage": 4,
+      "type": "choice",
+      "cards": [
+        "bao",
+        "truc",
+        "dinh",
+        "huong"
+      ],
+      "title": "Chỉ mặt kẻ trộm",
+      "prompt": "Ai đã lấy bức tranh lụa khỏi từ đường họ Lương trưa rằm tháng Bảy?",
+      "options": [
+        "Lương Gia Bảo",
+        "Nguyễn Văn Trực",
+        "Trần Khắc Định",
+        "Lương Thị Mai Hương"
+      ],
+      "answer": [
+        1
+      ],
+      "nudges": {
+        "0": {
+          "message": "Bảo nói dối, nhưng 12:00–12:45 anh ngồi ở quán cà phê có người làm chứng (d11)."
+        },
+        "2": {
+          "message": "Ông Định ở Đà Nẵng cả trưa (d12), và đã từ chối mua đồ không giấy tờ (d20)."
+        },
+        "3": {
+          "message": "Bà Mai Hương ở chùa Cầu suốt buổi lễ (d11)."
+        }
+      },
+      "hints": [
+        "Ai biết chỗ hở trên cửa hông? Ai có tấm ảnh với chiếc đồng hồ?",
+        "Ai mua ống nhựa, nắp ren và cước câu?",
+        "Trực: tháo bao lam (d04, d18), ảnh chụp sau 14:20 (d09, d14, d15), mua đồ (d17), vân tay, cước, bùn (d21)."
+      ],
+      "solved": "Nguyễn Văn Trực.",
+      "explanation": [
+        {
+          "title": "Lối vào",
+          "body": [
+            "d02, d04, d18: tháo bao lam cửa hông \"để sơn\" nhưng không sơn."
+          ]
+        },
+        {
+          "title": "Ngoại phạm giả",
+          "body": [
+            "d09, d14, d15, d16: ảnh chụp sau 14:20, kim đồng hồ bị vặn."
+          ]
+        },
+        {
+          "title": "Dưới giếng",
+          "body": [
+            "d13, d17, d21: ống, nắp, cước mua ngày 18/8; vân tay, đầu cắt cước, bùn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "stage": 4,
+      "type": "choice",
+      "title": "Kết luận điều tra",
+      "prompt": "Chọn bản kết luận đúng với hồ sơ ở mọi chi tiết.",
+      "options": [
+        "Trực tháo bao lam cửa hông từ 17/8 để có lối vào, ngày 18/8 mua ống nhựa, nắp ren, cước câu. Trưa rằm, khi cả nhà ở chùa Cầu, anh luồn tay mở then, cắt tranh, cho vào ống, mang ra thả xuống giếng Bá Lễ lúc 12:10. Gần 14:30 anh vặn kim đồng hồ quán bà Tư về 12:15 và nhờ Châu chụp ảnh làm ngoại phạm.",
+        "Bảo nợ cá độ hai trăm triệu nên lẻn khỏi chùa lúc 11:55, mở cửa hông bằng chìa của bà Mai Hương, lấy tranh giấu xuống giếng Bá Lễ rồi ra quán cà phê sông Hoài làm như đi khất nợ; thợ Trực chỉ bị oan vì tấm ảnh chụp nhầm giờ do đồng hồ quán chạy sai.",
+        "Bà Mai Hương sợ mất quyền trông từ đường vào tay Bảo nên nhờ người lấy tranh trong lúc mình lo cỗ ở chùa, định thay bằng một bức chép ở tiệm tranh của mình; người đó giấu tranh dưới giếng chờ đêm, còn Trực chỉ vô tình mua ống nhựa làm máng nước.",
+        "Ông Định không mua được tranh nên thuê một người ở Hội An lấy trộm, hẹn giấu dưới giếng Bá Lễ để mấy hôm sau chở về Đà Nẵng; người đó vào bằng mái ngói nhà bên, còn tấm ảnh của Trực chỉ là trò đùa của hai người bạn trong quán cơm gà."
+      ],
+      "answer": [
+        0
+      ],
+      "exam": {
+        "examiner": "Kiểm sát viên Đoàn Thị Hạnh",
+        "intro": "Trình bày kết luận trước kiểm sát viên: trả lời lần lượt từng câu hỏi bằng lời của mình. Không dùng được AI thì bấm “Trả lời bằng trắc nghiệm” để chọn bản kết luận đúng."
+      },
+      "nudges": {
+        "1": {
+          "message": "Bảo ngồi ở quán cà phê 12:00–12:45 có người làm chứng (d11); chìa của bà Mai Hương theo bà lên chùa (d04)."
+        },
+        "2": {
+          "message": "Bức tranh dưới giếng là bản gốc (d21); ống nhựa không ở công trình (d18)."
+        },
+        "3": {
+          "message": "Không có dấu vết trên mái (d02); ông Định từ chối đồ không giấy tờ (d20); ống nhựa có vân tay Trực (d21)."
+        }
+      },
+      "hints": [
+        "Đối chiếu: lối vào (d02), giờ chụp ảnh (d14), người mua đồ (d17), vân tay (d21).",
+        "Chỉ một phương án có bao lam, ống nhựa và chiếc đồng hồ bị vặn kim.",
+        "Phương án A."
+      ],
+      "solved": "Hồ sơ khép lại với tên Nguyễn Văn Trực.",
+      "explanation": [
+        {
+          "title": "Chuẩn bị",
+          "body": [
+            "d04, d17: tháo bao lam 17/8, mua ống, nắp, cước 18/8."
+          ]
+        },
+        {
+          "title": "Trưa rằm",
+          "body": [
+            "d02, d06, d13: luồn tay mở then, cắt tranh, 12:10 thả xuống giếng."
+          ]
+        },
+        {
+          "title": "Ngoại phạm",
+          "body": [
+            "d09, d14, d15, d16: ảnh chụp sau 14:20 với kim đồng hồ vặn về 12:15."
+          ]
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "stage": 2,
+      "kicker": "Ngày 20/8/2005 · Giếng Bá Lễ",
+      "title": "Sợi cước đen",
+      "voice": "audio/beat-2.mp3",
+      "paragraphs": [
+        "Bảy giờ sáng, một thợ lặn được thả xuống giếng Bá Lễ. Cùng buổi sáng, bốn người được mời lên đồn.",
+        "Một trong số họ mang theo một tấm ảnh vừa rửa."
+      ]
+    },
+    {
+      "stage": 3,
+      "kicker": "Ngày 22–23/8/2005 · Phố Phan Chu Trinh",
+      "title": "Chiếc đồng hồ Pháp",
+      "voice": "audio/beat-3.mp3",
+      "paragraphs": [
+        "Trong ảnh, chiếc đồng hồ quả lắc chỉ 12 giờ 15. Trên nền gạch, một vệt nắng xiên qua song cửa.",
+        "Đại uý Tùng mang la bàn tới quán cơm gà, rồi ghé tiệm kim khí phố Lê Lợi."
+      ]
+    },
+    {
+      "stage": 4,
+      "kicker": "Ngày 23–25/8/2005 · Xưởng mộc",
+      "title": "Tấm bao lam chưa sơn",
+      "voice": "audio/beat-4.mp3",
+      "paragraphs": [
+        "Một xưởng mộc nhỏ cuối phố, một đôi dép nhựa, một cuộn cước câu.",
+        "Chỉ mặt kẻ trộm. Và giải thích vì sao."
       ]
     }
   ],
   "finale": {
-    "culprit": "Lương Gia Bảo",
-    "text": "Trước sự thật hiển nhiên từ góc bóng nắng thiên văn và tang vật ống tranh được trục vớt nguyên vẹn từ đáy giếng Bá Lễ, Lương Gia Bảo đã hoàn toàn suy sụp và thừa nhận tội lỗi. Bức tranh lụa vô giá của tiền nhân đã được trở về nguyên vẹn trên vách từ đường dòng họ giữa cái nắng vàng rực rỡ của phố cổ Hội An."
-  }
+    "title": "Bóng nắng giếng Bá Lễ",
+    "paragraphs": [
+      "Nguyễn Văn Trực nhận tội khi hai đầu sợi cước được đặt khít vào nhau dưới kính lúp.",
+      "Hôm 15/8, anh đứng dưới hiên từ đường, tay cầm bào, nghe ông khách Đà Nẵng nói con số ba trăm triệu. Mười lăm triệu tiền công của anh vẫn nằm trong tủ cụ Hoà.",
+      "Hai ngày sau, anh tháo tấm bao lam trên cửa hông, che tạm tấm cót. Trưa rằm, khi chuông chùa Cầu đổ, anh chỉ cần luồn một cánh tay.",
+      "Anh tính kỹ tất cả, trừ một điều: chiếc đồng hồ thì vặn được, còn mặt trời thì không. Anh nói: \"Tôi làm nhà cổ hai mươi năm, chưa bao giờ để ý nắng vào cửa nào.\"",
+      "Bức tranh được treo lại trên bàn thờ họ Lương vào ngày rằm tháng Tám. Tấm bao lam cửa hông do một người thợ khác lắp."
+    ]
+  },
+  "epilogue": [
+    {
+      "title": "Nguyễn Văn Trực",
+      "text": "Bị truy tố về tội trộm cắp tài sản. Cụ Hoà vẫn gửi mười lăm triệu tiền công cho vợ con anh."
+    },
+    {
+      "title": "Lương Gia Bảo",
+      "text": "Ông nội trả giúp một nửa món nợ, với điều kiện anh về Hội An học nghề giữ từ đường cùng cô Mai Hương."
+    },
+    {
+      "title": "Trần Khắc Định",
+      "text": "Bị nhắc nhở vì khai không đúng sự thật. Ông xin được chụp ảnh bức tranh để đưa vào sách về tranh thờ xứ Quảng."
+    },
+    {
+      "title": "Lương Thị Mai Hương",
+      "text": "Vẫn giữ chìa khoá từ đường. Cụ Hoà nói thêm mười năm nữa hẵng tính."
+    }
+  ]
 }

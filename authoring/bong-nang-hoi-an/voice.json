@@ -1,0 +1,38 @@
+{
+  "_ghi_chu": "Giọng đọc lấy thẳng chữ từ case.json. Hội An: chỉ có 2 giọng Trung (Quang Sơn, Ngọc Trân) nên dành cho Trực và Mai Hương, còn lại dùng giọng Nam gần nhất; ông Định gốc Hà Nội: giọng Bắc. Chạy: npm run gen-voice -- bong-nang-hoi-an và npm run gen-doc-voice -- bong-nang-hoi-an",
+  "engine": "vieneu",
+  "voices": {
+    "dan": "Thái Sơn",
+    "tung": "Minh Triết",
+    "hoa": "Đức Trí",
+    "huong": "Ngọc Trân",
+    "sau": "Mỹ Duyên",
+    "bao": "Adam",
+    "truc": "Quang Sơn",
+    "dinh": "Thiền Tâm Đức",
+    "tu": "Kim Thanh",
+    "chau": "Adam"
+  },
+  "temperature": 0.8,
+  "clips": [
+    { "id": "intro", "source": "intro", "quotes": ["dan"] },
+    { "id": "beat-2", "source": "beat:2" },
+    { "id": "beat-3", "source": "beat:3" },
+    { "id": "beat-4", "source": "beat:4" },
+    { "id": "finale", "source": "finale", "quotes": [ { "voice": "truc", "before": "[thở dài]" } ] }
+  ],
+  "docs": {
+    "narrator": "dan",
+    "asker": "tung",
+    "speakers": {
+      "Lương Quốc Hoà": "hoa",
+      "Lương Thị Mai Hương": "huong",
+      "Võ Thị Sáu": "sau",
+      "Lương Gia Bảo": "bao",
+      "Nguyễn Văn Trực": "truc",
+      "Trần Khắc Định": "dinh",
+      "Huỳnh Thị Tư": "tu",
+      "Lê Văn Châu": "chau"
+    }
+  }
+}

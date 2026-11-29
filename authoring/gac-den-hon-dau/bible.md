@@ -1,37 +1,30 @@
-# Hồ sơ 08: Gác đèn Hòn Dáu (Bible)
+# Kịch bản gốc: Gác đèn Hòn Dáu (Hồ sơ 08, bản 2)
 
-## 1. Thông tin chung
-- **Mã hồ sơ**: `gac-den-hon-dau`
-- **Số thứ tự**: Hồ sơ 08
-- **Tên hồ sơ**: Gác đèn Hòn Dáu
-- **Tagline**: Bão số 5 ập vào vịnh Bắc Bộ, ngọn hải đăng vụt tắt 17 phút — đúng khoảng thời gian một sinh mạng rơi xuống chân vách đá.
-- **Bối cảnh**: Trạm hải đăng Hòn Dáu, đảo Hòn Dáu, vịnh Bắc Bộ, Hải Phòng (hư cấu), đêm bão số 5 tháng Chín năm 1998.
-- **Thời lượng**: 130–150 phút
-- **Độ khó**: 5/5 (Cực khó - Án mạng cô lập ngoài đảo bão, phá hoại lưới điện tạo bằng chứng ngoại phạm)
-- **Số tài liệu**: 20 tài liệu chia làm 5 trọng điểm (Stage).
+Viết lại 11/2026. Bản 1 chỉ có 3 nghi phạm, đề bài lộ thủ phạm, mẹo "lưỡng kim nung 100 phút" sai kỹ thuật; ảnh cũ in chữ sẵn, đã gỡ.
+Trạm hải đăng Hòn Dáu là địa danh thật; mọi nhân vật, tàu, cơ quan cụ thể (Tin Đất Cảng, Đài TTDH Đồ Sơn…) đều hư cấu.
 
-## 2. Nạn nhân & Nghi phạm
-- **Nạn nhân**: Đỗ Đình Quyết (56 tuổi), Trạm trưởng trạm hải đăng Hòn Dáu, người có thâm niên 30 năm canh giữ biển đảo.
-- **Nghi phạm 1**: Vũ Văn Thắng (42 tuổi), Phó trạm trưởng phụ trách cơ điện máy nổ. Đang bị ông Quyết lập hồ sơ thanh tra về việc rút trộm 3 tấn dầu diesel cấp phát cho hải đăng để bán cho tàu cá ngoài luồng.
-- **Nghi phạm 2**: Bùi Xuân Tùng (25 tuổi), công nhân vận hành tháp đèn trẻ tuổi. Tối hôm đó trực gác tầng đèn thượng. Bị ông Quyết kỷ luật khiển trách vì ngủ gật trong ca trực tháng trước.
-- **Nghi phạm 3**: Hoàng Đức Nghĩa (38 tuổi), nhân viên điện đài vô tuyến. Phụ trách máy phát tín hiệu ICOM kết nối đất liền.
+5 vòng, 25 tài liệu, 13 câu hỏi, 100–130 phút, **độ khó 4, có đồng phạm**. Nội dung dựng bằng `build_case.py`. **Chứa lời giải.**
 
-## 3. Sự thật & Thủ pháp phạm tội
-- **Hung thủ**: Vũ Văn Thắng.
-- **Động cơ**: Tiêu hủy hồ sơ tố cáo tham ô dầu diesel trước khi đoàn thanh tra đất liền ra đảo sau bão, đồng thời đoạt chức trạm trưởng.
-- **Thủ pháp**:
-  - 23h25: Thắng lên phòng làm việc tầng 2 của ông Quyết, lừa ông ra lan can phía sau giáp vách đá biển quan sát mỏm đá ngầm cảnh báo tàu lánh nạn. Tại đây, Thắng dùng dao găm thợ lặn đâm sau lưng ông Quyết rồi xô nạn nhân rơi xuống vách đá biển sâu 25 mét.
-  - Tạo bằng chứng ngoại phạm bằng kỹ thuật phá hoại điện trễ:
-    - Thắng muốn tạo ra một sự cố mất điện giả để kéo nhân viên Tùng từ tầng tháp cao chạy xuống tầng hầm máy nổ, từ đó tạo nhân chứng rằng Thắng đang túc trực dưới hầm máy.
-    - Lúc 22h00: Thắng đã bí mật gọt mỏng dây chì cầu chì tổng, đồng thời gắn một thanh lưỡng kim nhiệt (bimetal) lấy từ rơ-le nhiệt tủ sấy điện công nghiệp vào sát lõi cuộn stato máy phát điện chính Yanmar 50kVA.
-    - Khi máy phát hoạt động hết tải phục vụ ngọn đèn 2000W và gió bão làm tăng tải quạt thông gió, sau đúng 100 phút hoạt động, cuộn stato nóng lên đạt 85°C.
-    - Thanh lưỡng kim uốn cong chạm vào thanh cực mát gây hiện tượng ngắn mạch (short-circuit). Cầu chì tổng bị đứt nổ tung lúc đúng 23h43!
-    - Ngọn hải đăng tắt ngấm trong bão. Tùng trên đài quan sát lập tức hoảng sợ chạy xuống tầng hầm, gặp Thắng đang cầm cờ-lê đứng cạnh máy phát nổ, ngỡ rằng Thắng có mặt tại tầng hầm suốt thời gian xảy ra sự cố.
-    - Sau 17 phút 'loay hoay giả vờ', Thắng khởi động máy nổ dự phòng lúc 00h00, ngọn đèn sáng trở lại.
-- **Chi tiết vạch trần**:
-  - Dấu vết cơ học: Thanh lưỡng kim nhiệt gắn vào stato máy phát có mã số kỹ thuật T-85 trùng khớp với bộ rơ-le trong tủ sấy quần áo mà Thắng tháo sửa chữa chiều hôm trước.
-  - Mảnh dây chì cầu chì bị gọt mỏng còn dính mạt chì trên lưỡi kìm bấm đa năng trong túi đồ nghề của Thắng.
-  - Vết máu của nạn nhân dính ở mặt trong vạt áo mưa bộ màu vàng của Thắng treo trong phòng máy.
-  - Trang nhật ký công tác bị xé khỏi sổ của ông Quyết được tìm thấy bị vò nát nhét trong bầu lọc gió máy phát phụ.
+## 1. Sự thật
+**Ra tay: Vũ Văn Thắng** (42, phó trạm, máy và điện). **Đồng phạm: Hoàng Đức Nghĩa** (38, điện đài).
+- Từ 3/7 Thắng rút dầu bán cho tàu HP-9127 (Phạm Văn Hải): 16 chuyến, 3.200 lít, giao ở cầu cảng Nam lúc 1 giờ sáng.
+  Nghĩa hẹn giờ tàu vào, ghi sổ đài "liên lạc thử máy", lấy 100–150 nghìn/chuyến.
+- 21/9 ông Quyết điện báo xí nghiệp (Nghĩa đánh điện): hao dầu, phiếu do Thắng ký, nghi tàu HP-9127; đề nghị cắt hợp đồng Tùng. 23/9 xí nghiệp trả lời (d12).
+- 24/9 (thứ Năm, bão số 5): 19:00 Nghĩa xin nghỉ phép, bị từ chối. 21:30 ông Quyết soát sổ đài, khớp các đêm hao dầu, hỏi Nghĩa;
+  định 6 giờ sáng điện bổ sung. 21:55 ở phòng máy Thắng dặn Nghĩa "Phần sổ sách mày lo, ghi đúng như tao dặn. Phần còn lại để tao" (Tùng nghe được).
+- 22:45 Hải lên xin thuốc, về tàu 23:05 (tàu HP-8840 xác nhận, VHF 23:18). 23:00 ông Quyết ký sổ trực đèn. ~23:10 Tùng ngủ gật.
+- 23:15 Thắng báo tủ điện hiên sau bị nước tạt; ông Quyết ghi sổ, ra cùng, không cầm đèn pin (đèn pha hiên còn sáng).
+  ~23:20 Thắng đánh bằng tay quay máy phụ, đẩy qua lan can cạnh luống rau (đất đỏ, tro rắc chiều 23/9). Nghĩa lên tầng đèn xem Tùng ngủ.
+  ~23:25 Thắng xé trang 60, đưa Nghĩa đốt ở bếp than tổ ong. 23:30 Nghĩa gọi đất liền "bình thường".
+- 23:43 Thắng cắt dây chì cầu chì tổng bằng kìm cán đỏ; giả vờ máy phụ lọt khí. 23:46 Tùng xuống. Nghĩa viết chen "23:47 TT Quyết báo mất điện,
+  ra kiểm tra tủ điện hiên sau" bằng bút bi đen trong túi áo. 0:00 đèn sáng. 0:05 Nghĩa báo đất liền.
 
-## 4. Cấu trúc câu hỏi & Trọng điểm (Đã nâng cấp độ khó x5)
+**Nghi phạm giả:** Tùng (bị đề nghị đuổi việc; nói dối không ngủ, ghi bù dòng 23:30), Hải (mua dầu, nói dối; ở trên tàu suốt).
+
+## 2. Chuỗi suy luận
+- **Vòng 1 (9):** d00–d08. q1 án mạng (d03). q2 line d07:006 (căn cứ duy nhất của giờ 23:47).
+- **Vòng 2 (6):** d09 Hải, d10 phòng trạm trưởng (đèn pin còn treo, trang 60 bị xé), d11 sổ Đài duyên hải, d12 điện văn, d13 hai tàu, d14 Nghĩa lần 2.
+  q3 evidence (d02, d10). q4 line d08:004. q5 thẻ: bị điện báo đe doạ (Thắng, Tùng, Hải). q6 thẻ: ngoại phạm có người ngoài xác nhận (Hải).
+- **Vòng 3 (4):** d15 giám định điện, d16 Thắng lần 2, d17 khám xét phòng máy, d18 giám định tay quay/ủng/kìm. q7 evidence (d15, d18). q8 line d16:002.
+- **Vòng 4 (4):** d19 vết hằn trang 61, d20 sổ tay chủ tàu, d21 Tùng lần 2, d22 Nghĩa lần 3. q9 line d22:002. q10 line d09:004. q11 evidence (d19, d20).
+- **Vòng 5 (2):** d23 khám xét bếp, phòng Nghĩa, sổ đài; d24 giám định giấy cháy và mực. q-accuse (Thắng, Nghĩa). q12 kết luận + kiểm sát viên AI.

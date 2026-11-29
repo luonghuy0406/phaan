@@ -1,0 +1,31 @@
+{
+  "_ghi_chu": "Giọng đọc lấy thẳng chữ từ case.json. Hải Phòng: giọng Bắc. Chạy: npm run gen-voice -- gac-den-hon-dau và npm run gen-doc-voice -- gac-den-hon-dau",
+  "engine": "vieneu",
+  "voices": {
+    "dan": "Thiện Minh",
+    "long": "Minh Đức",
+    "thang": "Phạm Tuyên",
+    "nghia": "Quốc Tuấn",
+    "tung": "Hải Đăng",
+    "hai": "Xuân Vĩnh"
+  },
+  "temperature": 0.8,
+  "clips": [
+    { "id": "intro", "source": "intro" },
+    { "id": "beat-2", "source": "beat:2" },
+    { "id": "beat-3", "source": "beat:3" },
+    { "id": "beat-4", "source": "beat:4" },
+    { "id": "beat-5", "source": "beat:5" },
+    { "id": "finale", "source": "finale", "quotes": [ { "voice": "thang" }, { "voice": "thang", "before": "[thở dài]" } ] }
+  ],
+  "docs": {
+    "narrator": "dan",
+    "asker": "long",
+    "speakers": {
+      "Vũ Văn Thắng": "thang",
+      "Hoàng Đức Nghĩa": "nghia",
+      "Bùi Xuân Tùng": "tung",
+      "Phạm Văn Hải": "hai"
+    }
+  }
+}
