@@ -1,0 +1,54 @@
+{
+  "_ghi_chu": "Đáp án báo cáo kết luận trước kiểm sát viên (AI). CHỨA LỜI GIẢI. keywords không dấu.",
+  "q12": {
+    "examiner": "Kiểm sát viên Hồ Thị Thanh Vân",
+    "persona": "Kiểm sát viên Viện Kiểm sát nhân dân tỉnh Lâm Đồng, ngoài bốn mươi, giọng Đà Lạt pha Huế, chậm rãi, hỏi kỹ từng chứng cứ.",
+    "intro": "Tôi là kiểm sát viên phụ trách vụ biệt thự Hoa Đào. Đồng chí trình bày kết luận, ngắn gọn, có căn cứ.",
+    "closing": "Báo cáo đủ căn cứ ở mọi điểm. Tôi đồng ý với kết luận điều tra.",
+    "points": [
+      {
+        "id": "ai",
+        "ask": "Thứ nhất: ai giết ông Hiếu, ai là đồng phạm?",
+        "facts": [
+          { "id": "quan", "text": "Tôn Thất Quân, con trai, trực tiếp ra tay.", "keywords": ["quan", "con trai"], "probe": "Ai trực tiếp ra tay?" },
+          { "id": "bich", "text": "Lê Ngọc Bích, vợ Quân, đồng phạm: viết thư, dàn dựng, giấu áo.", "keywords": ["bich", "vo quan", "con dau"], "probe": "Ai dàn dựng vụ bắt cóc?" }
+        ],
+        "hint": "Gợi ý: áo len ở tiệm giặt ủi và giám định chữ viết."
+      },
+      {
+        "id": "dan-dung",
+        "ask": "Thứ hai: căn cứ nào cho thấy vụ bắt cóc là dàn dựng?",
+        "facts": [
+          { "id": "khong-ai-vao", "text": "Cửa cài then trong, sương muối không dấu chân lạ; ô kính kho đập từ bên trong, người lớn không lọt.", "keywords": ["then", "suong muoi", "dau chan", "o kinh", "tu ben trong", "khong lot", "bua"], "probe": "Kẻ lạ có thể vào nhà không?" },
+          { "id": "troi-sau", "text": "Ông Hiếu chết vì một cú đánh, bị trói và dán miệng sau khi đã chết; thư viết ở bàn bếp bằng sổ, bút của nhà, mất 20–30 phút.", "keywords": ["phan ung song", "sau khi chet", "trói", "troi", "so chep mon an", "but da", "ban bep", "20", "30 phut"], "probe": "Pháp y và bức thư cho thấy gì?" }
+        ],
+        "hint": "Gợi ý: biên bản khám nghiệm, pháp y, giám định ô kính và bức thư."
+      },
+      {
+        "id": "quan",
+        "ask": "Thứ ba: chứng cứ nào chỉ ra Quân là người đánh?",
+        "facts": [
+          { "id": "ao-len", "text": "Áo len xám thêu chữ Q dính máu nhóm A bắn tóe ở cổ tay phải; tượng ngựa đồng đế vuông dưới hồ cá khớp vết thương; ông Sáu nhận ra giọng Quân lúc 22:50.", "keywords": ["ao len", "nhom a", "ban toe", "tuong", "ngua dong", "ho ca", "giong", "22:50"], "probe": "Áo, hung khí và giọng nói cho thấy gì?" }
+        ],
+        "hint": "Gợi ý: tiệm giặt ủi, hồ cá, lời khai lần hai của ông Sáu."
+      },
+      {
+        "id": "bich",
+        "ask": "Thứ tư: lấy gì chứng minh Bích viết thư và giúp che giấu?",
+        "facts": [
+          { "id": "chu", "text": "Bản nháp cháy trong lò sưởi là chữ Bích, thư giữ thói quen chữ mẫu của Bích; vân tay Bích trên bút dạ; bà Thu thấy người đàn bà tóc dài viết ở bàn bếp 0:20–1:00.", "keywords": ["ban nhap", "lo suoi", "chu mau", "dau nga", "van tay", "but da", "ba thu", "ban bep", "toc dai"], "probe": "Chữ viết, vân tay và nhân chứng nói gì?" },
+          { "id": "tui", "text": "Bích đặt túi đồ giặt có áo len dính máu ra hiên sau với mảnh giấy 'Bác đưa sớm giùm con'; dây dù, băng keo trong va li phòng hai vợ chồng.", "keywords": ["tui do giat", "hien sau", "dua som", "day du", "bang keo", "va li"], "probe": "Ai đặt túi đồ giặt? Dây trói từ đâu?" }
+        ],
+        "hint": "Gợi ý: lò sưởi, giám định chữ viết, lời bà Thu, khám xét phòng ngủ."
+      },
+      {
+        "id": "dong-co",
+        "ask": "Cuối cùng: vì sao Quân ra tay đúng đêm ấy?",
+        "facts": [
+          { "id": "chu-ky", "text": "Quân nợ sòng bài 380 triệu, giả chữ ký bố thế chấp đồi chè vay 400 triệu; ông Hiếu phát hiện, định báo công an sau Noel và 26/12 đổi di chúc bỏ phần của Quân.", "keywords": ["gia chu ky", "the chap", "400", "song bai", "380", "di chuc", "26/12", "bao cong an", "doi che"], "probe": "Ông Hiếu đã phát hiện điều gì?" }
+        ],
+        "hint": "Gợi ý: giấy tờ trong ngăn kéo bàn làm việc."
+      }
+    ]
+  }
+}

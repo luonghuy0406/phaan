@@ -1,58 +1,31 @@
-# Bảng Prompt Tạo Hình Chi Tiết: Bóng nắng giếng Bá Lễ (Hồ sơ 06)
+# Prompt ảnh: Bóng nắng giếng Bá Lễ (bản 2)
 
-Toàn bộ prompt được viết bằng tiếng Việt và tiếng Anh chi tiết, hướng dẫn cụ thể về ánh sáng phố cổ Hội An năm 2005, kiến trúc nhà rường cổ kính, giếng đá Bá Lễ và chuỗi vật chứng điều tra hình sự. Tuyệt đối không chứa chữ hiển thị trên ảnh (chữ do trang web thể hiện).
+Ảnh không có chữ. Sơ đồ ghi chữ sau bằng code. Mỗi prompt tạo một ảnh lưới, rồi cắt bằng `tools/crop-portraits.py`.
 
----
+## 1. Chân dung (lưới 2 × 3) → id-hoa, id-bao, id-truc, id-dinh, id-huong, (ô 6 dự phòng)
 
-### 1. Ảnh bìa hồ sơ: `images/cover.webp`
-- **Tên file**: `images/cover.webp`
-- **Phong cách**: Mockup hộp boardgame trinh thám màu đen nhám (3:4).
-- **Mô tả bối cảnh**: Hộp boardgame phá án màu đen nhám cao cấp đứng thẳng trên nền xám studio. Trọng tâm bìa là bức chân dung ghép mặt đa mảnh (split-face photo collage) gồm nửa khuôn mặt cụ tộc trưởng gia tộc họ Lương cổ kính cắt ghép so le với ánh mắt toan tính của người cháu đích tôn ngập nợ cá độ. Băng niêm phong cảnh sát vàng neon dán vắt ngang qua đôi mắt, kèm nhãn hồ sơ 'BÓNG NẮNG GIẾNG BÁ LỄ - HỘI AN 2005'. Ánh sáng studio sắc sảo, độ tương phản cao.
+```text
+A 2x3 grid of six Vietnamese identity-document portraits, Hoi An, central Vietnam, 2005. Each tile: head-and-shoulders, front-facing, plain pale blue-grey backdrop, soft flat light, slightly faded colour film, fine grain, thin white border between tiles, no text, no numbers, no watermark.
+Row 1: (1) 72-year-old Vietnamese clan elder, thin white hair, wispy white goatee, deep wrinkles, dignified stern gaze, traditional dark blue áo dài for men. (2) 28-year-old Vietnamese young man, car salesman, styled gelled hair, slightly arrogant uneasy look, striped dress shirt. (3) 45-year-old Vietnamese carpenter, lean weathered face, short greying hair, calloused look, quiet guarded eyes, faded grey work shirt with wood dust.
+Row 2: (4) 50-year-old Vietnamese antique dealer, round glasses, neatly combed grey-black hair, smooth polite expression, beige linen shirt. (5) 40-year-old Vietnamese woman, hair in a low bun, gentle tired face, small gold earrings, light cream áo bà ba. (6) 33-year-old Vietnamese cyclo driver, sun-tanned, friendly face, worn white T-shirt.
+Realistic documentary photography, natural Vietnamese faces, no smiling.
+```
 
----
+## 2. Tang vật và bối cảnh (lưới 3 × 3)
 
-### 2. Ảnh tư liệu hiện trường: `images/d03-gieng-ba-le.webp`
-- **Tên file**: `images/d03-gieng-ba-le.webp`
-- **Mô tả bối cảnh**: Ảnh chụp hiện trường quanh miệng giếng Bá Lễ và bậc đá dẫn xuống giếng.
-- **Chi tiết khung hình**: Góc chụp cận cảnh từ trên cao nhìn chéo xuống mép giếng đá cổ. Trên bậc đá xanh ẩm ướt trơn trượt có vệt bùn vàng dẻo và rêu xanh bị giày thể thao dẫm nát để lại hoa văn đế giày rất rõ. Cạnh mép gạch giếng có một đầu sợi dây cước đen mảnh buộc thắt nút chặt vào kẽ hở giữa hai viên gạch Chăm, sợi dây cước chìm sâu thẳng đứng xuống lòng nước giếng trong vắt.
-- **Ánh sáng & Màu sắc**: Ánh sáng tự nhiên buổi trưa, độ tương phản cao, làm nổi bật màu xanh rêu của thành giếng và màu vàng dẻo của vết bùn phù sa.
+Thứ tự ô → tên tệp: 1 `cover` (bìa + art), 2 `d01-bao-chi`, 3 `nen/so-do` (nền sơ đồ, ghi chữ bằng code),
+4 `d02-cua-hong`, 5 `d09-anh-com-ga`, 6 `d13-ong-nhua`, 7 `d18-tang-vat`, 8, 9 dự phòng (giếng cổ, bàn thờ).
 
----
-
-### 3. Ảnh bảo vật gia tộc: `images/d05-tranh-co.webp`
-- **Tên file**: `images/d05-tranh-co.webp`
-- **Mô tả bối cảnh**: Ảnh tư liệu bảo tồn bảo vật bức tranh lụa cổ 'Thập mục ngưu đồ' trước khi bị trộm.
-- **Chi tiết khung hình**: Bức tranh lụa tơ tằm cổ thế kỷ 19 mô tả cảnh mục đồng cưỡi trâu trên nền phong cảnh đồng quê Việt Nam. Nền lụa màu vàng mỡ gà nhuốm màu thời gian, viền lụa điều dệt chỉ vàng ròng lấp lánh, trục cuốn bằng gỗ mun đen bóng hai đầu bịt ngọc bích chạm khắc tinh xảo.
-- **Ánh sáng & Màu sắc**: Ánh sáng bảo tàng chuyên dụng làm rõ thớ lụa dệt tay và ánh chỉ vàng kim loại.
-
----
-
-### 4. Ảnh vật chứng quang học: `images/d07-anh-com-ga.webp`
-- **Tên file**: `images/d07-anh-com-ga.webp`
-- **Mô tả bối cảnh**: Bức ảnh chụp trong quán cơm gà phố cổ Hội An - vật chứng ngoại phạm của nghi phạm.
-- **Chi tiết khung hình**: Góc chụp ngang một bàn ăn gỗ trong gian phòng quán ăn kiểu cổ điển Hội An. Trên bàn bày đĩa cơm gà xé màu vàng ươm, đĩa rau răm và bát canh luộc. Một thanh niên trẻ mặc áo phông sọc ngang đang cầm đũa nhìn về phía ống kính. Phía sau lưng người này trên tường vôi vàng có một chiếc đồng hồ quả lắc gỗ tròn, kim ngắn chỉ số 12, kim dài chỉ số 3 (12h15). Tuy nhiên, trên nền nhà gỗ bên cạnh bàn ăn, bóng đổ của khung cửa sổ song gỗ lại ngả dài xiên một góc 45 độ kéo dài về phía góc phòng (bóng nắng chiều tà).
-- **Ánh sáng & Màu sắc**: Ánh nắng chiều xiên góc vàng sẫm hắt qua cửa sổ, màu sắc ảnh máy kỹ thuật số đời đầu năm 2005.
-
----
-
-### 5. Ảnh vật chứng công cụ: `images/d11-ong-nhua.webp`
-- **Tên file**: `images/d11-ong-nhua.webp`
-- **Mô tả bối cảnh**: Tang vật mua tại tiệm kim khí điện nước đặt trên bàn kỹ thuật hình sự.
-- **Chi tiết khung hình**: Đoạn ống nhựa PVC phi 90 dài 60cm màu xám, 2 nắp bịt ren cao su chống thấm nước tuyệt đối, tuýp keo dán nhựa Tiền Phong và cuộn dây cước dù đen chịu lực 10m kèm thước đo tỷ lệ hình sự chữ L.
-- **Ánh sáng & Màu sắc**: Ánh sáng trắng phòng giám định vật chứng kỹ thuật hình sự.
-
----
-
-### 6. Ảnh hiện trường trục vớt: `images/d12-truc-vot.webp`
-- **Tên file**: `images/d12-truc-vot.webp`
-- **Mô tả bối cảnh**: Trục vớt ống nhựa chứa tranh cổ từ lòng giếng cổ Bá Lễ.
-- **Chi tiết khung hình**: Trên thành giếng đá cổ Bá Lễ bám rêu xanh ẩm ướt, cán bộ điều tra kéo ống nhựa PVC xám buộc dây cước đen lên khỏi mặt nước. Nước giếng nhỏ giọt trên thân ống nhựa xuống phiến đá. Nắp ren của ống vừa được vặn mở, để lộ bức tranh lụa cuộn tròn bên trong khô ráo nguyên vẹn.
-- **Ánh sáng & Màu sắc**: Ánh sáng thực tế ngoài trời, tương phản chân thực, mang tính tư liệu điều tra thực địa.
-
----
-
-### 7. Ảnh hiển vi đối chiếu bùn rêu: `images/d13-giam-dinh-bun.webp`
-- **Tên file**: `images/d13-giam-dinh-bun.webp`
-- **Mô tả bối cảnh**: Màn hình kính hiển vi so sánh đối chiếu mẫu bùn đất và bào tử rêu.
-- **Chi tiết khung hình**: Màn hình chia đôi quang học: Bên trái là mẫu bùn sét vàng và bào tử rêu đá cạo ra từ rãnh đế giày Biti's của nghi phạm; bên phải là mẫu đối chứng thu thập từ bậc đá giếng Bá Lễ. Hai mẫu trùng khớp hoàn toàn về thành phần khoáng vật phù sa sông Thu Bồn và cấu trúc tế bào rêu đá.
-- **Ánh sáng & Màu sắc**: Ánh sáng trường tối kính hiển vi vi thể sắc nét, có lưới đo micromet.
+```text
+A 3x3 grid of nine separate images for a 2005 Hoi An (Vietnam) theft case file, thin white gutters, every tile the same size, absolutely no text, letters, numbers, signs or watermarks anywhere.
+(1) Cinematic midday scene: an old square stone well with mossy laterite walls in a narrow yellow-walled alley of Hoi An ancient town, harsh vertical noon sunlight, very short shadows, a conical straw hat left on the well rim, a faint black fishing line tied inside, warm ochre palette, well on the right third.
+(2) 2005 Vietnamese newspaper press photo, faded colour with halftone grain: a narrow alley between old yellow houses of Hoi An leading to an old well, a few onlookers seen from behind.
+(3) Hand-drawn top-down sketch map in blue ink on squared paper, no lettering: a row of old townhouses along a street with one larger house (ancestral hall) having a side door on a small side alley, a winding narrow lane from that alley to a small square well, a river along the bottom edge, a small covered bridge drawn on the left, a small eatery on another street to the right, a plain north arrow.
+(4) Daytime photo from a narrow side alley: an old dark wooden side door of a Hoi An ancestral house, above it an empty rectangular transom opening where a carved wooden panel was removed, covered with a woven bamboo mat with one corner pulled loose.
+(5) Faded 10x15 cm colour film snapshot (2005 point-and-shoot look): a man in a grey shirt sitting at a table in a small Vietnamese chicken-rice eatery beside a window with vertical wooden bars, an old French pendulum wall clock behind him, a long slanted band of afternoon sunlight falling through the bars across the tiled floor; clock hands not legible, no date imprint text.
+(6) Forensic evidence photo on a wet stone slab: a grey PVC pipe about one metre long with screw caps on both ends wrapped in waterproof tape, a coil of thin black fishing line attached, water droplets, plain yellow evidence marker without numbers.
+(7) Evidence photo in a carpenter's workshop: a pair of worn plastic sandals with yellow clay and green moss on the soles, a spool of black fishing line, a box cutter, and a carved wooden transom panel leaning against the wall, clearly unpainted with old flaking finish.
+(8) Spare: interior of an old Vietnamese ancestral altar room with an empty silk-painting frame hanging only by its top wooden rod, incense smoke, dim light.
+(9) Spare: a rolled antique silk painting with faded ink figures of a herdsman and ox partly unrolled on a table, gloved hands, museum lighting.
+Realistic analog photography except tile 3; warm muted colours, no gore.
+```

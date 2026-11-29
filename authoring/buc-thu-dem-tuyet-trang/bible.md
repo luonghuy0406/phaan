@@ -1,34 +1,31 @@
-# Hồ sơ 14: Bức thư đêm tuyết trắng (Bible) - [HỒ SƠ CÓ THẬT · DỄ GÂY ÁM ẢNH]
+# Kịch bản gốc: Bức thư đêm sương muối (Hồ sơ 14, bản 2)
 
-## 1. Thông tin chung
-- **Mã hồ sơ**: `buc-thu-dem-tuyet-trang`
-- **Số thứ tự**: Hồ sơ 14
-- **Tên hồ sơ**: Bức thư đêm tuyết trắng
-- **Phân loại**: **VỤ ÁN CÓ THẬT · DỄ GÂY ÁM ẢNH** (Lấy cảm hứng trực tiếp từ Kỳ án hoa khôi nhí JonBenét Ramsey, Boulder, Colorado, Mỹ - Đêm Giáng sinh 1996)
-- **Tagline**: Bức thư tống tiền 3 trang giấy viết bằng chính giấy bút trong nhà, nhưng mặt tuyết trắng ngoài sân không một vết chân.
-- **Bối cảnh**: Biệt thự gia đình tỷ phú John Ramsey, Boulder, Colorado, Mỹ, sáng sớm ngày 26/12/1996.
-- **Thời lượng**: 100–120 phút
-- **Độ khó**: 4/5 (Khó - Phân tích hiện trường dàn dựng và tài liệu chữ viết tay)
-- **Số tài liệu**: 18 tài liệu chia làm 4 trọng điểm (Stage).
-- **Cảnh báo nội dung**: `⚠️ CẢNH BÁO NỘI DUNG: Hồ sơ dựa trên một trong những kỳ án có thật chấn động và bí ẩn nhất lịch sử tư pháp nước Mỹ. Có yếu tố gây ám ảnh tâm lý sâu sắc về bi kịch gia đình và hiện trường dàn dựng.`
+**Hư cấu hoá** (11/2026). Bản 1 ("Bức thư đêm tuyết trắng") dựng trên một vụ án có thật ở Mỹ chưa phá được, nạn nhân là một bé gái và
+quy tội cho cha mẹ thật. Bản 2 chỉ giữ ý tưởng (thư đòi tiền viết bằng giấy bút trong nhà, mặt đất không dấu chân, hiện trường dàn dựng),
+chuyển sang Đà Lạt 1997, nạn nhân người lớn, nhân vật hư cấu; bỏ nhãn "vụ án có thật", gỡ ảnh cũ. Giữ id `buc-thu-dem-tuyet-trang`.
 
-## 2. Nạn nhân & Nghi phạm
-- **Nạn nhân**: JonBenét Ramsey (6 tuổi), hoa khôi nhí nổi tiếng nước Mỹ, con gái cưng của gia đình tỷ phú ngành công nghệ. Được tìm thấy tử vong tại góc hầm rượu biệt thự với vết chấn thương sọ não và ngạt thở cơ học bằng dây thừng siết garrote tự chế.
-- **Nghi phạm 1**: Patsy Ramsey (người mẹ), cựu hoa hậu bang West Virginia. Người gọi cuộc điện thoại 911 hoảng loạn lúc 05h52 sáng báo con gái bị bắt cóc. Giám định tài liệu chỉ ra nét chữ viết tay trong bức thư tống tiền 3 trang có độ tương đồng hơn 80% với chữ viết tay của bà.
-- **Nghi phạm 2**: John Ramsey (người cha), Chủ tịch tập đoàn Access Graphics. Số tiền tống tiền đòi hỏi trong bức thư ($118.000) trùng khớp từng cent với khoản tiền thưởng cuối năm tuyệt mật của ông.
-- **Giả thuyết 3 (Kẻ đột nhập bên ngoài)**: Bức thư tự nhận là 'một nhóm cá nhân nước ngoài tôn trọng doanh nghiệp của ông'. Có một ô cửa kính tầng hầm bị vỡ, nhưng bên ngoài phủ mạng nhện nguyên vẹn và lớp tuyết trắng ngoài sân không có dấu chân.
+5 vòng, 26 tài liệu, 13 câu hỏi, 100–130 phút, **độ khó 4, có đồng phạm**. Nội dung dựng bằng `build_case.py`. **Chứa lời giải.**
 
-## 3. Sự thật & Thủ pháp hiện trường dàn dựng (Staging)
-- **Bản chất vụ án**: Một bi kịch gia đình nội bộ xảy ra vào nửa đêm Giáng sinh (nạn nhân bị chấn thương sọ não đột ngột), sau đó các thành viên gia đình đã hoảng loạn dàn cảnh một vụ 'bắt cóc tống tiền bất thành' để trốn tránh trách nhiệm hình sự và bảo vệ hình ảnh gia tộc.
-- **Những điểm bất thường chứng minh hiện trường dàn dựng**:
-  1. **Bức thư tống tiền 3 trang giấy**:
-     - Kẻ bắt cóc thật sự không bao giờ mạo hiểm ngồi lại trong ngôi biệt thự hơn 20 phút để nắn nót viết một bức thư tống tiền dài kỷ lục 3 trang giấy!
-     - Giấy viết thư được xé từ chính cuốn sổ tay của người mẹ Patsy Ramsey để trên bàn bếp. Cây bút dạ viết thư lấy từ ống cắm bút của gia đình. Các trang đầu của cuốn sổ tay có dấu vết bản nháp đầu tiên bị xé bỏ.
-     - Số tiền đòi chuộc $118.000: Không một kẻ bắt cóc chuyên nghiệp nào đòi một con số lẻ kỳ lạ như vậy, trừ khi kẻ đó vừa nhìn thấy bảng sao kê tiền thưởng Giáng sinh của John Ramsey kẹp trên bàn làm việc!
-  2. **Vết tuyết và mạng nhện**:
-     - Mặt tuyết trắng dày 10cm bao quanh biệt thự suốt đêm Giáng sinh không hề có bất kỳ dấu chân người lạ nào đi vào hay đi ra.
-     - Ô cửa sổ thông gió tầng hầm có một màng nhện giăng mắc nguyên vẹn qua khe hở khung cửa, chứng minh không có bất kỳ kẻ đột nhập nào chui qua ô thoáng này.
-  3. **Vật chứng sợi vải**:
-     - Sợi len màu đỏ tía từ chiếc áo len dệt của người mẹ Patsy Ramsey mặc trong đêm Giáng sinh được tìm thấy dính chặt trên cuộn băng dính đen dán miệng nạn nhân và sợi dây thừng siết garrote.
+## 1. Sự thật
+**Ra tay: Tôn Thất Quân** (34, con trai riêng). **Đồng phạm: Lê Ngọc Bích** (31, vợ Quân, giáo viên tiểu học).
+- Quân nợ sòng bài Phan Thiết 380 triệu (hạn 31/12). 5/9/1997 giả chữ ký bố thế chấp đồi chè 12 ha vay 400 triệu.
+- 23/12 (thứ Ba) ông Minh đặt cọc 347.500.000 đồng tiền mặt mua đồi chè, bà Hạnh làm chứng. Ngân hàng (thư 22/12) báo chữ ký không khớp.
+  24/12 luật sư xác nhận hẹn 26/12 đổi di chúc, bỏ phần của Quân; ông Hiếu ghi "Q. Sau Noel báo công an."
+- 24/12 (thứ Tư): tiệc 19:30–21:00. 22:00 ông Minh: "ông sẽ hối hận". 22:30 mọi người lên lầu; bà Hạnh uống thuốc ngủ.
+  22:40 ông Minh về (nhà thờ 23:20–1:45). 22:50 ông Hiếu quát Quân "Mày giả chữ ký tao!" (ông Sáu nghe). 23:00 ông Sáu ra cửa sau, ông Hiếu cài then.
+- Hơn 23 giờ Quân xuống xin lần nữa, đánh bố bằng tượng ngựa đồng (máu nhóm A bắn lên áo len xám thêu "Q"). Bích chạy xuống.
+  ~0:00 đưa xác xuống hầm rượu, trói dây dù xanh, dán băng keo. 0:20–1:00 Bích viết thư ở bàn bếp (sổ chép món ăn của bà Hạnh, bút dạ xanh),
+  bản nháp 2 tờ chữ thường đốt trong lò sưởi. 0:40 Quân đập ô kính kho từ trong bằng búa của kho, thả tượng xuống hồ cá. Bích đặt túi đồ giặt
+  có áo len ra hiên sau, giấy "Bác đưa sớm giùm con". Sương muối từ khuya; 5:30–6:05 ông Sáu mang túi ra tiệm giặt ủi Hồng Phúc.
+- 6:00 bà Hạnh thấy thư, 6:12 báo công an; gần 10 giờ tìm thấy xác.
 
-## 4. Cấu trúc câu hỏi & Trọng điểm (Đã nâng cấp độ khó x5)
+**Nghi phạm giả:** bà Hạnh (giấy bút của bà; nói dối không biết số tiền, thật ra làm chứng), ông Minh (đe doạ; nói dối "vui vẻ"; ở nhà thờ),
+ông Sáu (giữ chìa khoá, dấu chân duy nhất; giấu giọng Quân lúc 22:50).
+
+## 2. Chuỗi suy luận
+- **Vòng 1 (9):** d00–d08. q1 dàn dựng (d04). q2 thẻ: trong nhà chính sau 23:00 (Quân, Bích, Hạnh).
+- **Vòng 2 (5):** d09 biên nhận cọc, d10 Minh, d11 xác minh Minh, d12 Bích, d13 giám định sơ bộ thư.
+  q3 line d06:006. q4 line d10:004. q5 evidence (d06, d13).
+- **Vòng 3 (6):** d14 ô kính, d15 tượng đồng, d16 ngăn kéo, d17 Quân 2, d18 áo len, d19 Sáu 2. q6 evidence (d14, d15). q7 line d07:004. q8 evidence (d18, d19).
+- **Vòng 4 (4):** d20 giấy cháy lò sưởi, d21 giám định chữ, d22 Bích 2, d23 bà Thu. q9 line d12:006. q10 evidence (d20, d21). q11 choice động cơ (d16).
+- **Vòng 5 (2):** d24 khám xét phòng ngủ, d25 giám định tổng hợp. q-accuse (Quân, Bích). q12 kết luận + kiểm sát viên AI.

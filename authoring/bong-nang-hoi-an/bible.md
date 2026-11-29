@@ -1,33 +1,24 @@
-# Hồ sơ 06: Bóng nắng giếng Bá Lễ (Bible)
+# Kịch bản gốc: Bóng nắng giếng Bá Lễ (Hồ sơ 06, bản 2)
 
-## 1. Thông tin chung
-- **Mã hồ sơ**: `bong-nang-hoi-an`
-- **Số thứ tự**: Hồ sơ 06
-- **Tên hồ sơ**: Bóng nắng giếng Bá Lễ
-- **Tagline**: Bức tranh lụa cổ trăm năm biến mất khỏi từ đường, chỉ còn vệt bùn vàng nơi giếng cổ.
-- **Bối cảnh**: Nhà cổ họ Lương trên đường Trần Phú, kề ngõ dẫn ra giếng Bá Lễ, Phố cổ Hội An, Quảng Nam (hư cấu), rằm tháng Bảy năm 2005.
-- **Thời lượng**: 45–60 phút
-- **Độ khó**: 2/5 (Vừa phải - Suy luận bóng nắng và vị trí cất giấu)
-- **Số tài liệu**: 15 tài liệu chia làm 3 trọng điểm (Stage).
+Viết lại 11/2026 (bản 1 độ khó 2, 3 nghi phạm, thủ phạm lộ ngay). Từ đường họ Lương và mọi nhân vật đều hư cấu; giếng Bá Lễ, chùa Cầu,
+các phố là địa danh thật.
 
-## 2. Nạn nhân & Nghi phạm
-- **Nạn nhân / Người báo án**: Cụ Lương Quốc Hòa (65 tuổi), tộc trưởng họ Lương. Bị trộm mất bức tranh lụa cổ "Thập mục ngưu đồ" dát chỉ vàng lưu truyền hơn 200 năm, bảo vật gia tộc.
-- **Nghi phạm 1**: Lương Gia Bảo (28 tuổi), cháu ruột cụ Hòa. Thua cá độ đá banh, nợ xã hội đen 200 triệu đồng. Đã nhiều lần nài nỉ xin bán tranh cổ để trang trải nợ nần nhưng bị từ chối.
-- **Nghi phạm 2**: Nguyễn Văn Trực (45 tuổi), thợ mộc tay nghề cao chuyên phục chế nhà rường cổ. Đang sửa chữa khung bao lam từ đường họ Lương, nắm rõ kết cấu trần gỗ và cách mở then cài cửa hông.
-- **Nghi phạm 3**: Trần Khắc Định (50 tuổi), chủ hiệu đồ cổ ở Đà Nẵng. Hôm trước vừa đến ngã giá 300 triệu đồng mua bức tranh nhưng cụ Hòa đuổi về.
+4 vòng, 22 tài liệu, 11 câu hỏi, 60–80 phút, **độ khó 3, một thủ phạm**. Nội dung dựng bằng `build_case.py`. **Chứa lời giải.**
 
-## 3. Sự thật & Thủ pháp phạm tội
-- **Kẻ trộm**: Lương Gia Bảo.
-- **Động cơ**: Cần tiền gấp trả nợ giang hồ trước thời hạn rằm tháng 7.
-- **Thủ pháp**:
-  - Bảo lợi dụng lúc cả nhà họ Lương ra chùa Cầu dự lễ Vu Lan lúc 11h45 trưa, dùng chìa khóa riêng mở cửa sau từ đường cuộn bức tranh lại.
-  - Để bức tranh không bị phát hiện nếu bị lục soát người hay hành lý khi ra khỏi phố cổ (do công an khu vực tuần tra gắt gao), Bảo đã chuẩn bị sẵn một ống nhựa PVC gắn nắp ren cao su chống thấm nước tuyệt đối.
-  - Bảo mang ống tranh ra giếng cổ Bá Lễ (cách nhà 80m). Giếng Bá Lễ là giếng đá cổ nước ngọt ngầm nổi tiếng ở Hội An. Bảo buộc dây cước đen thả ống nhựa chìm lơ lửng dưới làn nước sâu 3 mét để cất giấu tạm thời, dự định nửa đêm sẽ quay lại kéo lên đem bán.
-  - Ngụy tạo bằng chứng ngoại phạm: Bảo đến quán cơm gà lúc 14h20, lén với tay vặn kim chiếc đồng hồ quả lắc của quán về 12h15 rồi nhờ bạn bè chụp một kiểu ảnh máy kỹ thuật số ngồi ăn cơm gà, sau đó mới vặn đồng hồ lại bình thường.
-- **Chi tiết vạch trần**:
-  - Ảnh chụp quán cơm gà có bóng nắng chiếu xiên qua song cửa sổ gỗ: Góc bóng đổ dài 45 độ nghiêng về hướng đông-bắc chứng tỏ mặt trời đã ngả bóng xế chiều (khoảng 14h30), hoàn toàn mâu thuẫn với kim đồng hồ chỉ 12h15 trưa (lúc mặt trời đứng bóng đỉnh đầu).
-  - Vết bùn vàng dẻo và rêu xanh bám trên gấu quần và đế giày thể thao của Bảo có thành phần khoáng chất và bào tử rêu đá chỉ có ở lòng thành giếng Bá Lễ.
-  - Hóa đơn mua ống nhựa PVC phi 90 và nắp bịt ren chống thấm tại tiệm kim khí phố Lê Lợi mang tên Bảo vào sáng 15/7 Âm lịch.
-  - Dây cước đen buộc chặt vào khe gạch đá giếng cổ dẫn thẳng xuống ống nhựa chứa bức tranh lụa cổ nguyên vẹn dưới nước giếng.
+## 1. Sự thật
+**Thủ phạm: Nguyễn Văn Trực** (45, thợ mộc phục chế từ đường).
+- Cụ Hoà giữ 15 triệu tiền công (nghi tráo gỗ). 15/8 Trực nghe ông Định trả 300 triệu. 17/8 tháo bao lam cửa hông "để sơn", che cót.
+- 18/8 chiều mua ở tiệm Phước Thành (Lê Lợi): ống PVC phi 90 dài 1 m, 2 nắp ren, băng keo chống thấm, cước đen 0,8 mm. Tối gọi ông Định hỏi giá tranh không giấy tờ.
+- 19/8 (thứ Sáu, rằm tháng Bảy Ất Dậu): 11:30 cả nhà ra chùa Cầu. ~11:50 Trực gỡ cót, luồn tay kéo then, cắt tranh. 12:10 ôm ống vào ngõ giếng (bà Sáu thấy),
+  buộc cước vào khe đá thả ống sâu 3 m. ~14:00 rủ Châu ăn cơm gà quán bà Tư; vặn kim đồng hồ về 12:15, bảo Châu chụp ảnh, vặn lại.
+- Ảnh: cửa sổ hướng tây (268°), vệt nắng 1,6 m. Ngày 19/8 tại Hội An (15,9°B) giữa trưa thật ~11:50; 12:15 mặt trời cao ~83°, lệch nam, không rọi vào; 14:20–14:40 cao ~51–54°.
+- 20/8 sáng vớt ống lên theo lời bà Sáu.
 
-## 4. Cấu trúc câu hỏi & Trọng điểm (Đã nâng cấp độ khó x5)
+**Nghi phạm giả:** Bảo (nợ cá độ, nói dối ở chùa suốt; thật ra 12:00–12:45 ở quán cà phê sông Hoài khất nợ), Định (trả giá cao; giấu cuộc gọi của Trực; ở Đà Nẵng),
+Mai Hương (tiệm tranh lụa, sắp mất quyền trông từ đường; giấu việc từng thuê chép tranh; ở chùa suốt).
+
+## 2. Chuỗi suy luận
+- **Vòng 1 (7):** d00–d06. q1 lối vào qua bao lam. q2 evidence (d04, d06): 12:10, ống nhựa về giếng.
+- **Vòng 2 (7):** d07 Bảo, d08 Trực, d09 ảnh, d10 Định, d11 xác minh Bảo + Mai Hương, d12 xác minh Định, d13 trục vớt. q3 line d07:002. q4 thẻ: có người làm chứng (Bảo, Định, Mai Hương).
+- **Vòng 3 (4):** d14 bóng nắng, d15 bà Tư, d16 Châu, d17 hoá đơn. q5 evidence (d09, d14). q6 line d08:004. q7 evidence (d13, d17).
+- **Vòng 4 (4):** d18 khám xét Trực, d19 Trực lần 2, d20 Định lần 2, d21 giám định. q8 line d19:002. q9 động cơ. q-accuse (Trực). q10 kết luận + kiểm sát viên AI.

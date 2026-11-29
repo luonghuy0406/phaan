@@ -159,22 +159,28 @@
     {
       "id": "bong-nang-hoi-an",
       "no": 6,
-      "status": "coming-soon",
+      "status": "available",
       "kind": "fiction",
-      "draft": true,
       "title": "Bóng nắng giếng Bá Lễ",
-      "tagline": "Bức tranh lụa cổ trăm năm biến mất khỏi từ đường, chỉ còn vệt bùn vàng nơi giếng cổ.",
-      "difficulty": 2,
-      "players": "1–4",
-      "duration": "45–60 phút",
-      "setting": "Từ đường họ Lương, Phố cổ Hội An, Quảng Nam (hư cấu)",
+      "tagline": "Trưa rằm tháng Bảy, bức tranh lụa thờ tổ biến mất khỏi từ đường. Kẻ bị nghi có tấm ảnh chụp đúng 12 giờ 15, nhưng vệt nắng trong ảnh thì không.",
+      "difficulty": 3,
+      "players": "1–5",
+      "duration": "60–80 phút",
+      "setting": "Từ đường họ Lương (hư cấu), phố Trần Phú, phố cổ Hội An, Quảng Nam",
       "tags": [
         "Trộm cắp",
         "Cổ vật",
         "Phố cổ Hội An",
-        "Ngoại phạm"
+        "Ngoại phạm giả"
       ],
-      "cover": "images/cover.webp"
+      "cover": "images/cover.webp",
+      "art": "images/art.webp",
+      "artPos": "50% 50%",
+      "features": [
+        "ai",
+        "exam",
+        "voice"
+      ]
     },
     {
       "id": "lua-than-tay-nguyen",
@@ -362,22 +368,29 @@
     {
       "id": "buc-thu-dem-tuyet-trang",
       "no": 14,
-      "status": "coming-soon",
-      "kind": "true-crime",
-      "draft": true,
-      "title": "Bức thư đêm tuyết trắng",
-      "tagline": "Bức thư tống tiền 3 trang giấy viết bằng chính giấy bút trong nhà, nhưng mặt tuyết trắng ngoài sân không một vết chân.",
-      "difficulty": 3,
+      "status": "available",
+      "kind": "fiction",
+      "title": "Bức thư đêm sương muối",
+      "tagline": "Đêm Giáng sinh ở Đà Lạt, một bức thư đòi tiền chuộc nằm trên cầu thang biệt thự. Ngoài sân, sương muối trắng xoá không một dấu chân lạ.",
+      "difficulty": 4,
       "players": "2–6",
-      "duration": "100–120 phút",
-      "setting": "Biệt thự gia đình Ramsey, Boulder, Colorado, Mỹ (12/1996)",
+      "duration": "100–130 phút",
+      "setting": "Biệt thự Hoa Đào (hư cấu), đường Trần Hưng Đạo, Đà Lạt",
       "tags": [
-        "Vụ án có thật",
-        "Dễ gây ám ảnh",
-        "Kỳ án nước Mỹ",
-        "Hiện trường dàn dựng"
+        "Án mạng",
+        "Hiện trường dàn dựng",
+        "Đà Lạt 1997",
+        "Có đồng phạm"
       ],
-      "cover": "images/cover.webp"
+      "cover": "images/cover.webp",
+      "art": "images/art.webp",
+      "artPos": "50% 50%",
+      "features": [
+        "ai",
+        "exam",
+        "voice",
+        "accomplice"
+      ]
     },
     {
       "id": "dem-sung-no-tay-son",

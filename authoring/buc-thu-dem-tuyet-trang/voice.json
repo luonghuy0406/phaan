@@ -1,0 +1,35 @@
+{
+  "_ghi_chu": "Giọng đọc lấy thẳng chữ từ case.json. Đà Lạt: gia đình ông Hiếu gốc Huế (giọng Trung), Bích, Minh, ông Sáu, bà Thu giọng Nam. Chạy: npm run gen-voice -- buc-thu-dem-tuyet-trang và npm run gen-doc-voice -- buc-thu-dem-tuyet-trang",
+  "engine": "vieneu",
+  "voices": {
+    "dan": "Thái Sơn",
+    "vinh": "Adam",
+    "hanh": "Ngọc Trân",
+    "quan": "Quang Sơn",
+    "bich": "Thục Đoan",
+    "minh": "Minh Triết",
+    "sau": "Đức Trí",
+    "thu": "Kim Thanh"
+  },
+  "temperature": 0.8,
+  "clips": [
+    { "id": "intro", "source": "intro", "quotes": ["dan"] },
+    { "id": "beat-2", "source": "beat:2" },
+    { "id": "beat-3", "source": "beat:3" },
+    { "id": "beat-4", "source": "beat:4" },
+    { "id": "beat-5", "source": "beat:5" },
+    { "id": "finale", "source": "finale", "quotes": ["dan", { "voice": "sau", "before": "[thở dài]" }] }
+  ],
+  "docs": {
+    "narrator": "dan",
+    "asker": "vinh",
+    "speakers": {
+      "Nguyễn Thị Diệu Hạnh": "hanh",
+      "Tôn Thất Quân": "quan",
+      "Lê Ngọc Bích": "bich",
+      "Trần Đức Minh": "minh",
+      "Võ Văn Sáu": "sau",
+      "Lữ Thị Thu": "thu"
+    }
+  }
+}
