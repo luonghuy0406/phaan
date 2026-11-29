@@ -46,7 +46,9 @@ export const fold = (s: string) => String(s ?? '').normalize('NFD').replace(/[\u
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 export const hasKeyword = (text: string, keywords: string[]) => {
   const t = ` ${fold(text).replace(/[^a-z0-9,.]+/g, ' ')} `;
-  return keywords.some((k) => new RegExp(`(^|[^a-z0-9])${esc(fold(k))}([^a-z0-9]|$)`).test(t));
+  // keywords go through the same folding as the answer, so "23:15", "hp-9127" or "trói" can match
+  const norm = (k: string) => fold(k).replace(/[^a-z0-9,.]+/g, ' ').trim();
+  return keywords.some((k) => norm(k) && new RegExp(`(^|[^a-z0-9])${esc(norm(k))}([^a-z0-9]|$)`).test(t));
 };
 
 const clean = (s: string) => String(s ?? '').replace(/[\u0000-\u001f]+/g, ' ').replace(/\s+/g, ' ').trim();

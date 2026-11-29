@@ -29,6 +29,15 @@ describe('exam flow', () => {
     expect(hasKeyword('thuyenx', ['thuyen'])).toBe(false);
   });
 
+  it('keywords with times, dates, dashes or diacritics match like the answer', () => {
+    expect(hasKeyword('Ông ra hiên sau lúc 23:15 cùng Thắng', ['23:15'])).toBe(true);
+    expect(hasKeyword('ra lúc 23 giờ 15', ['23:15'])).toBe(false);
+    expect(hasKeyword('tàu HP-9127 nhận dầu', ['hp-9127'])).toBe(true);
+    expect(hasKeyword('Bích trói tay ông Hiếu', ['trói'])).toBe(true);
+    expect(hasKeyword('ngày 8/1 trong xưởng', ['8/1'])).toBe(true);
+    expect(hasKeyword('ngày 18/1', ['8/1'])).toBe(false);
+  });
+
   it('passes a point only when the model and the keywords agree', () => {
     let s = startExam(exam);
     // the model claims everything is covered, but the answer names nobody: injection does not pass
